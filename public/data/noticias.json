@@ -1,78 +1,78 @@
 {
-  "fecha": "2026-11-28",
-  "generado": "2026-11-28T15:01:00-03:00",
+  "fecha": "2026-11-29",
+  "generado": "2026-11-29T06:00:00-03:00",
   "noticias": [
     {
       "tema": "futbol",
-      "texto": "OLIMPIA LE GANÓ 2-1 A LUQUEÑO EN ITAUGUÁ Y SIGUE PRIMERO CON 48 PUNTOS. EL OSO FRANJEADO YA PIDIÓ QUE EL AGUINALDO LE PAGUEN TAMBIÉN EN ESTRELLAS 🐻",
+      "texto": "CON GOL DEL PARAGUAYO RAMÓN SOSA A LOS 52', PALMEIRAS LE GANÓ 1-0 A ESTUDIANTES Y ES TETRACAMPEÓN DE AMÉRICA. EL MONO YA LO ANOTÓ EN LA PIZARRA COMO «OT CERRADA» 🐒",
+      "fuente": "Telemundo Deportes",
+      "url": "https://www.telemundo.com/deportes/deportes-noticias/palmeiras-es-campeon-de-la-copa-libertadores-2026-tras-vencer-a-estudi-rcna611720"
+    },
+    {
+      "tema": "futbol",
+      "texto": "RECOLETA LE GANÓ 2-1 A TRINIDENSE EN EL MARTÍN TORRES CON UN GOL AL 93'. COMO EL QUE CIERRA LA OT A LAS 17:59: ¡JUSTO ANTES DEL PITAZO! ⚽",
       "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/11/27/el-bicampeon-olimpia-estrena-titulo-superando-a-luqueno/"
+      "url": "https://1000noticias.com.py/2026/11/28/recoleta-derroto-sobre-el-final-a-trinidense-en-santisima-trinidad/"
     },
     {
       "tema": "futbol",
-      "texto": "ESTA NOCHE A LAS 20:00 TRINIDENSE RECIBE A RECOLETA EN EL MARTÍN TORRES. EL LORO YA REPITE LA FORMACIÓN… Y ENCIMA LE ERRA LOS NOMBRES 🦜",
-      "fuente": "D10 / Última Hora",
-      "url": "https://d10.ultimahora.com/programan-la-fecha-21-del-clausura"
+      "texto": "HOY 20:00 LIBERTAD RECIBE A 2 DE MAYO EN LA HUERTA Y PELEA UN LUGAR EN LA LIBERTADORES. EL PÁJARO SABIO DIO SU PRONÓSTICO… PERO EN VOZ BAJITA Y NADIE LE ENTENDIÓ 🦉",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/11/29/libertad-vs-2-de-mayo-pugna-por-plazas-internacionales/"
     },
     {
       "tema": "futbol",
-      "texto": "MAÑANA 17:30 CERRO-GUARANÍ EN LA NUEVA OLLA. EL PULPO, CONSULTADO SI EL LUNES VIENE TEMPRANO AL TALLER DESPUÉS DEL PARTIDO: «¡SEEEEEE!» (NADIE LE CREE) 🐙",
+      "texto": "HOY 17:30 CERRO-GUARANÍ EN LA NUEVA OLLA. EL CHANCHO YA RESERVÓ EL MEJOR LUGAR FRENTE A LA TELE CON TERERÉ Y UNA BOLSA DE CHIPA. LA TELE ES DEL TALLER, OBVIO 🐷",
       "fuente": "ABC Color",
       "url": "https://www.abc.com.py/deportes/futbol/2026/11/24/penultimo-capitulo-del-clausura-2026-entre-viernes-y-domingo/"
     },
     {
-      "tema": "futbol",
-      "texto": "HOY PALMEIRAS Y ESTUDIANTES JUEGAN LA FINAL DE LA LIBERTADORES EN EL CENTENARIO. EL MONO YA ARMÓ LA PREVIA: CONTROL REMOTO, TERERÉ Y DOS CHIPAS 🐒",
+      "tema": "politica",
+      "texto": "LA SENADORA LIZARELLA VALIENTE IMPULSA UN PROYECTO PARA QUE EL FONDO DE GARANTÍAS PAGUE TODO A LOS AHORRISTAS DE UENO. EL RATÓN PREGUNTÓ SI CUBRE REPUESTOS ESCONDIDOS 🐭",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/polideportivo/2026/11/28/sabado-28-de-noviembre-de-2026/"
-    },
-    {
-      "tema": "deportes",
-      "texto": "JOSHUA DUERKSEN TERMINÓ 2° EN LA SPRINT DE LA F2 EN CATAR Y SUBIÓ AL PODIO. EL CONEJO EN BICI QUISO IMITARLO EN EL PATIO… Y TERMINÓ EN LA BOX DE LAVADO 🐰",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/motor/2026/11/28/fia-formula-2-joshua-duerksen-culmina-2-en-la-carrera-sprint-del-gp-de-catar/"
+      "url": "https://www.abc.com.py/politica/2026/11/28/caso-ueno-lizarella-busca-que-el-fondo-de-garantias-se-utilice-para-pagar-a-todos-los-ahorristas/"
     },
     {
       "tema": "politica",
-      "texto": "LA CORTE DECLARÓ INADMISIBLE LA CASACIÓN DE LA DEFENSA DE PARAGUAYO CUBAS Y EL JUICIO ORAL ESTÁ FIJADO PARA EL LUNES 30. ACÁ LO QUE NO SE POSTERGA ES CERRAR LAS OT 📋",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/corte-rechaza-casacion-planteada-por-defensa-de-paraguayo-cubas-y-destraba-caso-por-disturbios"
+      "texto": "EL SENADOR BUZARQUIS DICE QUE LA CONVENCIÓN LIBERAL DE MARZO MARCARÁ LA CANCHA DE LA OPOSICIÓN. EN EL TALLER LA CANCHA LA MARCA EL PREVENTIVO… Y NADIE LO RESPETA 📋",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/11/28/convencion-liberal-de-marzo-marcara-la-cancha-de-la-oposicion-dice-senador-buzarquis/"
     },
     {
       "tema": "politica",
-      "texto": "ALLIANA DECRETÓ FERIADO EL LUNES 7 DE DICIEMBRE, VÍSPERA DE CAACUPÉ. EN EL TALLER YA SE ESCUCHA EL «HENDAPAITÉMA»… Y TODAVÍA FALTA UNA SEMANA 🙏",
-      "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/11/27/gobierno-reduce-g-6-000-el-precio-del-nande-gas-y-declara-feriado-nacional-el-7-de-diciembre/"
+      "texto": "EL DIPUTADO DANIEL CENTURIÓN DICE QUE ENTRE ENERO Y FEBRERO HABRÍA UN CANDIDATO DE LA DISIDENCIA COLORADA. EL LORO YA SE ANOTÓ… PARA REPETIR LO QUE DIGAN TODOS 🦜",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/11/28/para-enero-se-tendria-un-candidato-de-la-disidencia-colorada-dice-daniel-centurion/"
+    },
+    {
+      "tema": "actualidad",
+      "texto": "CANCILLERÍA PREPARA LA POSICIÓN PARAGUAYA PARA LA CUMBRE DEL MERCOSUR DEL 3 Y 4 DE DICIEMBRE EN MONTEVIDEO. EN EL TALLER LA ÚNICA CUMBRE ES LA PILA DE CUBIERTAS DEL FONDO 🛞",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/11/28/cancilleria-coordina-posicion-nacional-de-cara-a-la-cumbre-del-mercosur/"
     },
     {
       "tema": "economia",
-      "texto": "EL GOBIERNO BAJA G. 6.000 LA GARRAFA DE 10 KG DEL ÑANDE GAS. LA SEÑORA DE LA CHIPA YA AVISÓ: EL PRECIO SIGUE IGUAL, PERO AHORA SALEN MÁS CALENTITAS 🔥",
-      "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/11/27/gobierno-reduce-g-6-000-el-precio-del-nande-gas-y-declara-feriado-nacional-el-7-de-diciembre/"
-    },
-    {
-      "tema": "politica",
-      "texto": "CASO UENO: EL JUEZ RECHAZÓ EL PEDIDO DEL GRUPO VÁZQUEZ DE DEVOLVER BIENES EMBARGADOS. EL RATÓN TAMBIÉN PIDIÓ QUE LE DEVUELVAN LOS REPUESTOS DECOMISADOS: RECHAZADO 🐭",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/caso-ueno-bank-juez-rechaza-pedido-de-devolucion-de-bienes-embargados-del-grupo-vazquez"
+      "texto": "EL FONDO DE GARANTÍA DE DEPÓSITOS AÚN TIENE MÁS DE USD 1.000 MILLONES TRAS LOS PRIMEROS PAGOS DE UENO. EL FONDO DEL TALLER SE LLAMA AGUINALDO Y LLEGA EL 15 💰",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/negocios/2026/11/28/fondo-de-garantia-dispone-de-mas-de-usd-1000-millones-tras-primeros-pagos-segun-datos-oficiales/"
     },
     {
       "tema": "economia",
-      "texto": "ITAIPÚ VA A SUPERAR EN NOVIEMBRE TODA SU GENERACIÓN DE 2025, CON 33 DÍAS DE SOBRA. CON TANTA AGUA, LAS GOTERAS DEL TALLER PIDEN QUE LAS CUENTEN COMO APORTE 💧",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/itaipu-superara-en-noviembre-toda-su-generacion-electrica-de-2025"
+      "texto": "HOY TERMINA EL BLACK SHOPPING WEEKEND EN 20 SHOPPINGS DEL PAÍS. EL PATO FUE A MIRAR VIDRIERAS Y VOLVIÓ CON UNA CAJA VACÍA: «ES PARA GUARDAR EL AGUINALDO» 🦆",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/negocios/2026/11/27/black-shopping-weekend-vuelve-con-descuentos-y-promociones-en-20-centros-comerciales-del-pais/"
+    },
+    {
+      "tema": "actualidad",
+      "texto": "LA ANDE HABILITÓ 186 LUMINARIAS LED EN 5.270 METROS DE LA RUTA PY02 PARA LOS PEREGRINOS DE CAACUPÉ. EL CONEJO EN BICI YA NO TIENE EXCUSA PARA PERDERSE CAMINO AL TALLER 🐰",
+      "fuente": "Hoy",
+      "url": "https://www.hoy.com.py/nacionales/2026/11/28/instalan-mas-de-5000-metros-de-luces-led-en-caacupe-para-resguardar-a-los-peregrinos"
     },
     {
       "tema": "clima",
-      "texto": "METEOROLOGÍA: EL DOMINGO AMANECE CON NEBLINAS Y ES EL DÍA MÁS FAVORABLE PARA EL AIRE LIBRE. EL PATO YA SACÓ LA REPOSERA… Y LA ARMÓ AL REVÉS 🦆",
-      "fuente": "El Independiente",
-      "url": "https://independiente.com.py/meteorologia-anuncia-un-fin-de-semana-con-tiempo-cambiante/"
-    },
-    {
-      "tema": "cultura",
-      "texto": "«EL MUNDO ES NUESTRO», PELÍCULA FILMADA EN PARAGUAY, SE ESTRENARÁ EN EL FESTIVAL DE RÓTERDAM. EL CHANCHO YA PRACTICA LA ALFOMBRA ROJA ENTRE LOS ELEVADORES 🎬",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/espectaculos/cine-y-tv/2026/11/28/el-mundo-es-nuestro-la-pelicula-filmada-en-paraguay-que-sera-estrenada-el-festival-de-roterdam/"
+      "texto": "METEOROLOGÍA: DOMINGO CÁLIDO A CALUROSO EN ASUNCIÓN, MÁXIMA DE 34° Y NEBLINAS A LA MAÑANA. DÍA DE TERERÉ DOBLE: EL TERMO YA PIDIÓ HORAS EXTRA ☀️",
+      "fuente": "Meteorología (DMH)",
+      "url": "https://www.meteorologia.gov.py/pronostico/"
     }
   ]
 }
