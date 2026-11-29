@@ -1,78 +1,78 @@
 {
   "fecha": "2026-11-29",
-  "generado": "2026-11-29T06:00:00-03:00",
+  "generado": "2026-11-29T15:00:00-03:00",
   "noticias": [
     {
       "tema": "futbol",
-      "texto": "CON GOL DEL PARAGUAYO RAMÓN SOSA A LOS 52', PALMEIRAS LE GANÓ 1-0 A ESTUDIANTES Y ES TETRACAMPEÓN DE AMÉRICA. EL MONO YA LO ANOTÓ EN LA PIZARRA COMO «OT CERRADA» 🐒",
-      "fuente": "Telemundo Deportes",
-      "url": "https://www.telemundo.com/deportes/deportes-noticias/palmeiras-es-campeon-de-la-copa-libertadores-2026-tras-vencer-a-estudi-rcna611720"
-    },
-    {
-      "tema": "futbol",
-      "texto": "RECOLETA LE GANÓ 2-1 A TRINIDENSE EN EL MARTÍN TORRES CON UN GOL AL 93'. COMO EL QUE CIERRA LA OT A LAS 17:59: ¡JUSTO ANTES DEL PITAZO! ⚽",
-      "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/11/28/recoleta-derroto-sobre-el-final-a-trinidense-en-santisima-trinidad/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "HOY 20:00 LIBERTAD RECIBE A 2 DE MAYO EN LA HUERTA Y PELEA UN LUGAR EN LA LIBERTADORES. EL PÁJARO SABIO DIO SU PRONÓSTICO… PERO EN VOZ BAJITA Y NADIE LE ENTENDIÓ 🦉",
+      "texto": "HOY 17:30 CERRO-GUARANÍ EN LA NUEVA OLLA: EL CICLÓN TIENE 66 PUNTOS Y SE AFERRA A UNA MÍNIMA CHANCE DE LIBERTADORES. EL PULPO PROMETE NO GRITAR LOS GOLES: «¡SEEEEEE!» 🐙",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/11/29/libertad-vs-2-de-mayo-pugna-por-plazas-internacionales/"
+      "url": "https://www.abc.com.py/deportes/futbol/2026/11/29/cerro-porteno-vs-guarani-aferrado-a-una-minima-chance-de-libertadores/"
     },
     {
       "tema": "futbol",
-      "texto": "HOY 17:30 CERRO-GUARANÍ EN LA NUEVA OLLA. EL CHANCHO YA RESERVÓ EL MEJOR LUGAR FRENTE A LA TELE CON TERERÉ Y UNA BOLSA DE CHIPA. LA TELE ES DEL TALLER, OBVIO 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/11/24/penultimo-capitulo-del-clausura-2026-entre-viernes-y-domingo/"
+      "texto": "20:00 EN LA HUERTA: LIBERTAD Y 2 DE MAYO, DUELO CLAVE POR LA CLASIFICACIÓN INTERNACIONAL. EL MONO YA PIDIÓ PERMISO PARA SALIR TEMPRANO… UN DOMINGO, CUANDO NI VINO 🐒",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/libertad-y-2-de-mayo-duelo-clave-por-la-clasificacion-internacional"
+    },
+    {
+      "tema": "futbol",
+      "texto": "SPORTIVO AMELIANO, CON 55 PUNTOS, ENFRENTA A SAN LORENZO A LAS 20:00 Y TAMBIÉN SUEÑA CON COPA. EL PINSCHER MIRA DOS PARTIDOS A LA VEZ Y YA TIEMBLA EL DOBLE 🐕",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/libertad-y-2-de-mayo-duelo-clave-por-la-clasificacion-internacional"
     },
     {
       "tema": "politica",
-      "texto": "LA SENADORA LIZARELLA VALIENTE IMPULSA UN PROYECTO PARA QUE EL FONDO DE GARANTÍAS PAGUE TODO A LOS AHORRISTAS DE UENO. EL RATÓN PREGUNTÓ SI CUBRE REPUESTOS ESCONDIDOS 🐭",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/11/28/caso-ueno-lizarella-busca-que-el-fondo-de-garantias-se-utilice-para-pagar-a-todos-los-ahorristas/"
+      "texto": "CASO UENO: EL JUEZ OSMAR LEGAL DECRETÓ LA PRISIÓN PREVENTIVA DEL EXMINISTRO FERNÁNDEZ VALDOVINOS, QUE GUARDARÁ RECLUSIÓN EN LA EXTACUMBÚ. EN EL TALLER, LA OT SIGUE ABIERTA 📋",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/11/28/decretan-que-fernandez-valdovinos-guarde-reclusion-en-la-extacumbu/"
     },
     {
       "tema": "politica",
-      "texto": "EL SENADOR BUZARQUIS DICE QUE LA CONVENCIÓN LIBERAL DE MARZO MARCARÁ LA CANCHA DE LA OPOSICIÓN. EN EL TALLER LA CANCHA LA MARCA EL PREVENTIVO… Y NADIE LO RESPETA 📋",
+      "texto": "ENRIQUE BERNI (32,90%) Y JORGE BOGARÍN (31,79%) FUERON ELECTOS POR LOS ABOGADOS PARA EL CONSEJO DE LA MAGISTRATURA. EN EL TALLER, EL CONSEJO LO DA EL PÁJARO SABIO 🦉",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/11/28/eligen-a-bogarin-y-berni-para-integrar-el-consejo-de-la-magistratura/"
+    },
+    {
+      "tema": "politica",
+      "texto": "BUZARQUIS DICE QUE LA CONVENCIÓN LIBERAL DE MARZO MARCARÁ LA CANCHA DE LA OPOSICIÓN. EL OSO YA MARCÓ LA SUYA: TERMO, GUAMPA Y SILLA, Y NADIE SE SIENTA AHÍ 🐻",
       "fuente": "ABC Color",
       "url": "https://www.abc.com.py/politica/2026/11/28/convencion-liberal-de-marzo-marcara-la-cancha-de-la-oposicion-dice-senador-buzarquis/"
     },
     {
-      "tema": "politica",
-      "texto": "EL DIPUTADO DANIEL CENTURIÓN DICE QUE ENTRE ENERO Y FEBRERO HABRÍA UN CANDIDATO DE LA DISIDENCIA COLORADA. EL LORO YA SE ANOTÓ… PARA REPETIR LO QUE DIGAN TODOS 🦜",
+      "tema": "actualidad",
+      "texto": "EN LA MISA DEL INICIO DEL ADVIENTO, EL CARDENAL ADALBERTO MARTÍNEZ PIDIÓ ABRIR CAMINOS PARA LOS JÓVENES TRAS LA PEREGRINACIÓN A CAACUPÉ. EN EL TALLER YA SE OYE EL «HENDAPAITÉMA» 🙏",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/11/28/para-enero-se-tendria-un-candidato-de-la-disidencia-colorada-dice-daniel-centurion/"
+      "url": "https://www.abc.com.py/nacionales/2026/11/29/corrupcion-y-desigualdad-la-iglesia-interpela-al-pais-tras-el-manifiesto-joven-en-caacupe/"
     },
     {
-      "tema": "actualidad",
-      "texto": "CANCILLERÍA PREPARA LA POSICIÓN PARAGUAYA PARA LA CUMBRE DEL MERCOSUR DEL 3 Y 4 DE DICIEMBRE EN MONTEVIDEO. EN EL TALLER LA ÚNICA CUMBRE ES LA PILA DE CUBIERTAS DEL FONDO 🛞",
+      "tema": "tecnologia",
+      "texto": "CONACYT: PARAGUAY INVIERTE APENAS EL 0,14% DEL PIB EN INVESTIGACIÓN Y YA ARMA CON EL MITIC UNA ESTRATEGIA DE IA. EL LORO SE OFRECE: ÉL YA REPITE TODO SIN ENTENDER NADA 🦜",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/titular-del-conacyt-sin-estrategia-para-ia-el-pais-corre-riesgo-de-repetir-la-historia-de-la-criptomineria"
+    },
+    {
+      "tema": "clima",
+      "texto": "METEOROLOGÍA: EL LUNES SIGUE EL CALOR CON MÁXIMAS DE 33° A 38° Y EL MARTES LLEGAN TORMENTAS GENERALIZADAS. LAS GOTERAS DEL TALLER YA CONFIRMARON ASISTENCIA ⛈️",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/ultimo-domingo-de-noviembre-caluroso-y-con-lluvias-en-el-norte-de-paraguay"
+    },
+    {
+      "tema": "cultura",
+      "texto": "GORILLAZ TOCA EL MARTES 1 DE DICIEMBRE EN EL JOCKEY CLUB, CON ENTRADAS DESDE G. 324.000. EL MONO DICE QUE ES SU BANDA FAVORITA… Y QUE LO ESPERA EL AGUINALDO DEL 15 🎸",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/28/cancilleria-coordina-posicion-nacional-de-cara-a-la-cumbre-del-mercosur/"
+      "url": "https://www.lanacion.com.py/la-nacion-del-finde/2026/11/28/gorillaz-arriba-con-su-the-mountain-tour-al-jockey/"
     },
     {
       "tema": "economia",
-      "texto": "EL FONDO DE GARANTÍA DE DEPÓSITOS AÚN TIENE MÁS DE USD 1.000 MILLONES TRAS LOS PRIMEROS PAGOS DE UENO. EL FONDO DEL TALLER SE LLAMA AGUINALDO Y LLEGA EL 15 💰",
+      "texto": "EL FONDO DE GARANTÍA DE DEPÓSITOS DISPONE DE MÁS DE USD 1.000 MILLONES TRAS LOS PRIMEROS PAGOS. EL RATÓN YA CONSULTÓ SI CUBRE TAMBIÉN LA CAJITA DE TORNILLOS 🐭",
       "fuente": "La Nación",
       "url": "https://www.lanacion.com.py/negocios/2026/11/28/fondo-de-garantia-dispone-de-mas-de-usd-1000-millones-tras-primeros-pagos-segun-datos-oficiales/"
     },
     {
-      "tema": "economia",
-      "texto": "HOY TERMINA EL BLACK SHOPPING WEEKEND EN 20 SHOPPINGS DEL PAÍS. EL PATO FUE A MIRAR VIDRIERAS Y VOLVIÓ CON UNA CAJA VACÍA: «ES PARA GUARDAR EL AGUINALDO» 🦆",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/negocios/2026/11/27/black-shopping-weekend-vuelve-con-descuentos-y-promociones-en-20-centros-comerciales-del-pais/"
-    },
-    {
       "tema": "actualidad",
-      "texto": "LA ANDE HABILITÓ 186 LUMINARIAS LED EN 5.270 METROS DE LA RUTA PY02 PARA LOS PEREGRINOS DE CAACUPÉ. EL CONEJO EN BICI YA NO TIENE EXCUSA PARA PERDERSE CAMINO AL TALLER 🐰",
-      "fuente": "Hoy",
-      "url": "https://www.hoy.com.py/nacionales/2026/11/28/instalan-mas-de-5000-metros-de-luces-led-en-caacupe-para-resguardar-a-los-peregrinos"
-    },
-    {
-      "tema": "clima",
-      "texto": "METEOROLOGÍA: DOMINGO CÁLIDO A CALUROSO EN ASUNCIÓN, MÁXIMA DE 34° Y NEBLINAS A LA MAÑANA. DÍA DE TERERÉ DOBLE: EL TERMO YA PIDIÓ HORAS EXTRA ☀️",
-      "fuente": "Meteorología (DMH)",
-      "url": "https://www.meteorologia.gov.py/pronostico/"
+      "texto": "LA CUMBRE DEL MERCOSUR SERÁ EL 3 Y 4 DE DICIEMBRE EN MONTEVIDEO Y CANCILLERÍA ARMA LA POSICIÓN PARAGUAYA. EL CHANCHO YA PROPUSO LA CHIPA COMO TEMA DE AGENDA REGIONAL 🐷",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/11/28/cancilleria-coordina-posicion-nacional-de-cara-a-la-cumbre-del-mercosur/"
     }
   ]
 }
