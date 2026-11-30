@@ -1,78 +1,78 @@
 {
-  "fecha": "2026-11-29",
-  "generado": "2026-11-29T15:00:00-03:00",
+  "fecha": "2026-11-30",
+  "generado": "2026-11-30T06:10:00-03:00",
   "noticias": [
     {
       "tema": "futbol",
-      "texto": "HOY 17:30 CERRO-GUARANÍ EN LA NUEVA OLLA: EL CICLÓN TIENE 66 PUNTOS Y SE AFERRA A UNA MÍNIMA CHANCE DE LIBERTADORES. EL PULPO PROMETE NO GRITAR LOS GOLES: «¡SEEEEEE!» 🐙",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/11/29/cerro-porteno-vs-guarani-aferrado-a-una-minima-chance-de-libertadores/"
+      "texto": "GUARANÍ LE GANÓ 2-0 A CERRO EN LA NUEVA OLLA, CON DOS GOLES EN CONTRA, Y EL CICLÓN SE ALEJA DE LA LIBERTADORES. EL PATO NO OPINA: ÉL TAMBIÉN AJUSTA TUERCAS AL REVÉS 🦆",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/cerro-porteno-vuelve-a-caer-y-se-complica"
     },
     {
       "tema": "futbol",
-      "texto": "20:00 EN LA HUERTA: LIBERTAD Y 2 DE MAYO, DUELO CLAVE POR LA CLASIFICACIÓN INTERNACIONAL. EL MONO YA PIDIÓ PERMISO PARA SALIR TEMPRANO… UN DOMINGO, CUANDO NI VINO 🐒",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/libertad-y-2-de-mayo-duelo-clave-por-la-clasificacion-internacional"
+      "texto": "LIBERTAD REMONTÓ, LE GANÓ 3-1 A 2 DE MAYO EN LA HUERTA Y YA TIENE BOLETO A LA FASE 2 DE LA LIBERTADORES 2027. EL OSO GUMARELO YA PIDIÓ EL PASAJE… A CUENTA DEL AGUINALDO ✈️",
+      "fuente": "1000 Noticias",
+      "url": "https://1000noticias.com.py/2026/11/29/libertad-triunfa-frente-a-2-de-mayo-y-clasifica-a-la-fase-2-de-la-libertadores-2027/"
     },
     {
       "tema": "futbol",
-      "texto": "SPORTIVO AMELIANO, CON 55 PUNTOS, ENFRENTA A SAN LORENZO A LAS 20:00 Y TAMBIÉN SUEÑA CON COPA. EL PINSCHER MIRA DOS PARTIDOS A LA VEZ Y YA TIEMBLA EL DOBLE 🐕",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/libertad-y-2-de-mayo-duelo-clave-por-la-clasificacion-internacional"
-    },
-    {
-      "tema": "politica",
-      "texto": "CASO UENO: EL JUEZ OSMAR LEGAL DECRETÓ LA PRISIÓN PREVENTIVA DEL EXMINISTRO FERNÁNDEZ VALDOVINOS, QUE GUARDARÁ RECLUSIÓN EN LA EXTACUMBÚ. EN EL TALLER, LA OT SIGUE ABIERTA 📋",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/28/decretan-que-fernandez-valdovinos-guarde-reclusion-en-la-extacumbu/"
-    },
-    {
-      "tema": "politica",
-      "texto": "ENRIQUE BERNI (32,90%) Y JORGE BOGARÍN (31,79%) FUERON ELECTOS POR LOS ABOGADOS PARA EL CONSEJO DE LA MAGISTRATURA. EN EL TALLER, EL CONSEJO LO DA EL PÁJARO SABIO 🦉",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/28/eligen-a-bogarin-y-berni-para-integrar-el-consejo-de-la-magistratura/"
-    },
-    {
-      "tema": "politica",
-      "texto": "BUZARQUIS DICE QUE LA CONVENCIÓN LIBERAL DE MARZO MARCARÁ LA CANCHA DE LA OPOSICIÓN. EL OSO YA MARCÓ LA SUYA: TERMO, GUAMPA Y SILLA, Y NADIE SE SIENTA AHÍ 🐻",
+      "texto": "SAN LORENZO GOLEÓ 4-1 A AMELIANO Y AL 80' JUGARON JUNTOS PADRE E HIJO, LOS SALCEDO, ALGO INÉDITO EN PRIMERA. EN EL TALLER, PADRE E HIJO SOLO COMPARTEN LA GUAMPA 🧉",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/11/28/convencion-liberal-de-marzo-marcara-la-cancha-de-la-oposicion-dice-senador-buzarquis/"
+      "url": "https://www.abc.com.py/deportes/futbol/2026/11/29/san-lorenzo-se-pega-un-festin-y-golea-4-1-a-ameliano/"
     },
     {
-      "tema": "actualidad",
-      "texto": "EN LA MISA DEL INICIO DEL ADVIENTO, EL CARDENAL ADALBERTO MARTÍNEZ PIDIÓ ABRIR CAMINOS PARA LOS JÓVENES TRAS LA PEREGRINACIÓN A CAACUPÉ. EN EL TALLER YA SE OYE EL «HENDAPAITÉMA» 🙏",
+      "tema": "futbol",
+      "texto": "ALFARO CONVOCÓ A 24 JUGADORES, CASI TODOS DEL MEDIO LOCAL, PARA UN MICROCICLO HOY Y MAÑANA EN YPANÉ. EL CONEJO EN BICI SE PRESENTÓ IGUAL: DICE QUE ES «VOLANTE» 🚲",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/nacionales/2026/11/29/corrupcion-y-desigualdad-la-iglesia-interpela-al-pais-tras-el-manifiesto-joven-en-caacupe/"
+      "url": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/11/29/gustavo-alfaro-presento-la-lista-de-convocados-para-el-microciclo-de-la-albirroja-en-ypane/"
     },
     {
-      "tema": "tecnologia",
-      "texto": "CONACYT: PARAGUAY INVIERTE APENAS EL 0,14% DEL PIB EN INVESTIGACIÓN Y YA ARMA CON EL MITIC UNA ESTRATEGIA DE IA. EL LORO SE OFRECE: ÉL YA REPITE TODO SIN ENTENDER NADA 🦜",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/titular-del-conacyt-sin-estrategia-para-ia-el-pais-corre-riesgo-de-repetir-la-historia-de-la-criptomineria"
+      "tema": "politica",
+      "texto": "EL MARTES DIPUTADOS DESIGNA LA COMISIÓN PERMANENTE, DE GUARDIA EN EL RECESO DEL 21/12 AL 1/3. EN EL TALLER LA ÚNICA GUARDIA ES LA DEL RATÓN, CUIDANDO SU CAJITA DE REPUESTOS 🐭",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/11/29/diputados-designaran-a-miembros-de-la-comision-permanente/"
+    },
+    {
+      "tema": "politica",
+      "texto": "EL DIPUTADO DANIEL CENTURIÓN PLANTEA QUE COLORADO AÑETETE DEFINA EN INTERNAS SU CANDIDATO PARA 2028. EL PINSCHER YA QUIERE VOTAR… DOS VECES, DE LOS NERVIOS 🐕",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/11/29/colorado-anetete-definira-en-internas-a-su-candidato-presidencial-para-el-2028/"
+    },
+    {
+      "tema": "politica",
+      "texto": "LANZARON «SUEÑO PARAGUAYO», UN ESPACIO CIUDADANO QUE PROPONE UN PACTO DE DESARROLLO A 10 AÑOS. EL SUEÑO DEL TALLER ES MÁS CORTITO: LLEGAR AL 15 CON EL AGUINALDO 😴",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/11/29/sueno-paraguayo-lanzan-proyecto-de-pacto-nacional-por-un-nuevo-modelo-de-desarrollo/"
     },
     {
       "tema": "clima",
-      "texto": "METEOROLOGÍA: EL LUNES SIGUE EL CALOR CON MÁXIMAS DE 33° A 38° Y EL MARTES LLEGAN TORMENTAS GENERALIZADAS. LAS GOTERAS DEL TALLER YA CONFIRMARON ASISTENCIA ⛈️",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/ultimo-domingo-de-noviembre-caluroso-y-con-lluvias-en-el-norte-de-paraguay"
+      "texto": "METEOROLOGÍA: LUNES CALUROSO, 35° EN ASUNCIÓN, CHAPARRONES Y ALERTA POR TORMENTAS CON GRANIZO EN EL CHACO. EL PULPO, CONSULTADO SI TRAJO PARAGUAS: «¡SEEEEEE!» (ES UN BALDE) ⛈️",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/11/30/clima-en-paraguay-la-semana-comienza-con-lluvias-y-alerta-por-tormentas-y-granizo/"
     },
     {
       "tema": "cultura",
-      "texto": "GORILLAZ TOCA EL MARTES 1 DE DICIEMBRE EN EL JOCKEY CLUB, CON ENTRADAS DESDE G. 324.000. EL MONO DICE QUE ES SU BANDA FAVORITA… Y QUE LO ESPERA EL AGUINALDO DEL 15 🎸",
+      "texto": "LA CHIPA ES CANDIDATA A PATRIMONIO INMATERIAL DE LA HUMANIDAD ANTE LA UNESCO, CON EXAMEN EN 2027. EL CHANCHO YA SE DECLARÓ PATRIMONIO DE LA CANASTA DE CHIPA 🐷",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/la-nacion-del-finde/2026/11/28/gorillaz-arriba-con-su-the-mountain-tour-al-jockey/"
+      "url": "https://www.lanacion.com.py/gran-diario-domingo/2026/11/29/revelan-acciones-para-proteger-el-patrimonio-culinario-nacional/"
     },
     {
       "tema": "economia",
-      "texto": "EL FONDO DE GARANTÍA DE DEPÓSITOS DISPONE DE MÁS DE USD 1.000 MILLONES TRAS LOS PRIMEROS PAGOS. EL RATÓN YA CONSULTÓ SI CUBRE TAMBIÉN LA CAJITA DE TORNILLOS 🐭",
+      "texto": "EL MIC HABILITÓ VENDER BIODIÉSEL PURO B100, HECHO CON SOJA PARAGUAYA, PARA LA FLOTA FLUVIAL. EL MONO YA PREGUNTÓ SI LA CARRETILLA DEL TALLER TAMBIÉN ANDA CON B100 🐒",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/negocios/2026/11/28/fondo-de-garantia-dispone-de-mas-de-usd-1000-millones-tras-primeros-pagos-segun-datos-oficiales/"
+      "url": "https://www.lanacion.com.py/negocios_edicion_impresa/2026/11/29/resaltan-avances-hacia-soberania-energetica-con-el-biodiesel/"
     },
     {
-      "tema": "actualidad",
-      "texto": "LA CUMBRE DEL MERCOSUR SERÁ EL 3 Y 4 DE DICIEMBRE EN MONTEVIDEO Y CANCILLERÍA ARMA LA POSICIÓN PARAGUAYA. EL CHANCHO YA PROPUSO LA CHIPA COMO TEMA DE AGENDA REGIONAL 🐷",
+      "tema": "cultura",
+      "texto": "ROCK EN PY FEST VUELVE EL SÁBADO 12 DE DICIEMBRE EN EL PUERTO DE ASUNCIÓN, CON 10 BANDAS Y SECTOR GENERAL GRATIS. EL LORO YA ENSAYA SU HIT: EL RUIDO DEL TORNO 🦜",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/28/cancilleria-coordina-posicion-nacional-de-cara-a-la-cumbre-del-mercosur/"
+      "url": "https://www.lanacion.com.py/espectaculo/2026/11/29/rock-en-py-fest-reprograma-su-edicion-2026-y-confirma-diez-bandas-para-diciembre-proximo/"
+    },
+    {
+      "tema": "cultura",
+      "texto": "EL FONDEC DARÁ HASTA G. 30 MILLONES A FESTIVALES CON TRAYECTORIA EN 2027; POSTULACIONES HASTA EL 6 DE DICIEMBRE. EL PÁJARO SABIO YA POSTULÓ EL «HENDAPAITÉMA FEST» 🦉",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/espectaculo/2026/11/29/fondec-destinara-hasta-g-30-millones-a-festivales-y-apoyara-la-movilidad-de-artistas-en-2027/"
     }
   ]
 }
