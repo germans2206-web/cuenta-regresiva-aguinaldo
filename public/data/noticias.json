@@ -1,78 +1,78 @@
 {
   "fecha": "2026-12-01",
-  "generado": "2026-12-01T05:54:00-03:00",
+  "generado": "2026-12-01T15:00:00-03:00",
   "noticias": [
     {
-      "tema": "futbol",
-      "texto": "ÚLTIMA FECHA DEL CLAUSURA: RUBIO ÑU-CERRO EL JUEVES 19:00 Y OLIMPIA-SAN LORENZO EL VIERNES 17:30. EL PINSCHER YA TIEMBLA… Y FALTAN TRES DÍAS 🐕",
+      "tema": "politica",
+      "texto": "LATORRE CONVOCA A SESIÓN EXTRAORDINARIA MAÑANA 9:00 PARA TRATAR EL PGN 2027 DE G. 165,3 BILLONES, PORQUE EL 8 ES FERIADO. EL PÁJARO SABIO YA ADELANTÓ SU SIESTA 🦉",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/11/30/la-ultima-fecha-del-torneo-clausura-2026-del-miercoles-al-sabado/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "YA CON LIBERTADORES, ARIEL GALEANO QUIERE EL VICECAMPEONATO: «TENEMOS QUE SALIR A GANAR EL SÁBADO» ANTE AMELIANO. EL OSO TAMBIÉN QUIERE PLATA… LA DEL 15 🐻",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/libertad-quiere-el-segundo-puesto"
-    },
-    {
-      "tema": "futbol",
-      "texto": "OLIMPIA: FERNANDO CARDOZO TIENE OFERTAS DE BOCA, ESTUDIANTES Y BRASIL, Y DELMÁS TENDRÍA ENCAMINADA SU SALIDA AL ARSENAL. EL CONEJO EN BICI NO SE VA: NO LE DA EL PEDAL 🚲",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/olimpia-cardozo-y-delmas-con-futuro-incierto-para-el-2027"
-    },
-    {
-      "tema": "futbol",
-      "texto": "LA CONMEBOL DESIGNÓ A PARAGUAY SEDE DE NUEVE TORNEOS CONTINENTALES ENTRE 2027 Y 2028. EL CHANCHO SE OFRECIÓ DE SEDE PERMANENTE… DEL TORNEO DE CHIPA 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/11/30/paraguay-sera-sede-de-nueve-torneos-continentales-entre-2027-y-2028/"
-    },
-    {
-      "tema": "deportes",
-      "texto": "LUQUEÑO GOLEÓ 8-3 A GUAICAMACUTO Y YA ESTÁ EN CUARTOS DE LA LIBERTADORES DE FÚTBOL PLAYA; HOY 14:00 JUEGA ANTE TITO DRAGO. EL PATO PROBÓ EN LA ARENA… Y SE CAYÓ 🦆",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/polideportivo/2026/11/30/luqueno-golea-y-se-mete-anticipadamente-en-los-cuartos-de-final-de-la-libertadores-de-futbol-playa/"
+      "url": "https://www.abc.com.py/politica/2026/12/01/diputados-convoca-a-sesion-extraordinaria-para-tratar-el-pgn/"
     },
     {
       "tema": "politica",
-      "texto": "LA COMISIÓN DE ASUNTOS ECONÓMICOS DE DIPUTADOS RECIBIÓ A LOVERA Y AL BCP POR UENO; EL INFORME VA HOY AL PLENO. EL PÁJARO SABIO TOMA NOTA DESDE LA VIGA 🦉",
+      "texto": "ALLIANA ANUNCIÓ UNA REBAJA DE G. 300 EN EL DIÉSEL DE PETROPAR: EL TIPO III QUEDA A G. 8.685. EL CONEJO EN BICI CELEBRA IGUAL: ÉL ANDA A PURO TERERÉ 🚲",
+      "fuente": "EFE / ABC Color",
+      "url": "https://www.abc.com.py/internacionales/2026/12/01/pedro-alliana-anuncia-la-reduccion-del-precio-del-diesel-en-paraguay/"
+    },
+    {
+      "tema": "politica",
+      "texto": "EL MINISTRO FRETES PIDIÓ A LOS PARLAMENTARIOS G. 460.000 MILLONES PARA SALARIOS DE DICIEMBRE Y AGUINALDOS DEL PERSONAL DE BLANCO. EN EL TALLER TODOS DICEN: «HENDAPAITÉMA» 💰",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/01/salud-pide-g-460000-millones-para-salarios-de-diciembre-y-aguinaldos-de-personal-de-blanco/"
+    },
+    {
+      "tema": "economia",
+      "texto": "EL EXMINISTRO MANUEL FERREIRA ADVIERTE QUE UN ENDEUDAMIENTO DE USD 480 MILLONES SUBIRÍA EL DÉFICIT AL 4% DEL PIB. EL OSO ADVIERTE LO SUYO: SIN CHIPA NO HAY PRODUCTIVIDAD 🐻",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/economia/2026/12/01/economista-advierte-riesgo-fiscal-por-deuda-de-usd-480-millones-y-pide-transparentar-el-uso-de-los-fondos/"
+    },
+    {
+      "tema": "economia",
+      "texto": "UN ESTUDIO DE CAPTURA CONSULTING DICE QUE LA CLASE MEDIA PASÓ DEL 38% AL 44% DE LOS HOGARES ENTRE 2022 Y 2026. EL CHANCHO SUBIÓ DE CLASE: AHORA PIDE CHIPA CON QUESO EXTRA 🐷",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/empresariales/2026/12/01/clase-media-crece-y-redefine-su-forma-de-consumo-en-paraguay/"
+    },
+    {
+      "tema": "economia",
+      "texto": "EL BCP AMPLIÓ HASTA EL 18 DE DICIEMBRE LA EXONERACIÓN DE INTERESES MORATORIOS PARA DEUDORES DE UENO. EL RATÓN PIDE LO MISMO PARA DEVOLVER LOS REPUESTOS: «HASTA EL 18, PORFA» 🐭",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/30/diputados-analiza-situacion-de-ueno-bank-y-mecanismos-de-recuperacion-de-depositos/"
-    },
-    {
-      "tema": "politica",
-      "texto": "DIPUTADOS PIDE EL PARECER DEL TSJE ANTES DE DICTAMINAR SOBRE INSCRIBIR A PARAGUAYOS DEL EXTERIOR AL RENOVAR SU CÉDULA. EL LORO YA SE INSCRIBIÓ: «¡PRESENTE, PRESENTE!» 🦜",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/30/diputados-piden-parecer-al-tsje-sobre-inscripcion-electoral-de-paraguayos-en-el-exterior/"
-    },
-    {
-      "tema": "politica",
-      "texto": "ALLIANA TIENE HOY CUATRO REUNIONES EN MBURUVICHA RÓGA, ENTRE ELLAS CON PETROPAR A LAS 11:00. LA AGENDA DEL TALLER: 10:00 TERERÉ, 11:00 TERERÉ, 12:00 CHIPA 🧉",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/11/30/pedro-alliana-su-agenda-oficial-para-el-dia-01-de-diciembre/"
-    },
-    {
-      "tema": "economia",
-      "texto": "EL BCP REVISÓ AL ALZA EL CRECIMIENTO DE 2025: 7,1% (ANTES 6,6%) Y PROYECTA 5% PARA 2026. EL PULPO, CONSULTADO SI SU PRODUCTIVIDAD TAMBIÉN CRECIÓ: «¡SEEEEEE!» 🐙",
-      "fuente": "EFE / Infobae",
-      "url": "https://www.infobae.com/america/agencias/2026/11/30/banco-central-revisa-al-alza-el-crecimiento-del-pib-de-paraguay-de-2025-hasta-el-71/"
-    },
-    {
-      "tema": "economia",
-      "texto": "EL BCP MANTIENE LA TASA DE POLÍTICA MONETARIA EN 5,50% CON INFLACIÓN INTERANUAL DE 1,7%. EN EL TALLER LA ÚNICA TASA QUE IMPORTA ES LA DEL AGUINALDO DEL 15: 100% 💰",
-      "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/11/30/banco-central-mantiene-tasas-de-interes-y-destaca-estabilidad-de-precios-en-el-pais/"
-    },
-    {
-      "tema": "economia",
-      "texto": "ECONOMISTAS ADVIERTEN QUE CON EL PGN 2027 LA DEUDA PASARÍA DEL 35% AL 38% DEL PIB. EL MONO TAMBIÉN TIENE DEUDA: 14 OT ATRASADAS Y UN PREVENTIVO SIN HACER 🐒",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/mas-deudas-y-dudas-sobre-los-ingresos-ponen-presion-al-pgn-2027-advierten-expertos"
+      "url": "https://www.lanacion.com.py/negocios/2026/12/01/creditos-otorgados-por-ueno-bcp-extiende-plazo-sin-multas-hasta-el-18-de-diciembre/"
     },
     {
       "tema": "clima",
-      "texto": "METEOROLOGÍA: TORMENTAS DISPERSAS HOY, INCLUIDA ASUNCIÓN, MÁXIMA DE 33° Y ALERTA EN EL CHACO; EL MIÉRCOLES SIGUE LA LLUVIA. EL RATÓN YA MUDÓ SU ESCONDITE LEJOS DE LAS GOTERAS ⛈️",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/01/alerta-de-tormentas-en-paraguay-cuales-serian-las-zonas-afectadas-este-martes/"
+      "texto": "METEOROLOGÍA: TORMENTAS DE 60 A 90 MM, RÁFAGAS DE HASTA 90 KM/H Y POSIBLE GRANIZO ESTE MARTES. EL PATO SALIÓ A PROBAR EL VIENTO… Y LO ENCONTRARON EN LA OTRA CUADRA 🦆",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/pais/2026/12/01/meteorologia-diciembre-empieza-con-calor-y-precipitaciones-intensas/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "ALFARO QUIERE AMPLIAR EL UNIVERSO DE LA ALBIRROJA CON JUGADORES LOCALES DE 17 A 23 AÑOS, UNO O DOS POR PUESTO. EL LORO SE PROBÓ DE VOLANTE: «¡PASALA, PASALA!» 🦜",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/alfaro-busca-ampliar-universo-de-convocables-a-la-albirroja-con-futbolistas-locales"
+    },
+    {
+      "tema": "futbol",
+      "texto": "¡LOS KARAPE CAMPEONES DEL MUNDO! PARAGUAY GANÓ EL MUNDIAL DE TALLA BAJA ANTE MARRUECOS Y PEDRO RUIZ HIZO 14 GOLES. EL PINSCHER, EMOCIONADO: «¡LOS CHIQUITOS TAMBIÉN PODEMOS!» 🐕",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/la-extraordinaria-campana-de-los-karape"
+    },
+    {
+      "tema": "futbol",
+      "texto": "SÁBADO 18:00, EN SIMULTÁNEO: 2 DE MAYO-NACIONAL Y AMELIANO-LIBERTAD DEFINEN EL ÚLTIMO CUPO A LA SUDAMERICANA. EL PULPO VA A MIRAR LOS DOS… CON UN OJO EN CADA TELE: «¡SEEEEEE!» 🐙",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/programan-la-ultima-fecha-del-torneo"
+    },
+    {
+      "tema": "futbol",
+      "texto": "NORMAN RIEDER, DE TRINIDENSE: «ESTAMOS UN POCO DOLIDOS» POR NO LLEGAR A LIBERTADORES, PERO VALORA LA SUDAMERICANA. COMO CERRAR LA OT SIN EL PREVENTIVO: SIRVE, PERO DUELE 📋",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/el-triqui-queria-un-poco-mas"
+    },
+    {
+      "tema": "futbol",
+      "texto": "MARCOS GÓMEZ, DE 2 DE MAYO, SE SUMÓ AL MICROCICLO DE ALFARO: «UN ORGULLO SIEMPRE EL ESTAR EN LA SELECCIÓN». EL MONO TAMBIÉN SE SIENTE CONVOCADO… CUANDO HAY RONDA DE TERERÉ 🐒",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/marcos-gomez-en-la-seleccion-hay-que-aprovechar-al-maximo"
     }
   ]
 }
