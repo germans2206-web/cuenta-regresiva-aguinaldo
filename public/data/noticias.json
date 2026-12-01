@@ -1,78 +1,78 @@
 {
-  "fecha": "2026-11-30",
-  "generado": "2026-11-30T14:55:00-03:00",
+  "fecha": "2026-12-01",
+  "generado": "2026-12-01T05:54:00-03:00",
   "noticias": [
     {
       "tema": "futbol",
-      "texto": "CERRO YA NOTIFICÓ A ROFFO, ALMENDRA, GASTÓN GIMÉNEZ, MOSQUERA Y KLIMOWICZ QUE NO SIGUEN EN 2027. EN EL TALLER LA BARRIDA ES LOS VIERNES… Y EL PATO LEVANTA MÁS POLVO 🦆",
-      "fuente": "Versus",
-      "url": "https://www.vssports.com.py/versus/2026/11/30/ya-comenzo-la-barrida-cerro-notifico-a-estos-jugadores-que-no-continuaran"
+      "texto": "ÚLTIMA FECHA DEL CLAUSURA: RUBIO ÑU-CERRO EL JUEVES 19:00 Y OLIMPIA-SAN LORENZO EL VIERNES 17:30. EL PINSCHER YA TIEMBLA… Y FALTAN TRES DÍAS 🐕",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/11/30/la-ultima-fecha-del-torneo-clausura-2026-del-miercoles-al-sabado/"
     },
     {
       "tema": "futbol",
-      "texto": "CERRO INICIÓ CONVERSACIONES CON EL ARQUERO ARGENTINO NACHO ARCE, DE RIESTRA, TRAS LA SALIDA DE ROFFO. EL PINSCHER SE OFRECIÓ DE ARQUERO: SALTA A TODO, DE LOS NERVIOS 🐕",
-      "fuente": "Versus",
-      "url": "https://www.vssports.com.py/versus/2026/11/30/cerro-porteno-tiene-en-la-mira-a-un-reconocido-arquero-extranjero"
+      "texto": "YA CON LIBERTADORES, ARIEL GALEANO QUIERE EL VICECAMPEONATO: «TENEMOS QUE SALIR A GANAR EL SÁBADO» ANTE AMELIANO. EL OSO TAMBIÉN QUIERE PLATA… LA DEL 15 🐻",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/libertad-quiere-el-segundo-puesto"
     },
     {
       "tema": "futbol",
-      "texto": "OLIMPIA, NACIONAL, LIBERTAD Y RECOLETA YA TIENEN LIBERTADORES 2027; EL ÚLTIMO CUPO A LA SUDAMERICANA ES ENTRE AMELIANO Y 2 DE MAYO. EL CHANCHO YA CLASIFICÓ: A LA ÚLTIMA CHIPA 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/11/30/los-cupos-a-las-copas-2027-los-clasificados-a-libertadores-y-a-sudamericana/"
+      "texto": "OLIMPIA: FERNANDO CARDOZO TIENE OFERTAS DE BOCA, ESTUDIANTES Y BRASIL, Y DELMÁS TENDRÍA ENCAMINADA SU SALIDA AL ARSENAL. EL CONEJO EN BICI NO SE VA: NO LE DA EL PEDAL 🚲",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/olimpia-cardozo-y-delmas-con-futuro-incierto-para-el-2027"
     },
     {
       "tema": "futbol",
-      "texto": "LA ALBIRROJA DE ALFARO HACE HOY Y MAÑANA UN MICROCICLO EN YPANÉ CON 24 CONVOCADOS. EN EL TALLER EL MICROCICLO ES EL TERERÉ: RONDA, CEBADA Y OTRA RONDA 🧉",
+      "texto": "LA CONMEBOL DESIGNÓ A PARAGUAY SEDE DE NUEVE TORNEOS CONTINENTALES ENTRE 2027 Y 2028. EL CHANCHO SE OFRECIÓ DE SEDE PERMANENTE… DEL TORNEO DE CHIPA 🐷",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/seleccion-paraguaya/2026/11/29/gustavo-alfaro-presento-la-lista-de-convocados-para-el-microciclo-de-la-albirroja-en-ypane/"
+      "url": "https://www.abc.com.py/deportes/futbol/internacional/2026/11/30/paraguay-sera-sede-de-nueve-torneos-continentales-entre-2027-y-2028/"
+    },
+    {
+      "tema": "deportes",
+      "texto": "LUQUEÑO GOLEÓ 8-3 A GUAICAMACUTO Y YA ESTÁ EN CUARTOS DE LA LIBERTADORES DE FÚTBOL PLAYA; HOY 14:00 JUEGA ANTE TITO DRAGO. EL PATO PROBÓ EN LA ARENA… Y SE CAYÓ 🦆",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/polideportivo/2026/11/30/luqueno-golea-y-se-mete-anticipadamente-en-los-cuartos-de-final-de-la-libertadores-de-futbol-playa/"
     },
     {
       "tema": "politica",
-      "texto": "CON 38 MOVIMIENTOS ANOTADOS, LA ANR CERRABA HOY A LAS 13:00 LA PRIMERA ETAPA DE INSCRIPCIÓN PARA SUS INTERNAS DE DICIEMBRE DE 2027. EL LORO YA ARMÓ EL SUYO: «MOVIMIENTO REPITO» 🦜",
+      "texto": "LA COMISIÓN DE ASUNTOS ECONÓMICOS DE DIPUTADOS RECIBIÓ A LOVERA Y AL BCP POR UENO; EL INFORME VA HOY AL PLENO. EL PÁJARO SABIO TOMA NOTA DESDE LA VIGA 🦉",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/11/30/con-38-movimientos-inscriptos-la-anr-cierra-este-lunes-el-registro-para-las-internas/"
+      "url": "https://www.lanacion.com.py/politica/2026/11/30/diputados-analiza-situacion-de-ueno-bank-y-mecanismos-de-recuperacion-de-depositos/"
     },
     {
       "tema": "politica",
-      "texto": "MAÑANA DIPUTADOS ELIGE 6 TITULARES Y 6 SUPLENTES PARA LA COMISIÓN PERMANENTE DEL RECESO. EL SUPLENTE DEL TALLER ES EL CONEJO EN BICI: LLEGA CUANDO YA TERMINÓ EL TURNO 🚲",
+      "texto": "DIPUTADOS PIDE EL PARECER DEL TSJE ANTES DE DICTAMINAR SOBRE INSCRIBIR A PARAGUAYOS DEL EXTERIOR AL RENOVAR SU CÉDULA. EL LORO YA SE INSCRIBIÓ: «¡PRESENTE, PRESENTE!» 🦜",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/11/30/elegiran-a-miembros-de-la-comision-permanente/"
+      "url": "https://www.lanacion.com.py/politica/2026/11/30/diputados-piden-parecer-al-tsje-sobre-inscripcion-electoral-de-paraguayos-en-el-exterior/"
     },
     {
       "tema": "politica",
-      "texto": "«SUEÑO PARAGUAYO», UN NUEVO ESPACIO CIUDADANO, PROPONE UN PACTO DE DESARROLLO A 10 AÑOS. EL OSO YA FIRMÓ SU PROPIO PACTO A LARGO PLAZO: SIESTA DE 13 A 14, SIN FALTA 🐻",
+      "texto": "ALLIANA TIENE HOY CUATRO REUNIONES EN MBURUVICHA RÓGA, ENTRE ELLAS CON PETROPAR A LAS 11:00. LA AGENDA DEL TALLER: 10:00 TERERÉ, 11:00 TERERÉ, 12:00 CHIPA 🧉",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/11/29/sueno-paraguayo-lanzan-proyecto-de-pacto-nacional-por-un-nuevo-modelo-de-desarrollo/"
+      "url": "https://www.abc.com.py/politica/2026/11/30/pedro-alliana-su-agenda-oficial-para-el-dia-01-de-diciembre/"
     },
     {
       "tema": "economia",
-      "texto": "EL AGUINALDO ES TODO LO COBRADO EN EL AÑO DIVIDIDO POR 12 Y DEBE PAGARSE ANTES DEL 31 DE DICIEMBRE. EL PULPO YA HIZO LA CUENTA CON LOS 8 BRAZOS: «¡SEEEEEE!» 🐙",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/economia/2026/11/30/hasta-cuando-me-pueden-pagar-el-aguinaldo/"
+      "texto": "EL BCP REVISÓ AL ALZA EL CRECIMIENTO DE 2025: 7,1% (ANTES 6,6%) Y PROYECTA 5% PARA 2026. EL PULPO, CONSULTADO SI SU PRODUCTIVIDAD TAMBIÉN CRECIÓ: «¡SEEEEEE!» 🐙",
+      "fuente": "EFE / Infobae",
+      "url": "https://www.infobae.com/america/agencias/2026/11/30/banco-central-revisa-al-alza-el-crecimiento-del-pib-de-paraguay-de-2025-hasta-el-71/"
     },
     {
       "tema": "economia",
-      "texto": "UENO: UNOS 1.100 CLIENTES, MIPYMES INCLUIDAS, ESPERAN ESTA SEMANA LA LUZ VERDE PARA PASAR SUS FONDOS A OTRA ENTIDAD. EL PÁJARO SABIO SIGUE AHORRANDO EN SU NIDO 🦉",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/economia/2026/11/30/se-espera-luz-verde-para-transferir-depositos-a-ahorristas-y-mipymes-pendientes-esta-semana/"
+      "texto": "EL BCP MANTIENE LA TASA DE POLÍTICA MONETARIA EN 5,50% CON INFLACIÓN INTERANUAL DE 1,7%. EN EL TALLER LA ÚNICA TASA QUE IMPORTA ES LA DEL AGUINALDO DEL 15: 100% 💰",
+      "fuente": "1000 Noticias",
+      "url": "https://1000noticias.com.py/2026/11/30/banco-central-mantiene-tasas-de-interes-y-destaca-estabilidad-de-precios-en-el-pais/"
     },
     {
       "tema": "economia",
-      "texto": "LA EXPO AGRODINÁMICA ARRANCA MAÑANA EN HOHENAU CON MÁS DE 450 EMPRESAS Y TEST DRIVE DE MAQUINARIAS. EL MONO YA SE ANOTÓ PARA PROBAR UN TRACTOR… CON EL FRENO DE MANO PUESTO 🐒",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/negocios/2026/11/30/agrodinamica-con-450-empresas-arranca-manana-la-feria-de-tecnologia-y-produccion-mas-grande-del-pais/"
+      "texto": "ECONOMISTAS ADVIERTEN QUE CON EL PGN 2027 LA DEUDA PASARÍA DEL 35% AL 38% DEL PIB. EL MONO TAMBIÉN TIENE DEUDA: 14 OT ATRASADAS Y UN PREVENTIVO SIN HACER 🐒",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/mas-deudas-y-dudas-sobre-los-ingresos-ponen-presion-al-pgn-2027-advierten-expertos"
     },
     {
       "tema": "clima",
-      "texto": "METEOROLOGÍA: MARTES DE 35° CON SENSACIÓN DE HASTA 38°; LAS TORMENTAS LLEGAN A ASUNCIÓN ENTRE LA MADRUGADA Y LA MAÑANA DEL MIÉRCOLES. LAS GOTERAS YA HACEN PRETEMPORADA ⛈️",
-      "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/11/30/meteorologia-advierte-sobre-tormentas-y-mucha-agua-entre-la-noche-del-martes-y-madrugada-del-miercoles/"
-    },
-    {
-      "tema": "actualidad",
-      "texto": "COMERCIANTES DE CAACUPÉ ESPERAN BUENAS VENTAS EL 7 Y 8 DE DICIEMBRE: CHIPA CHICA A G. 2.000 Y GRANDE A G. 5.000. EL CHANCHO YA PIDIÓ EL AGUINALDO POR ADELANTADO 🐷",
+      "texto": "METEOROLOGÍA: TORMENTAS DISPERSAS HOY, INCLUIDA ASUNCIÓN, MÁXIMA DE 33° Y ALERTA EN EL CHACO; EL MIÉRCOLES SIGUE LA LLUVIA. EL RATÓN YA MUDÓ SU ESCONDITE LEJOS DE LAS GOTERAS ⛈️",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/viajes/2026/11/30/la-fe-tambien-mueve-la-economia-comerciantes-de-caacupe-esperan-una-temporada-de-buenas-ventas/"
+      "url": "https://www.abc.com.py/clima/2026/12/01/alerta-de-tormentas-en-paraguay-cuales-serian-las-zonas-afectadas-este-martes/"
     }
   ]
 }
