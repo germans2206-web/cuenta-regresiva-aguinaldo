@@ -1,78 +1,17 @@
 {
-  "fecha": "2026-12-01",
-  "generado": "2026-12-01T15:00:00-03:00",
+  "fecha": "2026-12-02",
+  "generado": "2026-12-02T06:00:00-03:00",
   "noticias": [
-    {
-      "tema": "politica",
-      "texto": "LATORRE CONVOCA A SESIÓN EXTRAORDINARIA MAÑANA 9:00 PARA TRATAR EL PGN 2027 DE G. 165,3 BILLONES, PORQUE EL 8 ES FERIADO. EL PÁJARO SABIO YA ADELANTÓ SU SIESTA 🦉",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/01/diputados-convoca-a-sesion-extraordinaria-para-tratar-el-pgn/"
-    },
-    {
-      "tema": "politica",
-      "texto": "ALLIANA ANUNCIÓ UNA REBAJA DE G. 300 EN EL DIÉSEL DE PETROPAR: EL TIPO III QUEDA A G. 8.685. EL CONEJO EN BICI CELEBRA IGUAL: ÉL ANDA A PURO TERERÉ 🚲",
-      "fuente": "EFE / ABC Color",
-      "url": "https://www.abc.com.py/internacionales/2026/12/01/pedro-alliana-anuncia-la-reduccion-del-precio-del-diesel-en-paraguay/"
-    },
-    {
-      "tema": "politica",
-      "texto": "EL MINISTRO FRETES PIDIÓ A LOS PARLAMENTARIOS G. 460.000 MILLONES PARA SALARIOS DE DICIEMBRE Y AGUINALDOS DEL PERSONAL DE BLANCO. EN EL TALLER TODOS DICEN: «HENDAPAITÉMA» 💰",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/01/salud-pide-g-460000-millones-para-salarios-de-diciembre-y-aguinaldos-de-personal-de-blanco/"
-    },
-    {
-      "tema": "economia",
-      "texto": "EL EXMINISTRO MANUEL FERREIRA ADVIERTE QUE UN ENDEUDAMIENTO DE USD 480 MILLONES SUBIRÍA EL DÉFICIT AL 4% DEL PIB. EL OSO ADVIERTE LO SUYO: SIN CHIPA NO HAY PRODUCTIVIDAD 🐻",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/economia/2026/12/01/economista-advierte-riesgo-fiscal-por-deuda-de-usd-480-millones-y-pide-transparentar-el-uso-de-los-fondos/"
-    },
-    {
-      "tema": "economia",
-      "texto": "UN ESTUDIO DE CAPTURA CONSULTING DICE QUE LA CLASE MEDIA PASÓ DEL 38% AL 44% DE LOS HOGARES ENTRE 2022 Y 2026. EL CHANCHO SUBIÓ DE CLASE: AHORA PIDE CHIPA CON QUESO EXTRA 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/empresariales/2026/12/01/clase-media-crece-y-redefine-su-forma-de-consumo-en-paraguay/"
-    },
-    {
-      "tema": "economia",
-      "texto": "EL BCP AMPLIÓ HASTA EL 18 DE DICIEMBRE LA EXONERACIÓN DE INTERESES MORATORIOS PARA DEUDORES DE UENO. EL RATÓN PIDE LO MISMO PARA DEVOLVER LOS REPUESTOS: «HASTA EL 18, PORFA» 🐭",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/negocios/2026/12/01/creditos-otorgados-por-ueno-bcp-extiende-plazo-sin-multas-hasta-el-18-de-diciembre/"
-    },
-    {
-      "tema": "clima",
-      "texto": "METEOROLOGÍA: TORMENTAS DE 60 A 90 MM, RÁFAGAS DE HASTA 90 KM/H Y POSIBLE GRANIZO ESTE MARTES. EL PATO SALIÓ A PROBAR EL VIENTO… Y LO ENCONTRARON EN LA OTRA CUADRA 🦆",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/pais/2026/12/01/meteorologia-diciembre-empieza-con-calor-y-precipitaciones-intensas/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "ALFARO QUIERE AMPLIAR EL UNIVERSO DE LA ALBIRROJA CON JUGADORES LOCALES DE 17 A 23 AÑOS, UNO O DOS POR PUESTO. EL LORO SE PROBÓ DE VOLANTE: «¡PASALA, PASALA!» 🦜",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/alfaro-busca-ampliar-universo-de-convocables-a-la-albirroja-con-futbolistas-locales"
-    },
-    {
-      "tema": "futbol",
-      "texto": "¡LOS KARAPE CAMPEONES DEL MUNDO! PARAGUAY GANÓ EL MUNDIAL DE TALLA BAJA ANTE MARRUECOS Y PEDRO RUIZ HIZO 14 GOLES. EL PINSCHER, EMOCIONADO: «¡LOS CHIQUITOS TAMBIÉN PODEMOS!» 🐕",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/la-extraordinaria-campana-de-los-karape"
-    },
-    {
-      "tema": "futbol",
-      "texto": "SÁBADO 18:00, EN SIMULTÁNEO: 2 DE MAYO-NACIONAL Y AMELIANO-LIBERTAD DEFINEN EL ÚLTIMO CUPO A LA SUDAMERICANA. EL PULPO VA A MIRAR LOS DOS… CON UN OJO EN CADA TELE: «¡SEEEEEE!» 🐙",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/programan-la-ultima-fecha-del-torneo"
-    },
-    {
-      "tema": "futbol",
-      "texto": "NORMAN RIEDER, DE TRINIDENSE: «ESTAMOS UN POCO DOLIDOS» POR NO LLEGAR A LIBERTADORES, PERO VALORA LA SUDAMERICANA. COMO CERRAR LA OT SIN EL PREVENTIVO: SIRVE, PERO DUELE 📋",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/el-triqui-queria-un-poco-mas"
-    },
-    {
-      "tema": "futbol",
-      "texto": "MARCOS GÓMEZ, DE 2 DE MAYO, SE SUMÓ AL MICROCICLO DE ALFARO: «UN ORGULLO SIEMPRE EL ESTAR EN LA SELECCIÓN». EL MONO TAMBIÉN SE SIENTE CONVOCADO… CUANDO HAY RONDA DE TERERÉ 🐒",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/marcos-gomez-en-la-seleccion-hay-que-aprovechar-al-maximo"
-    }
+    { "tema": "politica", "texto": "DIPUTADOS TRATA HOY DESDE LAS 9:00, EN SESIÓN EXTRAORDINARIA, LOS CAMBIOS DEL SENADO AL PGN 2027. EL CHANCHO YA PRESENTÓ SU AMPLIACIÓN: PARTIDA CHIPA, URGENTE 🐷", "fuente": "Última Hora", "url": "https://www.ultimahora.com/pgn-2027-sera-estudiado-este-miercoles-en-su-segunda-vuelta-en-diputados" },
+    { "tema": "politica", "texto": "EL SENADO DIO ACUERDO A FERNANDO ESCOBAR Y GERARDO RUIZ DÍAZ COMO DIRECTORES DEL BCP Y COMPLETÓ LAS VACANCIAS. EN EL TALLER EL DIRECTORIO ES EL OSO… Y SIEMPRE HAY QUÓRUM 🐻", "fuente": "ABC Color", "url": "https://www.abc.com.py/politica/2026/12/01/senado-completa-vacancias-en-el-bcp-tras-barrida-por-el-caso-ueno/" },
+    { "tema": "politica", "texto": "ALLIANA INAUGURA HOY A LAS 14:00 EL «EDIFICIO PYTYVÕ», NUEVA SEDE DEL PODER JUDICIAL EN SAJONIA. EL RATÓN PREGUNTA SI TIENE DEPÓSITO DE REPUESTOS… PARA MUDARSE 🐭", "fuente": "ABC Color", "url": "https://www.abc.com.py/politica/2026/12/01/pedro-alliana-su-agenda-oficial-para-el-dia-02-de-diciembre/" },
+    { "tema": "economia", "texto": "S&P MANTUVO LA NOTA DE PARAGUAY EN BBB-, GRADO DE INVERSIÓN, CON PERSPECTIVA ESTABLE. EL PÁJARO SABIO SE AUTOCALIFICÓ: «AAA, CON TERERÉ INCLUIDO» 🦉", "fuente": "ABC Color", "url": "https://www.abc.com.py/economia/2026/12/01/sp-mantiene-grado-de-inversion-de-paraguay-en-bbb-con-perspectiva-estable/" },
+    { "tema": "economia", "texto": "EL PARQUE AUTOMOTOR LLEGÓ A 3.134.037 VEHÍCULOS EN 2024 Y CENTRAL, ALTO PARANÁ Y ASUNCIÓN CONCENTRAN EL 63,3%. EL CONEJO EN BICI NO FIGURA: CIRCULA SIN CHAPA 🚲", "fuente": "ABC Color", "url": "https://www.abc.com.py/economia/2026/12/02/central-alto-parana-y-asuncion-con-mas-del-60-del-parque-automotor/" },
+    { "tema": "clima", "texto": "ALERTA DE TIEMPO SEVERO: LLUVIAS INTENSAS, TORMENTAS Y POSIBLE GRANIZO EN ASUNCIÓN Y GRAN PARTE DEL PAÍS; MEJORA AL FINAL DEL DÍA. LAS GOTERAS DEL TALLER HACEN HORAS EXTRA ⛈️", "fuente": "ABC Color", "url": "https://www.abc.com.py/clima/2026/12/02/tormentas-y-granizos-asi-estara-el-tiempo-este-miercoles/" },
+    { "tema": "futbol", "texto": "JUEVES 19:00 EN LA ARBOLEDA: RUBIO ÑU-CERRO, CON GIANCARLOS JULIADOZA DE ÁRBITRO, ABRE LA ÚLTIMA FECHA DEL CLAUSURA. EL PINSCHER YA PIDIÓ VAR PARA LA RONDA DE TERERÉ 🐕", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/12/01/los-arbitros-designados-para-la-ultima-fecha-del-torneo-clausura-2026/" },
+    { "tema": "futbol", "texto": "VIERNES DE CAMPEÓN: OLIMPIA RECIBE A SAN LORENZO A LAS 17:30 Y GUARANÍ-TRINIDENSE JUEGAN A LAS 20:00. EL PULPO YA ENSAYA CON LOS 8 BRAZOS ARRIBA: «¡SEEEEEE!» 🐙", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/12/01/los-arbitros-designados-para-la-ultima-fecha-del-torneo-clausura-2026/" },
+    { "tema": "futbol", "texto": "SÁBADO 18:00: BLAS ROMERO DIRIGE 2 DE MAYO-NACIONAL Y JUAN GABRIEL BENÍTEZ, AMELIANO-LIBERTAD, CON EL ÚLTIMO CUPO A LA SUDAMERICANA EN JUEGO. EL LORO YA PITA TODO: «¡FALTA!» 🦜", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/12/01/los-arbitros-designados-para-la-ultima-fecha-del-torneo-clausura-2026/" },
+    { "tema": "futbol", "texto": "CHIQUI ARCE PIDIÓ UN EXTREMO DERECHO Y UN CENTRODELANTERO, PARAGUAYOS, PARA EL GUARANÍ 2027. EL MONO SE POSTULÓ DE EXTREMO: CORRE RÁPIDO… CUANDO LLEGA LA CHIPA 🐒", "fuente": "Versus", "url": "https://www.vssports.com.py/versus/2026/12/01/chiqui-arce-busca-atacantes-paraguayos-para-reforzar-guarani" },
+    { "tema": "futbol", "texto": "GUSTAVO COSTAS VIAJÓ A BUENOS AIRES PARA UN HOMENAJE Y EL JUEVES DIRIGE A CERRO ANTE RUBIO ÑU: «HAY QUE ESTAR TRANQUILO». EL PATO TOMÓ NOTA… Y SE TROPEZÓ CON EL GATO HIDRÁULICO 🦆", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/12/01/hay-gente-que-se-dedica-al-futbol-que-no-es-de-futbol-y-tiene-horrores/" }
   ]
 }
