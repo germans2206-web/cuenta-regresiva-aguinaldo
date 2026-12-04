@@ -1,17 +1,72 @@
 {
   "fecha": "2026-12-04",
-  "generado": "2026-12-04T05:54:00-03:00",
+  "generado": "2026-12-04T14:55:00-03:00",
   "noticias": [
-    {"tema": "politica", "texto": "HOY EN MONTEVIDEO SE REÚNEN LOS PRESIDENTES DEL MERCOSUR Y A LAS 12:45 LA PRESIDENCIA PRO TEMPORE PASA A ARGENTINA. EL LORO YA PIDIÓ LA PRO TEMPORE DE LA RONDA DE TERERÉ 🦜", "fuente": "La Nación", "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/04/mercosur-reune-a-cancilleres-y-ministros-de-economia/"},
-    {"tema": "politica", "texto": "COMISIONES DEL SENADO SACARON LOS BONOS POR G. 300.000 MILLONES DEL PROYECTO DEL FONDO DE GARANTÍA; EL PLENO LO TRATA EL 9. EL PÁJARO SABIO: «PRIMERO LIQUIDAR, DESPUÉS CONTAR» 🦉", "fuente": "ABC Color", "url": "https://www.abc.com.py/economia/2026/12/03/fondo-de-garantia-comisiones-del-senado-rechazan-emision-de-bonos-para-restituir-recursos/"},
-    {"tema": "politica", "texto": "EL EJECUTIVO ENVIÓ AL CONGRESO UN PROYECTO PARA AGILIZAR LA LIQUIDACIÓN DE UENO, EN HASTA 180 DÍAS. EL RATÓN TAMBIÉN AGILIZA: VACIÓ LA CAJA DE TORNILLOS EN 3 MINUTOS 🐭", "fuente": "La Nación", "url": "https://www.lanacion.com.py/negocios/2026/12/03/caso-ueno-bank-bcp-confirma-deficit-de-usd-1900-millones-y-aplica-transferencia-de-activos/"},
-    {"tema": "economia", "texto": "BCP: UENO TIENE UN DÉFICIT DE USD 1.900 MILLONES; HOY SE PREVÉ ADJUDICAR LA PRIMERA LICITACIÓN Y PAGAR HASTA G. 250 MILLONES MÁS POR AHORRISTA. EL PULPO: «¡SEEEEEE!» 🐙", "fuente": "La Nación", "url": "https://www.lanacion.com.py/negocios/2026/12/03/caso-ueno-bank-bcp-confirma-deficit-de-usd-1900-millones-y-aplica-transferencia-de-activos/"},
-    {"tema": "futbol", "texto": "CERRO SE DESPIDIÓ DEL CLAUSURA GANÁNDOLE 3-2 A RUBIO ÑU EN LA ARBOLEDA, CON DOBLETE DE VEGETTI. EL MONO FESTEJÓ CON LA ÚLTIMA CHIPA… QUE ERA DEL OSO 🐒", "fuente": "1000 Noticias", "url": "https://1000noticias.com.py/2026/12/03/el-ciclon-se-despide-del-clausura-con-triunfo-3-2-ante-rubio-nu/"},
-    {"tema": "futbol", "texto": "VEGETTI CIERRA EL AÑO CON 10 GOLES EN EL CLAUSURA Y 17 EN 2026: «AHORA… SOLAMENTE DESCANSAR». EL OSO COINCIDE Y YA COLGÓ LA HAMACA EN EL FOSO 🐻", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/12/03/pablo-vegetti-es-lindo-cerrar-el-ano-ganando-y-con-dos-goles-pero-la-felicidad-no-es-completa/"},
-    {"tema": "futbol", "texto": "HOY 17:30 EN EL DEFENSORES, EL CAMPEÓN OLIMPIA CIERRA ANTE SAN LORENZO Y QUIERE LLEGAR A 100 PUNTOS EN EL AÑO: TIENE 97. EL CHANCHO TAMBIÉN VA POR 100… CHIPAS 🐷", "fuente": "La Nación", "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/04/dificil-que-siga-eduardo-delmas/"},
-    {"tema": "futbol", "texto": "VITAMINA SÁNCHEZ VE «DIFÍCIL» CONTAR CON EDUARDO DELMÁS, DE 19 AÑOS, EN 2027: «ES MUY APETECIBLE PARA CUALQUIER CLUB». EL PINSCHER YA LE CUIDA LA PUERTA DEL TALLER 🐕", "fuente": "La Nación", "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/04/dificil-que-siga-eduardo-delmas/"},
-    {"tema": "futbol", "texto": "HOY 20:00 EN LA ARBOLEDA, GUARANÍ RECIBE A TRINIDENSE EN LA ÚLTIMA FECHA DEL CLAUSURA. EL PATO PROMETE VERLO ENTERO… SI NO SE TROPIEZA CON EL CABLE DE LA TELE 🦆", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/11/30/torneo-clausura-2026-dias-horarios-y-partidos-de-la-ultima-fecha/"},
-    {"tema": "clima", "texto": "VIERNES FRESCO A CÁLIDO: EN ASUNCIÓN ENTRE 18 Y 28 °C, NUBLADO Y SIN LLUVIAS PARA LA CAPITAL; POSIBLES TORMENTAS EN EL NORTE. CLIMA IDEAL PARA EL TERERÉ DE LA OT 🧉", "fuente": "ABC Color", "url": "https://www.abc.com.py/clima/2026/12/04/meteorologia-como-estara-el-tiempo-este-viernes/"},
-    {"tema": "actualidad", "texto": "MÁS DE 7.000 POLICÍAS REFORZARÁN LA SEGURIDAD EN EL FIN DE SEMANA LARGO DE CAACUPÉ, 5.000 EN CORDILLERA Y ALREDEDORES. EL CONEJO EN BICI YA PIDIÓ ESCOLTA PARA PEREGRINAR 🚲", "fuente": "La Nación", "url": "https://www.lanacion.com.py/pais/2026/12/03/mas-de-7000-policias-reforzaran-la-seguridad-durante-el-fin-de-semana-largo-en-paraguay/"}
+    {
+      "tema": "politica",
+      "texto": "UNOS 20 PARTIDOS DE OPOSICIÓN FIRMARÁN EL MARTES 15 A LAS 10:00 UN ACUERDO PARA IR UNIDOS EN 2028. ESE DÍA EN EL TALLER SE FIRMA OTRA COSA: EL RECIBO DEL AGUINALDO 💰",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/04/elecciones-2028-oposicion-firmara-acuerdo-el-proximo-15-de-diciembre-confirma-senador/"
+    },
+    {
+      "tema": "politica",
+      "texto": "ALLIANA Y LULA SE REUNIERON EN MONTEVIDEO: LOS EQUIPOS DE ITAIPÚ Y EL ANEXO C SE VEN EL 16 EN BRASILIA. EL PÁJARO SABIO YA LE CAMBIÓ LAS PILAS A LA CALCULADORA 🦉",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/04/alliana-asistira-en-enero-a-la-investidura-de-lula-en-brasil/"
+    },
+    {
+      "tema": "politica",
+      "texto": "EL SENADOR DERLIS MAIDANA SERÁ EL NUEVO MINISTRO DE EDUCACIÓN Y ASUMIRÁ A LA VUELTA DEL VIAJE DE ALLIANA AL VATICANO. EL LORO YA REPASA LA TABLA DEL 15 🦜",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/04/alliana-anuncia-cambios-ida-a-caacupe-y-vaticano/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "OLIMPIA, CON 17 PARTIDOS SIN PERDER Y 97 PUNTOS, RECIBE HOY 17:30 A SAN LORENZO EN EL DEFENSORES: GANANDO LLEGA A 100. EL PULPO YA TIENE EL «¡SEEEEEE!» PRECALENTADO 🐙",
+      "fuente": "RDN",
+      "url": "https://www.rdn.com.py/2026/12/04/olimpia-va-por-los-100-puntos-ante-sportivo-san-lorenzo/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "GUARANÍ Y TRINIDENSE CIERRAN HOY 20:00 EN LA ARBOLEDA, LOS DOS CON LA SUDAMERICANA YA EN EL BOLSILLO. PARTIDO SIN PRESIÓN, COMO LA ÚLTIMA OT DEL VIERNES 📋",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/12/04/guarani-y-trinidense-cierran-el-ano-con-pasaje-a-la-sudamericana-en-el-bolsillo/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "GUSTAVO COSTAS PIENSA EN EL 2027 DE CERRO: «DESDE HOY SE TIENE QUE EMPEZAR A GANAR EL CAMPEONATO». EL CHANCHO TAMBIÉN ARRANCA HOY… LA DIETA DEL 2 DE ENERO 🐷",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/12/04/gustavo-costas-desde-hoy-se-tiene-que-empezar-a-ganar-el-campeonato/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "LIBERTAD TIENE EN LA MIRA A GUSTAVO VELÁZQUEZ (CERRO) Y CARLOS SEBASTIÁN FERREIRA (OLIMPIA), QUE TERMINAN CONTRATO EN DICIEMBRE. EL RATÓN TAMBIÉN BUSCA REPUESTOS LIBRES 🐭",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/03/libertad-tiene-en-la-mira-a-un-jugador-que-no-sigue-en-olimpia/"
+    },
+    {
+      "tema": "economia",
+      "texto": "UENO: TRAS EL PRIMER LOTE DE HASTA G. 250 MILLONES, LA SEGUNDA LICITACIÓN DEL BCP APUNTA A DEVOLVER HASTA G. 5.000 MILLONES POR DEPOSITANTE. EL PINSCHER POR FIN DEJÓ DE TEMBLAR 🐕",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/"
+    },
+    {
+      "tema": "economia",
+      "texto": "PETROPAR REBAJA G. 500 POR LITRO EN TODAS SUS NAFTAS DE ESTE VIERNES AL DOMINGO, EN ESTACIONES ADHERIDAS. EL PATO YA LLENÓ EL TANQUE… DE LA CORTADORA DE PASTO 🦆",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/economia/2026/12/03/alliana-anuncia-reduccion-de-g-500-en-naftas-de-petropar-durante-este-fin-de-semana/"
+    },
+    {
+      "tema": "clima",
+      "texto": "FINDE LARGO: EL DOMINGO ES EL DÍA MÁS INESTABLE, CON TORMENTAS; EL LUNES 7 EN CAACUPÉ, 21 A 31 °C Y SIN LLUVIAS. EL MONO YA ESTÁ CON EL BALDE BAJO LA GOTERA DEL FOSO 🐒",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/04/pronostico-del-tiempo-para-el-fin-de-semana-largo-lluvias-calor-y-como-estara-el-clima-en-caacupe/"
+    },
+    {
+      "tema": "actualidad",
+      "texto": "CAACUPÉ ESPERA MÁS DE 3 MILLONES DE PEREGRINOS Y USD 30 MILLONES DE INGRESOS EN DICIEMBRE, CON PICO EL 7 Y 8. LA CHIPERA DEL TALLER YA TRIPLICÓ EL PEDIDO 🧺",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/"
+    }
   ]
 }
