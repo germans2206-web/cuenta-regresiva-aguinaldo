@@ -1,66 +1,18 @@
 {
   "fecha": "2026-12-05",
-  "generado": "2026-12-05T05:59:00-03:00",
+  "generado": "2026-12-05T14:59:00-03:00",
   "noticias": [
-    {
-      "tema": "futbol",
-      "texto": "OLIMPIA ALCANZÓ LOS 100 PUNTOS Y LLEGA ENTONADO A LA SUPERCOPA PARAGUAY. EL OSO PIDIÓ FESTEJAR CON UNA CHIPA POR PUNTO… Y YA VA POR LA 37 🐻",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/12/04/olimpia-alcanza-los-100-puntos-y-llega-entonado-a-la-supercopa-paraguay/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "SPORTIVO TRINIDENSE EMPATÓ A GUARANÍ SOBRE EL FINAL EN LA ARBOLEDA Y CERRARON EL CLAUSURA IGUALADOS. COMO LAS OT DEL TALLER: TODO SE RESUELVE EN EL ÚLTIMO MINUTO ⏱️",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/12/04/sportivo-trinidense-empata-a-guarani-sobre-el-final-en-la-arboleda/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "HOY 2 DE MAYO Y NACIONAL VAN A TODO O NADA POR EL VICECAMPEONATO Y LA ÚLTIMA PLAZA A LA SUDAMERICANA. EL PINSCHER YA TIEMBLA DOBLE: POR EL PARTIDO Y POR LOS COHETES 🐕",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/12/05/el-2-de-mayo-y-nacional-a-todo-o-nada-por-el-vicecampeonato-y-la-ultima-plaza-a-la-sudamericana/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "AMELIANO Y LIBERTAD CHOCAN HOY EN VILLETA CON LA VENTAJA EN SUS MANOS POR SUDAMERICANA Y SUBCAMPEONATO. EL MONO TAMBIÉN TIENE VENTAJA: LLEGÓ PRIMERO A LA CONSERVADORA 🐒",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/12/05/ameliano-y-libertad-chocan-en-villeta-con-la-ventaja-en-sus-manos-por-sudamericana-y-el-subcampeonato/"
-    },
-    {
-      "tema": "politica",
-      "texto": "ANTE EL MERCOSUR, EL PRESIDENTE ALLIANA DIJO QUE «PARAGUAY ESTÁ DE PIE». EL PATO TAMBIÉN… SALVO CUANDO EL PISO DEL FOSO ESTÁ RECIÉN TRAPEADO 🦆",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/04/paraguay-esta-de-pie-dice-alliana-al-mercosur-tras-la-caida-de-pena-y-ueno/"
-    },
-    {
-      "tema": "politica",
-      "texto": "ALLIANA VIAJARÁ A BOLIVIA PARA REACTIVAR EL MECANISMO URUPABOL. EL LORO PREGUNTA SI ES UN REPUESTO NUEVO Y SI HAY QUE CARGARLO EN LA OT 🦜",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/04/alliana-viajara-a-bolivia-para-reactivar-el-mecanismo-urupabol/"
-    },
-    {
-      "tema": "politica",
-      "texto": "CASO UENO: SEGÚN SU ABOGADO, SANTIAGO PEÑA VOLVERÁ A DECLARAR ANTE LA FISCALÍA. EN EL TALLER LA ÚNICA DECLARACIÓN PENDIENTE ES LA DEL AGUINALDO DEL 15 💰",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/04/ueno-santiago-pena-volvera-a-declarar-ante-la-fiscalia-anuncia-su-abogado/"
-    },
-    {
-      "tema": "economia",
-      "texto": "PARAGUAY MANTIENE UNO DE LOS MENORES RIESGOS PAÍS DE AMÉRICA LATINA. MENOR RIESGO TODAVÍA: ESTACIONAR LEJOS DE LA GOTERA DEL FOSO 🌧️",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/economia/2026/12/05/paraguay-mantiene-uno-de-los-menores-riesgos-pais-dentro-de-america-latina/"
-    },
-    {
-      "tema": "economia",
-      "texto": "EL GOBIERNO BUSCA ADELANTAR PAGOS LABORALES A EXTRABAJADORES. EL CHANCHO PIDE QUE TAMBIÉN SE ADELANTE EL AGUINALDO DEL 15… A HOY, ANTES DEL ALMUERZO 🐷",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/gobierno-busca-adelantar-pagos-laborales-a-extrabajadores/"
-    },
-    {
-      "tema": "actualidad",
-      "texto": "CAACUPÉ EN BICI: HOY CICLISTAS PEREGRINAN DESDE ASUNCIÓN HASTA LA BASÍLICA. EL CONEJO EN BICI YA INFLÓ LAS CUBIERTAS… CON EL COMPRESOR DEL TALLER, OBVIO 🐰",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/pais/2026/11/30/caacupe-en-bici-ciclistas-peregrinaran-desde-asuncion-hasta-la-basilica-el-5-de-diciembre/"
-    }
+    { "tema": "futbol", "texto": "HOY 18:00 EN VILLETA: AMELIANO PELEA LA SUDAMERICANA Y LIBERTAD EL VICECAMPEONATO EN LA ÚLTIMA FECHA DEL CLAUSURA. EL CONEJO EN BICI YA SALIÓ… LLEGA PARA EL 2027 🐰", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/12/05/sportivo-ameliano-vs-libertad-a-que-hora-juega-y-donde-ver-hoy-en-vivo-por-la-primera-division-de-paraguay/" },
+    { "tema": "futbol", "texto": "TAMBIÉN 18:00, 2 DE MAYO RECIBE A NACIONAL EN EL RÍO PARAPITÍ: EL GALLO VA POR LA COPA Y EL TRICOLOR POR EL SUBCAMPEONATO. EL PINSCHER MIRA LOS DOS PARTIDOS A LA VEZ 🐕", "fuente": "La Nación", "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/05/dos-objetivos-en-el-cierre/" },
+    { "tema": "futbol", "texto": "VEGETTI Y ÁVALOS CERRARON EL CLAUSURA CON 10 GOLES CADA UNO; HOY VALDEZ (9), BENÍTEZ Y VERA (8) PUEDEN PASARLOS. EL PULPO CUENTA CON LOS 8 BRAZOS: «¡SEEEEEE!» 🐙", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/12/05/quienes-pueden-superar-hoy-a-pablo-vegetti-y-gabriel-avalos/" },
+    { "tema": "futbol", "texto": "SUPERCOPA: OLIMPIA JUEGA EL VIERNES 11 A LAS 20:00 EN EL DEFENSORES; EL RIVAL SALE DE RECOLETA-SOL, MAÑANA 19:00. EL OSO YA LO ANOTÓ EN LA PIZARRA DE LAS OT 🐻", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/olimpia/2026/12/04/pablo-sanchez-palpita-la-supercopa-entender-por-que-fuimos-los-mejores-y-tratar-de-sostenerlo/" },
+    { "tema": "politica", "texto": "FILIZZOLA PEDIRÁ CONVOCAR AL BCP PARA QUE EXPLIQUE CÓMO CALCULÓ EL AGUJERO DE UENO. EL PÁJARO SABIO TAMBIÉN PIDE EXPLICACIONES: ¿QUIÉN CALCULA EL AGUJERO DEL TECHO? 🦉", "fuente": "ABC Color", "url": "https://www.abc.com.py/politica/2026/12/05/filizzola-pedira-convocar-a-autoridades-del-bcp-para-explicar-el-calculo-del-agujero-de-ueno-bank/" },
+    { "tema": "politica", "texto": "CINCO DIPUTADOS LIBERALES PRESENTARON UN PROYECTO QUE INSTA AL BCP A AMPLIAR LA ASISTENCIA POR LA CRISIS DE UENO. EL CHANCHO PRESENTÓ EL SUYO: AMPLIAR LA RACIÓN DE CHIPA 🐷", "fuente": "Última Hora", "url": "https://www.ultimahora.com/diputados-instan-al-bcp-a-ampliar-medidas-de-asistencia-por-la-crisis-de-ueno" },
+    { "tema": "politica", "texto": "LA COMISIÓN DE PETICIONES DE DIPUTADOS DICTAMINÓ A FAVOR DE PEDIR AL MDS REVISAR LOS PRECIOS POR RACIÓN DE HAMBRE CERO. EL LORO PIDE INFORME DE LA YERBA DEL TERERÉ 🦜", "fuente": "Última Hora", "url": "https://www.ultimahora.com/aprueban-pedidos-de-informes-sobre-pensiones-insumos-hospitalarios-y-costos-de-hambre-cero" },
+    { "tema": "clima", "texto": "FINDE CÁLIDO E INESTABLE: SÁBADO DE 24 A 28 °C, DOMINGO DE 25 A 30 °C, CON LLUVIAS DISPERSAS; DESDE EL LUNES, HASTA 36 °C. EL PATO YA REPARTIÓ BALDES… Y PATEÓ DOS 🦆", "fuente": "La Nación", "url": "https://www.lanacion.com.py/pais/2026/12/05/meteorologia-anuncia-un-fin-de-semana-calido-humedo-y-con-lluvias-dispersas/" },
+    { "tema": "actualidad", "texto": "LA ESSAP INSTALARÁ 40 GRIFOS PÚBLICOS Y PUESTOS DE HIDRATACIÓN EN EL CAMINO A CAACUPÉ. EN EL TALLER EL PUESTO DE HIDRATACIÓN ES UNO SOLO: EL TERMO DE TERERÉ 🧉", "fuente": "Hoy", "url": "https://www.hoy.com.py/nacionales/2026/12/05/instalaran-40-grifos-publicos-y-puestos-de-hidratacion-en-caacupe" },
+    { "tema": "economia", "texto": "LOS ALMACENEROS SE SUMAN A «AHORRO EN TU BARRIO», DEL 14 AL 27 DE DICIEMBRE, CON DESCUENTOS DE 10 % A 40 %. TIMING PERFECTO: EL 15 CAE EL AGUINALDO 💰", "fuente": "La Nación", "url": "https://www.lanacion.com.py/negocios/2026/12/05/almaceneros-buscan-ampliar-su-gremio-y-sumar-comercios-a-la-campana-de-descuentos-de-diciembre/" },
+    { "tema": "tecnologia", "texto": "EN PLENO DEBATE SOBRE CENTROS DE DATOS, LA ANDE RECIBIÓ PEDIDOS POR UNOS 6.000 MW Y TIENE 750 MW DISPONIBLES. EL RATÓN TAMBIÉN PIDIÓ ENCHUFE… PARA SU TALLER CLANDESTINO 🐭", "fuente": "ABC Color", "url": "https://www.abc.com.py/negocios/2026/12/05/paraguay-entre-vender-energia-y-exportar-capacidad-de-computo/" },
+    { "tema": "cultura", "texto": "HOY 21:30 SE ENCIENDEN LAS LUCES DE NAVIDAD DEL ESTE EN EL LAGO DE LA REPÚBLICA, CON UN ÁRBOL DE 17 METROS. EL MONO YA SE OFRECIÓ PARA PONER LA ESTRELLA 🐒", "fuente": "ABC Color", "url": "https://www.abc.com.py/este/2026/12/05/hoy-comienza-la-navidad-en-el-este-con-el-encendido-oficial-de-las-luces-en-el-lago-de-la-republica/" }
   ]
 }
