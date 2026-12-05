@@ -1,72 +1,66 @@
 {
-  "fecha": "2026-12-04",
-  "generado": "2026-12-04T14:55:00-03:00",
+  "fecha": "2026-12-05",
+  "generado": "2026-12-05T05:59:00-03:00",
   "noticias": [
     {
+      "tema": "futbol",
+      "texto": "OLIMPIA ALCANZÓ LOS 100 PUNTOS Y LLEGA ENTONADO A LA SUPERCOPA PARAGUAY. EL OSO PIDIÓ FESTEJAR CON UNA CHIPA POR PUNTO… Y YA VA POR LA 37 🐻",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/12/04/olimpia-alcanza-los-100-puntos-y-llega-entonado-a-la-supercopa-paraguay/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "SPORTIVO TRINIDENSE EMPATÓ A GUARANÍ SOBRE EL FINAL EN LA ARBOLEDA Y CERRARON EL CLAUSURA IGUALADOS. COMO LAS OT DEL TALLER: TODO SE RESUELVE EN EL ÚLTIMO MINUTO ⏱️",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/12/04/sportivo-trinidense-empata-a-guarani-sobre-el-final-en-la-arboleda/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "HOY 2 DE MAYO Y NACIONAL VAN A TODO O NADA POR EL VICECAMPEONATO Y LA ÚLTIMA PLAZA A LA SUDAMERICANA. EL PINSCHER YA TIEMBLA DOBLE: POR EL PARTIDO Y POR LOS COHETES 🐕",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/12/05/el-2-de-mayo-y-nacional-a-todo-o-nada-por-el-vicecampeonato-y-la-ultima-plaza-a-la-sudamericana/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "AMELIANO Y LIBERTAD CHOCAN HOY EN VILLETA CON LA VENTAJA EN SUS MANOS POR SUDAMERICANA Y SUBCAMPEONATO. EL MONO TAMBIÉN TIENE VENTAJA: LLEGÓ PRIMERO A LA CONSERVADORA 🐒",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/2026/12/05/ameliano-y-libertad-chocan-en-villeta-con-la-ventaja-en-sus-manos-por-sudamericana-y-el-subcampeonato/"
+    },
+    {
       "tema": "politica",
-      "texto": "UNOS 20 PARTIDOS DE OPOSICIÓN FIRMARÁN EL MARTES 15 A LAS 10:00 UN ACUERDO PARA IR UNIDOS EN 2028. ESE DÍA EN EL TALLER SE FIRMA OTRA COSA: EL RECIBO DEL AGUINALDO 💰",
+      "texto": "ANTE EL MERCOSUR, EL PRESIDENTE ALLIANA DIJO QUE «PARAGUAY ESTÁ DE PIE». EL PATO TAMBIÉN… SALVO CUANDO EL PISO DEL FOSO ESTÁ RECIÉN TRAPEADO 🦆",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/04/elecciones-2028-oposicion-firmara-acuerdo-el-proximo-15-de-diciembre-confirma-senador/"
+      "url": "https://www.abc.com.py/politica/2026/12/04/paraguay-esta-de-pie-dice-alliana-al-mercosur-tras-la-caida-de-pena-y-ueno/"
     },
     {
       "tema": "politica",
-      "texto": "ALLIANA Y LULA SE REUNIERON EN MONTEVIDEO: LOS EQUIPOS DE ITAIPÚ Y EL ANEXO C SE VEN EL 16 EN BRASILIA. EL PÁJARO SABIO YA LE CAMBIÓ LAS PILAS A LA CALCULADORA 🦉",
+      "texto": "ALLIANA VIAJARÁ A BOLIVIA PARA REACTIVAR EL MECANISMO URUPABOL. EL LORO PREGUNTA SI ES UN REPUESTO NUEVO Y SI HAY QUE CARGARLO EN LA OT 🦜",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/04/alliana-asistira-en-enero-a-la-investidura-de-lula-en-brasil/"
+      "url": "https://www.abc.com.py/politica/2026/12/04/alliana-viajara-a-bolivia-para-reactivar-el-mecanismo-urupabol/"
     },
     {
       "tema": "politica",
-      "texto": "EL SENADOR DERLIS MAIDANA SERÁ EL NUEVO MINISTRO DE EDUCACIÓN Y ASUMIRÁ A LA VUELTA DEL VIAJE DE ALLIANA AL VATICANO. EL LORO YA REPASA LA TABLA DEL 15 🦜",
+      "texto": "CASO UENO: SEGÚN SU ABOGADO, SANTIAGO PEÑA VOLVERÁ A DECLARAR ANTE LA FISCALÍA. EN EL TALLER LA ÚNICA DECLARACIÓN PENDIENTE ES LA DEL AGUINALDO DEL 15 💰",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/04/alliana-anuncia-cambios-ida-a-caacupe-y-vaticano/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "OLIMPIA, CON 17 PARTIDOS SIN PERDER Y 97 PUNTOS, RECIBE HOY 17:30 A SAN LORENZO EN EL DEFENSORES: GANANDO LLEGA A 100. EL PULPO YA TIENE EL «¡SEEEEEE!» PRECALENTADO 🐙",
-      "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/04/olimpia-va-por-los-100-puntos-ante-sportivo-san-lorenzo/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "GUARANÍ Y TRINIDENSE CIERRAN HOY 20:00 EN LA ARBOLEDA, LOS DOS CON LA SUDAMERICANA YA EN EL BOLSILLO. PARTIDO SIN PRESIÓN, COMO LA ÚLTIMA OT DEL VIERNES 📋",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/2026/12/04/guarani-y-trinidense-cierran-el-ano-con-pasaje-a-la-sudamericana-en-el-bolsillo/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "GUSTAVO COSTAS PIENSA EN EL 2027 DE CERRO: «DESDE HOY SE TIENE QUE EMPEZAR A GANAR EL CAMPEONATO». EL CHANCHO TAMBIÉN ARRANCA HOY… LA DIETA DEL 2 DE ENERO 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/cerro-porteno/2026/12/04/gustavo-costas-desde-hoy-se-tiene-que-empezar-a-ganar-el-campeonato/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "LIBERTAD TIENE EN LA MIRA A GUSTAVO VELÁZQUEZ (CERRO) Y CARLOS SEBASTIÁN FERREIRA (OLIMPIA), QUE TERMINAN CONTRATO EN DICIEMBRE. EL RATÓN TAMBIÉN BUSCA REPUESTOS LIBRES 🐭",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/libertad/2026/12/03/libertad-tiene-en-la-mira-a-un-jugador-que-no-sigue-en-olimpia/"
+      "url": "https://www.abc.com.py/politica/2026/12/04/ueno-santiago-pena-volvera-a-declarar-ante-la-fiscalia-anuncia-su-abogado/"
     },
     {
       "tema": "economia",
-      "texto": "UENO: TRAS EL PRIMER LOTE DE HASTA G. 250 MILLONES, LA SEGUNDA LICITACIÓN DEL BCP APUNTA A DEVOLVER HASTA G. 5.000 MILLONES POR DEPOSITANTE. EL PINSCHER POR FIN DEJÓ DE TEMBLAR 🐕",
+      "texto": "PARAGUAY MANTIENE UNO DE LOS MENORES RIESGOS PAÍS DE AMÉRICA LATINA. MENOR RIESGO TODAVÍA: ESTACIONAR LEJOS DE LA GOTERA DEL FOSO 🌧️",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/economia/2026/12/05/paraguay-mantiene-uno-de-los-menores-riesgos-pais-dentro-de-america-latina/"
+    },
+    {
+      "tema": "economia",
+      "texto": "EL GOBIERNO BUSCA ADELANTAR PAGOS LABORALES A EXTRABAJADORES. EL CHANCHO PIDE QUE TAMBIÉN SE ADELANTE EL AGUINALDO DEL 15… A HOY, ANTES DEL ALMUERZO 🐷",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/"
-    },
-    {
-      "tema": "economia",
-      "texto": "PETROPAR REBAJA G. 500 POR LITRO EN TODAS SUS NAFTAS DE ESTE VIERNES AL DOMINGO, EN ESTACIONES ADHERIDAS. EL PATO YA LLENÓ EL TANQUE… DE LA CORTADORA DE PASTO 🦆",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/economia/2026/12/03/alliana-anuncia-reduccion-de-g-500-en-naftas-de-petropar-durante-este-fin-de-semana/"
-    },
-    {
-      "tema": "clima",
-      "texto": "FINDE LARGO: EL DOMINGO ES EL DÍA MÁS INESTABLE, CON TORMENTAS; EL LUNES 7 EN CAACUPÉ, 21 A 31 °C Y SIN LLUVIAS. EL MONO YA ESTÁ CON EL BALDE BAJO LA GOTERA DEL FOSO 🐒",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/04/pronostico-del-tiempo-para-el-fin-de-semana-largo-lluvias-calor-y-como-estara-el-clima-en-caacupe/"
+      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/05/gobierno-busca-adelantar-pagos-laborales-a-extrabajadores/"
     },
     {
       "tema": "actualidad",
-      "texto": "CAACUPÉ ESPERA MÁS DE 3 MILLONES DE PEREGRINOS Y USD 30 MILLONES DE INGRESOS EN DICIEMBRE, CON PICO EL 7 Y 8. LA CHIPERA DEL TALLER YA TRIPLICÓ EL PEDIDO 🧺",
+      "texto": "CAACUPÉ EN BICI: HOY CICLISTAS PEREGRINAN DESDE ASUNCIÓN HASTA LA BASÍLICA. EL CONEJO EN BICI YA INFLÓ LAS CUBIERTAS… CON EL COMPRESOR DEL TALLER, OBVIO 🐰",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/04/ln-pm-edicion-del-4-de-diciembre/"
+      "url": "https://www.lanacion.com.py/pais/2026/11/30/caacupe-en-bici-ciclistas-peregrinaran-desde-asuncion-hasta-la-basilica-el-5-de-diciembre/"
     }
   ]
 }
