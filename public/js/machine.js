@@ -138,6 +138,17 @@ export const machineCtl = {
   unjam() { this.svg.classList.remove('jam'); },
   start(ms = 2200) { this.svg.classList.remove('stopped', 'jam'); this.ramp(1, ms); },
   pin(visible) { const p = document.getElementById('masterPin'); if (p) p.style.opacity = visible ? 1 : 0; },
+  // Algo enganchado a un engranaje (luces enredadas, una esfera): gira con él y se frena con él
+  rider(g, svgMarkup, layer = FRONT, pad = 40) {
+    const R = Math.ceil(g.r + g.h + pad);
+    const fs = floatSvg(layer, g.cx - R, g.cy - R, R * 2, R * 2, 'gear-rot rider');
+    fs.setAttribute('viewBox', `0 0 ${R * 2} ${R * 2}`);   // coordenadas locales: el centro de la rueda es (R, R)
+    fs.innerHTML = svgMarkup;
+    const a = fs.animate([{ transform: 'rotate(0deg)' }, { transform: `rotate(${360 * g.dir}deg)` }], { duration: g.dur * 1000, iterations: Infinity });
+    a.playbackRate = this.rate;
+    gearAnims.push(a);
+    return fs;
+  },
 };
 
 function jewel(cx, cy, r, parent) {
@@ -465,6 +476,8 @@ export function buildMachine(svg, frontSvg) {
   bridge([[L[2].cx, L[2].cy], [L[3].cx, L[3].cy]], 26, br);
   bridge([[R[1].cx, R[1].cy], [R[2].cx, R[2].cy]], 30, br);
   bridge([[T[1].cx, T[1].cy], [T[2].cx, T[2].cy]], 22, br);
+
+  machineCtl.trains = trains; machineCtl.gearLayer = gearLayer; machineCtl.front = frontLayer;
 
   // Engranaje MAESTRO con su perno de oro (si falta, se para todo)
   const M = R[R.length - 1];

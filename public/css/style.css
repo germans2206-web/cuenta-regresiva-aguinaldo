@@ -453,3 +453,40 @@ body.lite .wx-rain-b { display: none; }
 .wx-chip b { color: #fff; }
 .wx-chip:empty { display: none; }
 @media (prefers-reduced-motion: reduce) { .wx-rain, .wx-sun::before, .drop, .splash { animation: none; } }
+
+/* ---------- Navidad en el taller (js/xmas.js) ---------- */
+.xmas-layer { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: visible; pointer-events: none; }
+.xmas-layer .swing { animation: xswing 3.2s ease-in-out infinite; }
+.xmas-layer .swing.slow { animation-duration: 5s; }
+@keyframes xswing { 0%, 100% { transform: rotate(-5deg); } 50% { transform: rotate(5deg); } }
+.gift-shake { animation: giftShake 6s ease-in-out infinite; }
+@keyframes giftShake { 0%, 84%, 100% { transform: rotate(0); } 86% { transform: rotate(-7deg) translateY(-6px); } 88% { transform: rotate(6deg); } 90% { transform: rotate(-5deg) translateY(-4px); } 92% { transform: rotate(3deg); } }
+#snowman .melt { animation: melt 7s ease-in-out infinite; }
+@keyframes melt { 0%, 100% { transform: scale(1, 1); } 50% { transform: scale(1.05, .95); } }
+#snowman .drip { animation: drip 1.8s ease-in infinite; }
+#snowman .drip.d2 { animation-delay: -.9s; }
+@keyframes drip { 0% { transform: translateY(0); opacity: 0; } 15% { opacity: 1; } 100% { transform: translateY(60px); opacity: 0; } }
+#snowman .minifan { animation: spin .25s linear infinite; transform-box: fill-box; transform-origin: 50% 50%; }
+.held-prop { position: absolute; overflow: visible; z-index: 2; pointer-events: none; transform-origin: 50% 100%; }
+.held-prop .fizz, #tableFlutes .fizz { animation: fizz 1.2s linear infinite; }
+.held-prop .fizz.f2, #tableFlutes .fizz.f2 { animation-delay: -.6s; }
+@keyframes fizz { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-16px); opacity: 0; } }
+.xmas-pop { position: absolute; z-index: 15; font: 800 30px/1 "Baloo 2", system-ui, sans-serif; color: #fffaf0; white-space: nowrap;
+  text-shadow: 0 0 2px #1d1612, 0 3px 0 #1d1612, 0 0 14px rgba(255,209,102,.8); pointer-events: none; }
+.xmas-pop.big { font-size: 44px; color: #ffd166; }
+.xmas-spark { position: absolute; width: 9px; height: 9px; margin: -4px 0 0 -4px; border-radius: 50%; z-index: 15; box-shadow: 0 0 10px currentColor; }
+.xmas-cork { position: absolute; width: 14px; height: 18px; margin: -9px 0 0 -7px; border-radius: 4px; background: #b98b52; border: 2px solid #1d1612; z-index: 15; }
+.xmas-falling { position: absolute; width: 14px; height: 22px; margin: -6px 0 0 -7px; border-radius: 50% 50% 48% 48%; background: var(--c); border: 2px solid #1d1612; z-index: 12;
+  box-shadow: 0 0 16px var(--c); }
+.xmas-falling::before { content: ""; position: absolute; left: 2px; top: -8px; width: 6px; height: 7px; background: #c9a45a; border: 1.5px solid #1d1612; }
+/* luces trabadas en el engranaje: tirones y parpadeo loco */
+#stage.lights-snag .xmas-bulb { animation: snagBlink .18s steps(2) infinite, snagTug .5s ease-in-out infinite; }
+#stage.lights-snag .tangle-bulbs { animation: snagBlink .14s steps(2) infinite; }
+@keyframes snagBlink { 0% { opacity: 1; } 50% { opacity: .1; } }
+@keyframes snagTug { 0%, 100% { transform: translateY(0); } 30% { transform: translateY(9px); } 60% { transform: translateY(3px); } }
+/* la tira se hamaca después de un golpe */
+#stage.lights-swing .xmas-bulb { animation: twinkle 1.6s ease-in-out infinite, lswing 1.8s ease-out; transform-origin: 50% 0%; }
+@keyframes lswing { 0% { transform: translateY(0) rotate(0); } 15% { transform: translateY(12px) rotate(.6deg); } 35% { transform: translateY(-6px) rotate(-.4deg); } 55% { transform: translateY(5px) rotate(.25deg); } 75% { transform: translateY(-2px); } 100% { transform: none; } }
+#stage.blackout .tangle-bulbs { opacity: .1; }
+body.lite .xmas-layer .swing, body.lite #snowman .melt, body.lite .held-prop .fizz, body.lite #tableFlutes .fizz { animation: none; }
+@media (prefers-reduced-motion: reduce) { .xmas-layer *, .held-prop * { animation: none !important; } }

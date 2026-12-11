@@ -3,6 +3,7 @@ import { CHARACTERS, SAGE, SAGE_FOR, AGUI_ASK, AGUI_PLANS } from './characters.j
 import { W, startWeather, onWeather } from './weather.js';
 import { buildWeatherFx, setWeatherFx, LEAKS, openLeaks, setPatched, isRainy, lightning } from './weatherfx.js';
 import { WX_LINES, WX_CHAR, wxGroup } from './weatherlines.js';
+import { buildXmas, ambientXmas, holdProp, dropProp, raiseProp, nibble, popText, sparkle, corkFly, swingLights, snag, snagPoint, dropBulb } from './xmas.js';
 
 /* ------------------------------------------------------------------
    Configuración
@@ -39,6 +40,7 @@ fit();
 
 /* ---------------- Maquinaria ---------------- */
 buildMachine($('#machine'), $('#frontProps'));
+buildXmas();
 buildWeatherFx($('#stage'), $('#bubbles'));
 
 /* ---------------- Reloj de 7 segmentos ---------------- */
@@ -141,7 +143,23 @@ const MESSAGES = [
   'EL ÚNICO AUTO DE LUJO DEL TALLER ES LA BICI DEL CONEJO 🚲',
   'SANTIAGO PEÑA NO COBRA AGUINALDO ESTE AÑO… NOSOTROS SÍ 💪',
   'EL BULÓN M24 Y LA PLATA DE UENO: NADIE LOS PUEDE SACAR 🔩',
+  '🎄 PROHIBIDO ENREDAR LAS LUCES EN LOS ENGRANAJES… OTRA VEZ',
+  '🍾 LA SIDRA DEL BRINDIS ESTÁ EN EL BALDE CON HIELO. EL RATÓN YA FUE AVISADO',
+  '🍞 SE BUSCA: EL QUE LE SACÓ TODAS LAS FRUTITAS AL PAN DULCE (PISTA: TIENE BIGOTES)',
+  '⛄ EL MUÑECO DE NIEVE DEL TALLER PIDIÓ VACACIONES: «ES DICIEMBRE EN PARAGUAY, CHE»',
+  '🌼 FLOR DE COCO EN EL PESEBRE: EL TALLER YA HUELE A NAVIDAD',
+  '🎁 EL REGALO QUE DICE «AGUINALDO» SE MUEVE SOLO. NADIE LO TOQUE HASTA EL 15',
 ];
+// Temporal del 8 de diciembre: avisos de apoyo y de seguridad (hasta fin de año)
+const STORM_ON = Date.now() < new Date('2027-01-01T00:00:00-03:00').getTime();
+const STORM_MSGS = [
+  '🇵🇾 FUERZA, PARAGUAY: UN ABRAZO A LAS FAMILIAS AFECTADAS POR EL TEMPORAL DEL 8 DE DICIEMBRE',
+  '🤝 ¿TU COMPAÑERO ESTÁ BIEN DESPUÉS DE LA TORMENTA? PREGUNTALE. EN ESTE TALLER NADIE SE QUEDA SOLO',
+  '🙏 GRACIAS A LOS BOMBEROS, A LAS CUADRILLAS DE LA ANDE Y A LOS VECINOS QUE TRABAJARON SIN PARAR',
+  '⚠ CABLE CAÍDO = NO SE TOCA. EMERGENCIAS 911 · BOMBEROS 132 · ANDE 160',
+  '💛 HOY POR VOS, MAÑANA POR MÍ: SI ALGUIEN DEL TALLER NECESITA UNA MANO, QUE AVISE',
+];
+if (STORM_ON) MESSAGES.splice(1, 0, STORM_MSGS[0], STORM_MSGS[1]), MESSAGES.splice(8, 0, STORM_MSGS[2], STORM_MSGS[3]), MESSAGES.push(STORM_MSGS[4]);
 const ALARM = ['⚠ PARADA DE EMERGENCIA — RELOJ DETENIDO ⚠', 'TODO EL EQUIPO DE MANTENIMIENTO AL TALLER', '⚠ NO SE PREOCUPEN: EL AGUINALDO SIGUE EN PIE ⚠'];
 let tickerAlarm = false, tickerAnim = null;
 const WX_TICKER = {
@@ -154,15 +172,16 @@ const WX_TICKER = {
 };
 WX_TICKER.granizo = WX_TICKER.tormenta;
 /* Noticias del día con humor: las escribe cada mañana una tarea automática en /data/noticias.json */
-let NEWS = [];
+let NEWS = [], NEWS_RAW = [];
 async function loadNews() {
   try {
     const r = await fetch('data/noticias.json', { cache: 'no-cache' });
     if (!r.ok) return;
     const j = await r.json();
     const age = (Date.now() - new Date(j.fecha + 'T12:00:00-03:00')) / 86400000;
-    if (!(age < 3) || !Array.isArray(j.noticias)) { NEWS = []; return; }   // viejas: no se muestran
-    NEWS = j.noticias.map((n) => String(n.texto || '').replace(/[<>]/g, '').slice(0, 200).trim()).filter(Boolean).slice(0, 12).map((t) => '📰 ' + t);
+    if (!(age < 3) || !Array.isArray(j.noticias)) { NEWS = []; NEWS_RAW = []; return; }   // viejas: no se muestran
+    NEWS_RAW = j.noticias.map((n) => ({ tema: String(n.tema || ''), texto: String(n.texto || '').replace(/[<>]/g, '').slice(0, 200).trim() })).filter((n) => n.texto).slice(0, 12);
+    NEWS = NEWS_RAW.map((n) => '📰 ' + n.texto);
   } catch (e) { /* sin noticias: el cartel sigue con los avisos de siempre */ }
 }
 // intercala noticias y avisos 1 a 1; cada vuelta arranca en otra noticia y otro aviso (no se siente repetitivo)
@@ -272,7 +291,7 @@ class Actor {
   async waitHeld() { let n = 0; while (this.held > 0 && n++ < 120 && !director.party) await sleep(250); }
   resetHome(force = false) {
     if (director.party && !force) return;
-    this.act(null); this.hide(force); this.place(this.st.x, this.st.y, force);
+    this.act(null); dropProp(this); this.hide(force); this.place(this.st.x, this.st.y, force);
     this.setLayer(this.def.layer); this.spot = this.spots[0] || null;
   }
   nextAction() {
@@ -316,6 +335,12 @@ class Actor {
     if (this.def.id === 'duck') y = topNow + 120 - bh;
     if (y < 90) y = this.y < 300 ? 84 : topNow + this.h + 30;   // sobre el panel: arriba, sin tapar la cuenta
     y = Math.max(84, Math.min(1000 - bh, y));
+    // nunca tapar los dígitos de la cuenta regresiva
+    const CL = { x0: 525, x1: 1395, y0: 352, y1: 566 };
+    if (x < CL.x1 && x + bw > CL.x0 && y < CL.y1 && y + bh > CL.y0) {
+      if (topNow > CL.y1 - 40 && CL.y1 + 10 + bh <= 1000) y = CL.y1 + 10;
+      else x = cx < 960 ? Math.max(20, CL.x0 - bw - 8) : Math.min(1900 - bw, CL.x1 + 8);
+    }
     // evita que dos globos se encimen
     for (const o of bubblesLayer.querySelectorAll('.bubble:not(.out)')) {
       if (o === b) continue;
@@ -458,6 +483,8 @@ class Actor {
       if (this.def.id === 'bird' && Math.random() < 0.55 && (await sageVisit(this))) continue;
       if (this.def.id === 'pinscher' && Math.random() < (this.def.tripChance || 0)) { this.inChat = true; try { await zoomies(this); } finally { this.inChat = false; } continue; }
       if (this.def.id !== 'bird' && Math.random() < 0.14 && (await aguiChat(this))) continue;
+      if (STORM_ON && Math.random() < 0.13 && (await stormChat(this))) continue;
+      if (Math.random() < 0.1 && (await xmasSnack(this))) continue;
       if (W.ok && Math.random() < (wxGroup(W.kind) ? 0.2 : 0.07) && (await weatherChat(this))) continue;
       const a = this.act(this.nextAction().id);
       let wait = a.dur * 1000;
@@ -493,6 +520,7 @@ const actors = CHARACTERS.map((c) => new Actor(c));
 const A = Object.fromEntries(actors.map((a) => [a.def.id, a]));
 window.__actors = actors;
 window.__aguiChat = (...a) => aguiChat(...a);
+window.__stormChat = (...a) => stormChat(...a); window.__snack = (...a) => xmasSnack(...a);
 
 /* Los textos dentro de los personajes se pasan a imágenes nítidas (4×) al cargar.
    Un <text> SVG se vuelve a medir en cada cuadro cuando el personaje se anima; una imagen no. */
@@ -567,7 +595,7 @@ async function sageVisit(b) {
     t.act(null);
     faceEachOther(b, t);
     b.act('advise');
-    const line = SAGE_FOR[t.def.id] || pick(SAGE);
+    const line = STORM_ON && Math.random() < 0.3 ? pick(STORM_SAGE) : SAGE_FOR[t.def.id] || pick(SAGE);
     b.say(line, 4600, true);
     await sleep(readMs(line) + 300);
     if (stillHere(t)) {
@@ -667,6 +695,80 @@ async function weatherChat(a) {
       if (r && r !== line) { t.say(r, talkMs(t, r) + 400, true); await sleep(talkMs(t, r) + 200); }
     }
   } finally { release?.(); }
+  return true;
+}
+
+/* ---------------- Después del temporal del 8 de diciembre: ¿estás bien? ----------------
+   Charla corta entre dos que están en pantalla: uno pregunta, el otro cuenta cómo le fue
+   y el primero le ofrece una mano. Sin chistes sobre la tragedia: el humor es solo del propio taller. */
+const STORM_ASK = [
+  '¿Cómo pasaste la tormenta del martes? ¿Todo bien en tu casa? 🙏',
+  '¿Tu familia está bien después del temporal?',
+  'Che, ¿cómo quedó tu barrio con la tormenta? ¿Están todos bien?',
+  '¿Ya volvió la luz y el agua en tu casa? 💡💧',
+  '¿Te pasó algo con el temporal? Cualquier cosa, decime 🤝',
+];
+const STORM_ANS = {
+  bear: ['Todos bien, gracias a Dios. Se cayó un árbol en la vereda y ya lo corté 🪓🐻', 'Bien, gracias. Estuvimos sin luz toda la noche, pero estamos todos 🐻'],
+  bird: ['Bien, mitã. Gracias por preguntar: preguntar también es cuidar 🐦', 'Mi nido aguantó. «Oñondivepa»: todos juntos salimos adelante 🐦'],
+  octo: ['Bien, bien, gracias. Con ocho brazos ayudé a juntar ramas en la cuadra 🐙', 'Todos bien en casa. ¡Gracias por preguntar! 🐙'],
+  rabbit: ['Bien, gracias. Pedaleé para cargar los celulares de los vecinos 🚲⚡', 'Todos bien. Se voló una chapa, nomás: ya la volvimos a poner 🐰'],
+  duck: ['Bien, gracias. El patio quedó como piscina, pero estamos todos 🦆', 'Todos bien. Un susto grande, pero estamos 🦆🙏'],
+  pinscher: ['Bien… pero con esos truenos me escondí abajo de la cama 😰', 'Todos bien. No dormí nada, pero todos bien 🐕'],
+  pig: ['Todos bien, gracias. Nos quedamos sin agua un día entero 🐷💧', 'Bien, gracias a Dios. Ayudamos a una vecina que se quedó sin techo 🐷'],
+  mouse: ['Bien. Mi cuevita aguantó: buen mantenimiento preventivo 🐭', 'Todos bien, gracias. Hasta devolví una linterna que me había «prestado» 🐭🔦'],
+  parrot: ['¡Todos bien! ¡Todos bien! Gracias por preguntar 🦜', 'Bien. Estuve toda la noche escuchando la radio para saber de todos 📻🦜'],
+  monkey: ['Bien, che. Ayudé a sacar ramas de la calle toda la mañana 🐒🌳', 'Todos bien. Se cayó un cable en la esquina y avisamos a la ANDE 🐒📞'],
+};
+const STORM_SUPPORT = [
+  'Me alegro. Cualquier cosa, acá estamos 🤝', 'Si necesitás algo, avisá, ¿eh? Para eso estamos 🤝',
+  'Qué bueno. Hoy por vos, mañana por mí 💛', 'Gracias a Dios. Si hace falta una mano, contá conmigo 💪',
+  'Fuerza, compañero. En este taller nadie se queda solo 🤝',
+];
+const STORM_SAGE = [
+  '«Oñondivepa», mitã: después del temporal, todos juntos. Preguntale a tu compañero si está bien 🐦',
+  'La tormenta tumba árboles, pero no tumba a un equipo unido. Aguyje a todos los que ayudaron 🐦🙏',
+  '«Ñopytyvõ», che ra’a: la ayuda mutua es la mejor herramienta del taller 🐦',
+  'Si ves un cable caído, no se toca: se avisa a la ANDE al 160. El valiente vive para contarlo 🐦⚡',
+];
+async function stormChat(a) {
+  if (a.held || a.inChat) return false;
+  const others = actors.filter((o) => canTalkTo(o, a) && STORM_ANS[o.def.id]);
+  if (!others.length) return false;
+  const t = pick(others);
+  const release = engage(a, t);
+  try {
+    const q = pick(STORM_ASK);
+    a.say(q, talkMs(a, q) + 400, true);
+    await sleep(talkMs(a, q) + 200);
+    if (!stillHere(a) || !stillHere(t)) return true;
+    const ans = pick(STORM_ANS[t.def.id]);
+    t.say(ans, talkMs(t, ans) + 600, true);
+    await sleep(talkMs(t, ans) + 400);
+    if (stillHere(a)) { const r = pick(STORM_SUPPORT); a.say(r, talkMs(a, r) + 400, true); await sleep(talkMs(a, r) + 200); }
+  } finally { release(); }
+  return true;
+}
+
+/* ---------------- Picoteo navideño: un poquito de pan dulce o un traguito de sidra ---------------- */
+const SNACK = {
+  pandulce: ['Pan dulce de la mesita… ¡una porción chiquita nomás! 🍞', 'Pan dulce con tereré: la combinación de diciembre 🍞🧉', '¿Quién le sacó las frutitas a este pedazo? 🤨🍞', 'Ñam… mañana empiezo la dieta. O en enero 🍞'],
+  sidra: ['Un traguito de sidra para el calor 🥂', 'Sidra fresca… ¡salud, taller! 🥂', 'Practicando para el brindis del 24 🥂', 'Burbujitas y aguinaldo: así se espera el 15 🥂'],
+};
+const SNACK_BY = { pig: 'pandulce', bear: 'pandulce', rabbit: 'pandulce', monkey: 'pandulce', mouse: 'pandulce', duck: 'sidra', octo: 'sidra', parrot: 'sidra', pinscher: 'pandulce' };
+async function xmasSnack(a) {
+  if (a.held || a.inChat || a.def.id === 'bird' || a.layer === 'back') return false;
+  const kind = Math.random() < 0.65 ? SNACK_BY[a.def.id] || 'pandulce' : 'sidra';
+  a.inChat = true;
+  try {
+    a.act(null);
+    holdProp(a, kind);
+    const l = a.def.id === 'pinscher' ? '¿Pan dulce? ¡GRR! …bueno, un pedacito 🐕🍞' : pick(SNACK[kind]);
+    a.say(l, talkMs(a, l) + 600, true);
+    await sleep(500);
+    await (kind === 'sidra' ? raiseProp(a, 500) : nibble(a));
+    await sleep(Math.max(600, talkMs(a, l) - 1600));
+  } finally { dropProp(a); a.inChat = false; }
   return true;
 }
 
@@ -1975,6 +2077,226 @@ const BREAKDOWNS = [
 ];
 
 
+/* ---------------- Navidad, noticias y la tormenta del 8 de diciembre ----------------
+   w: peso al sortear la escena (más alto = sale más seguido) · calm: tiene condición pero no tiene prioridad */
+const headY = (a) => a.top + a.pos.y;
+async function chin(cast, text = '¡CHIN CHIN! 🥂') {
+  const xs = cast.map((a) => a.x), x = (Math.min(...xs) + Math.max(...xs)) / 2;
+  const y = Math.min(...cast.map(headY)) - 20;
+  cast.forEach((a) => raiseProp(a, 600));
+  await sleep(650);
+  popText(x, y, text, 'big'); sparkle(x, y + 30, 16);
+  await sleep(1000);
+}
+const REACT = {
+  futbol: ['¡Eso es fútbol paraguayo! ⚽', '¡Qué semana para el fútbol, che! ⚽', 'Mi equipo… mejor no hablemos 😅⚽'],
+  deportes: ['¡Grande! 🏅', '¡Así se hace! 💪'],
+  politica: ['Mmm… a ver qué pasa 🤔', 'Habrá que seguir de cerca 🧐', 'Mientras tanto, el preventivo no se para 🔧'],
+  economia: ['¿Y eso sube el aguinaldo? 💸', 'Números, números… yo solo sé que el 15 se cobra 💰', 'Lo que importa: ¿cuánto sale el pan dulce? 🍞'],
+  actualidad: ['¡Mirá vos! 😮', '¡No sabía eso! 😮'],
+  clima: ['Que no se nos llueva el taller otra vez 🌧️', 'Baldes listos, por las dudas 🪣', 'Ojalá que esta vez no haya tormenta fuerte 🙏'],
+  tecnologia: ['¡Qué avance! 🤖', 'Eso lo instala el pato… mejor no 😅'],
+  cultura: ['¡Vamos todos! 🎭', '¡Llevo el termo! 🧉'],
+};
+SCENES.push(
+  {
+    // Brindis con sidra: el pulpo descorcha… y el corcho va directo a las luces
+    cast: ['octo', 'bear', 'pig', 'rabbit'], when: () => true, calm: true, w: 3,
+    async run() {
+      const Oc = A.octo, O = A.bear, G = A.pig, R = A.rabbit;
+      await Promise.all([Oc.enter(), O.enter(), sleep(500).then(() => G.enter()), sleep(900).then(() => R.enter())]);
+      holdProp(Oc, 'botella');
+      Oc.say('¡Llegó la sidra para el brindis! ¿Quién la abre? 🍾', 2800, true); await sleep(2800);
+      O.say('Vos, que tenés ocho brazos 🐻', 2200, true); await sleep(2200);
+      Oc.say('¡SEEEEEE! A la una… a las dos… ¡y a las tres!', 2400, true); await sleep(1800);
+      Oc.prop?.querySelector('.cork')?.remove();
+      await corkFly(Oc.x + 30, headY(Oc) + 20, 760, lightsY(760) + 24);
+      G.act('angry'); G.say('¡Casi le das a las luces! 😱', 2200, true); await sleep(2000);
+      G.act(null);
+      [O, G, R].forEach((a) => holdProp(a, 'sidra'));
+      await sleep(400);
+      O.say('¡Por el aguinaldo que llega el 15! 🥂', 2400, true); await sleep(1400);
+      await chin([O, G, R, Oc]);
+      const l = STORM_ON ? 'Y por los que la pasaron feo con la tormenta del martes: ¡fuerza, Paraguay! 🇵🇾' : '¡Y por las vacaciones! 🏖️';
+      R.say(l, talkMs(R, l) + 400, true); await sleep(talkMs(R, l));
+      G.say('¡Y que no falte nadie en la mesa del 24! 🎄', 2600, true); await sleep(1600);
+      await chin([O, G, R, Oc], '¡SALUD! 🥂');
+      Oc.say('¿Brindamos otra vez? ¡SEEEEEE! 🐙', 2400, true); await sleep(2400);
+      O.say('Despacio, que todavía hay preventivo 😅', 2400, true); await sleep(2400);
+      await Promise.all([Oc.exit(), O.exit(), G.exit(), R.exit()]);
+    },
+  },
+  {
+    // El ratón le saca el pan dulce al chanchito (eterno debate de las frutitas)
+    cast: ['pig', 'mouse'], when: () => true, calm: true, w: 3,
+    async run() {
+      const G = A.pig, M = A.mouse;
+      await G.enter(); holdProp(G, 'pandulce');
+      G.say('Pan dulce del taller 🍞… ¡con todas sus frutitas! 😋', 2600, true);
+      await nibble(G);
+      M.setLayer('front'); M.show(); M.place(2040, FLOOR);
+      await M.moveTo(G.x + 150, FLOOR, { mode: 'run' });
+      M.say('¿Vas a comer las frutitas? ¿No? ¿Me las das? 🐭', 2600, true); await sleep(2600);
+      G.act('gauge'); G.say('¡¿Cómo que no?! ¡Las frutitas son lo mejor del pan dulce!', 2800, true); await sleep(2800);
+      M.say('¿Lo mejor? Son gomitas de colores con crisis de identidad 🐭', 3000, true); await sleep(3000);
+      G.act('angry'); G.say('¡Respetá al pan dulce! 😤', 2200, true); await sleep(1800);
+      M.act('grab'); await sleep(700);
+      dropProp(G); holdProp(M, 'pandulce');
+      M.say('¡Lo pongo a salvo de las frutitas! 🤭', 2200, true);
+      await M.moveTo(-160, FLOOR, { mode: 'run' });
+      M.resetHome();
+      G.act(null); G.say('¡Volvé, ratón! …al menos dejame la miga 😩', 2600, true); await sleep(2600);
+      G.act('dream'); G.say('Bueno… con el aguinaldo me compro dos. Uno con frutitas y otro… también 🐷', 3400, true); await sleep(3400);
+      G.act(null); await G.exit();
+    },
+  },
+  {
+    // Las luces de Navidad se enredan en el engranaje: el pato avisa, el mono las desenreda
+    cast: ['duck', 'monkey'], when: () => !snag.on && !clockState.stopped, calm: true, w: 3,
+    async run() {
+      const D = A.duck, K = A.monkey;
+      snag.start();
+      await D.enter();
+      D.act('measure'); D.say('¡CUAC! ¡Las luces se enredaron en el engranaje! ¡El reloj pierde fuerza! 🎄⚙️', 3200, true); await sleep(3200);
+      const [sx] = snagPoint();
+      await come(K, sx + 70, 408);   // se para sobre el caño, al lado de la rueda
+      K.act('chest'); K.say('¡Déjenmelo a mí! Experto en desenredar lianas 🐒', 2600, true); await sleep(2600);
+      K.act('install'); K.say('Tironcito navideño… uno… dos… 🔧', 2600, true); await sleep(2600);
+      snag.stop(); swingLights();
+      dropBulb(sx - 60);
+      K.act('laugh'); K.say('¡Listo! …¿y este foquito que sobró? 😅', 2600, true); await sleep(2800);
+      D.act('quack'); D.say('Tranqui: a todo arbolito le sobra un foco 🦆🎄', 2600, true); await sleep(2800);
+      D.act(null); K.act(null);
+      await Promise.all([D.exit(), K.exit()]);
+    },
+  },
+  {
+    // Se cae un foco de la tira y el pinscher lo trata como una amenaza
+    cast: ['pinscher', 'parrot'], when: () => true, calm: true, w: 2,
+    async run() {
+      const P = A.pinscher, L = A.parrot;
+      await P.enter(); P.act('sniff');
+      dropBulb(1150); await sleep(1900);
+      P.act('bark'); P.say('¡GUAU! ¡Cayó algo del techo! ¡Todos al piso! 🐕💥', 2800, true); await sleep(2800);
+      await come(L, P.x + 180, 820);
+      L.act('talk'); L.say('¡Es un foco! ¡Es un foco de Navidad! 🦜🎄', 2600, true); await sleep(2600);
+      P.act('tremble'); P.say('…ya sabía. Estaba probando tus reflejos 😬', 2800, true); await sleep(2800);
+      L.act('dance'); L.say('¡Pinscher miedoso! ¡Pinscher miedoso! 🦜', 2400, true); await sleep(2400);
+      P.act('growl'); await sleep(1200);
+      P.act(null); L.act(null);
+      await Promise.all([L.exit(), P.exit()]);
+    },
+  },
+  {
+    // El loro trae las noticias del día (las mismas del cartel) y el oso opina
+    cast: ['parrot', 'bear'], when: () => NEWS_RAW.length > 0, calm: true, w: 3,
+    async run() {
+      const L = A.parrot, O = A.bear;
+      await O.enter(); O.act('terere');
+      await come(L, 1630, 660);   // al costado del panel: el globo largo no tapa la cuenta
+      L.act('radio'); L.say('📻 ¡Último momento del Paraguay! 🦜', 2400, true); await sleep(2400);
+      const items = [...NEWS_RAW].sort(() => Math.random() - 0.5).slice(0, 2);
+      for (const n of items) {
+        if (!stillHere(L)) break;
+        const t = '📻 ' + n.texto;
+        L.act('talk'); L.say(t, readMs(t), true); await sleep(readMs(t) + 200);
+        const r = pick(REACT[n.tema] || REACT.actualidad);
+        O.act('watch'); O.say(r, 2600, true); await sleep(2600);
+      }
+      if (STORM_ON) {
+        const t = '📻 Y por el temporal del martes 8 hay emergencia por 30 días en Asunción y cinco departamentos 🙏';
+        L.act('radio'); L.say(t, readMs(t), true); await sleep(readMs(t) + 200);
+        O.act(null); O.say('Fuerza a todos los que la están pasando mal. Lo que haga falta, el taller da una mano 🤝', 3600, true); await sleep(3600);
+      }
+      L.act(null); O.act(null);
+      await Promise.all([L.exit(), O.exit()]);
+    },
+  },
+  {
+    // TORMENTA 1: el conejo le pregunta al oso cómo pasó la tormenta
+    cast: ['rabbit', 'bear'], when: () => STORM_ON, calm: true, w: 2,
+    async run() {
+      const R = A.rabbit, O = A.bear;
+      await Promise.all([O.enter(), R.enter()]);
+      R.say('Oso, ¿cómo pasaron la tormenta del martes? ¿Todos bien en tu casa? 🙏', 3200, true); await sleep(3200);
+      O.act('watch'); O.say('Gracias a Dios, todos bien. Se cayó un árbol en la vereda y estuvimos sin luz toda la noche 🐻', 3800, true); await sleep(3800);
+      R.act('tired'); R.say('En mi barrio estuvimos sin agua. Fue durísimo, che 😔', 3000, true); await sleep(3000);
+      O.act(null); O.say('Cualquier cosa avisá: tengo motosierra, generador y tereré bien frío 🐻🤝', 3400, true); await sleep(3400);
+      R.act('bell'); R.say('¡Aguyje, compañero! Juntos salimos adelante 💪', 2800, true); await sleep(2800);
+      R.act(null);
+      await Promise.all([R.exit(), O.exit()]);
+    },
+  },
+  {
+    // TORMENTA 2: el pato y el chanchito proponen juntar ayuda en el taller
+    cast: ['duck', 'pig'], when: () => STORM_ON, calm: true, w: 2,
+    async run() {
+      const D = A.duck, G = A.pig;
+      await Promise.all([G.enter(), D.enter()]);
+      D.say('A una vecina mía se le voló el techo con la tormenta del martes 😢', 3000, true); await sleep(3000);
+      G.act('gauge'); G.say('¡Qué tristeza! ¿Y están bien?', 2400, true); await sleep(2400);
+      D.say('Sí, gracias a Dios. Pero necesitan chapas, colchones y víveres', 3000, true); await sleep(3000);
+      G.act(null); G.say('Juntemos entre todos en el taller. Hoy por ellos, mañana por nosotros 🙏', 3400, true); await sleep(3400);
+      D.act('quack'); D.say('¡Yo pongo una parte de mi aguinaldo! 🦆💛', 2600, true); await sleep(2600);
+      G.act('dream'); G.say('Y yo, mi chipa… bueno, la mitad 🐷💛', 2600, true); await sleep(2800);
+      D.act(null); G.act(null);
+      await Promise.all([D.exit(), G.exit()]);
+    },
+  },
+  {
+    // TORMENTA 3: el ratón le devuelve la llave al pinscher asustado
+    cast: ['pinscher', 'mouse'], when: () => STORM_ON, calm: true, w: 2,
+    async run() {
+      const P = A.pinscher, M = A.mouse;
+      await P.enter(); P.act('tremble');
+      P.say('No voy a mentir: con los truenos del martes me escondí abajo de la cama 😰', 3200, true); await sleep(3200);
+      M.setLayer('front'); M.show(); M.place(2040, FLOOR);
+      await M.moveTo(P.x + 170, FLOOR, { mode: 'run' });
+      M.say('Tranqui, a mí también me dio miedo. Lo importante es que estamos todos 🐭', 3200, true); await sleep(3200);
+      M.say('Tomá: te devuelvo tu llave. Por esta vez 🔧', 2600, true); await sleep(2600);
+      P.act(null); P.say('…¿en serio? ¿Y el bulón M24? 🥺', 2600, true); await sleep(2600);
+      M.say('No te pases 😏', 1800, true); await sleep(1800);
+      P.act('win'); P.say('¡Gracias, ratón! ¡Este taller es una familia! 🐕💛', 2800, true); await sleep(2800);
+      await M.moveTo(2060, FLOOR, { mode: 'run' }); M.resetHome();
+      P.act(null); await P.exit();
+    },
+  },
+  {
+    // TORMENTA 4: el loro informa y el mono ofrece revisar instalaciones (con seguridad)
+    cast: ['parrot', 'monkey'], when: () => STORM_ON, calm: true, w: 2,
+    async run() {
+      const L = A.parrot, K = A.monkey;
+      await come(K, 700, FLOOR);
+      await come(L, 1630, 660);
+      L.act('radio'); L.say('📻 La tormenta del martes dejó sin luz a gran parte de Asunción y hay emergencia por 30 días 🦜', 3800, true); await sleep(3800);
+      K.act('chest'); K.say('¡Para eso estamos los de mantenimiento! Si alguien necesita revisar la instalación de su casa, avise 🔌🐒', 3800, true); await sleep(3800);
+      L.act('talk'); L.say('¡Y si ven un cable caído, NO se toca! ¡ANDE: 160! ¡Bomberos: 132! 🦜⚠️', 3400, true); await sleep(3400);
+      K.act('laugh'); K.say('¡Seguridad primero, como en el taller! 💪', 2600, true); await sleep(2600);
+      L.act(null); K.act(null);
+      await Promise.all([L.exit(), K.exit()]);
+    },
+  },
+  {
+    // TORMENTA 5: Don Anó le pregunta al pulpo y le habla de la ayuda mutua
+    cast: ['bird', 'octo'], when: () => STORM_ON, calm: true, w: 2,
+    async run() {
+      const B = A.bird, Oc = A.octo;
+      await Oc.enter(); Oc.act('check');
+      await come(B, Oc.x + 190, 700);
+      B.act('advise');
+      const l1 = 'Pulpo, ¿están bien los tuyos después del temporal? 🐦';
+      B.say(l1, readMs(l1), true); await sleep(readMs(l1));
+      Oc.act('wave'); Oc.say('¡Todos bien! Y con ocho brazos ayudé a juntar ramas en la cuadra 🐙', 3200, true); await sleep(3200);
+      B.act('read');
+      const l2 = '«Ñopytyvõ»: la ayuda mutua. Así se levanta un barrio… y así se levanta un país 🐦🇵🇾';
+      B.say(l2, readMs(l2), true); await sleep(readMs(l2));
+      Oc.act('check'); Oc.say('¿Ayudamos a los que todavía necesitan? ¡SEEEEEE! 🐙💛', 2800, true); await sleep(2800);
+      B.act(null); Oc.act(null);
+      await Promise.all([B.exit(), Oc.exit()]);
+    },
+  },
+);
+
 /* ---------------- Director de escena ---------------- */
 const director = {
   party: false,
@@ -1997,8 +2319,9 @@ const director = {
     if (visibles > 1) return false;
     const options = SCENES.filter((s) => free(...s.cast) && (!s.when || s.when()));
     if (!options.length) return false;
-    const wx = options.filter((s) => s.when);
-    const sc = wx.length && Math.random() < 0.55 ? pick(wx) : pick(options);
+    const wx = options.filter((s) => s.when && !s.calm);
+    const wpick = (arr) => { let r = Math.random() * arr.reduce((t, s) => t + (s.w || 1), 0); return arr.find((s) => (r -= s.w || 1) < 0) || arr[0]; };
+    const sc = wx.length && Math.random() < 0.55 ? pick(wx) : wpick(options);
     sc.cast.forEach((id) => (A[id].busy = true));
     sc.run().catch((e) => console.warn('escena', e)).finally(() => {
       sc.cast.forEach((id) => { const a = A[id]; if (!director.party) { a.resetHome(); a.busy = false; a.lastShown = performance.now(); } });
@@ -2060,6 +2383,8 @@ if (params.has('parada')) {
   const n = Math.abs(parseInt(params.get('escena'), 10) || 0);
   setTimeout(() => { const s = SCENES[n % SCENES.length]; s.cast.forEach((id) => (A[id].busy = true)); s.run(); }, 1200);
 } else if (!params.has('quieto')) director.loop();
+// luces y adornos con vida propia (focos que se caen, tirones en el engranaje)
+if (!params.has('quieto')) ambientXmas(() => !BD.active && !director.party && !snag.on && !clockState.stopped);
 
 /* ---------------- ¡Llegó el aguinaldo! ---------------- */
 async function celebrate() {
@@ -2079,7 +2404,7 @@ async function celebrate() {
   lbl.classList.add('done');
   setStatus('¡A COBRAR! 🎉', 'ok');
   setTickerAlarm(false);
-  MESSAGES.splice(0, MESSAGES.length, '🎉 ¡HOY SE COBRA EL AGUINALDO! 🎉', '¡FELIZ NAVIDAD, EQUIPO DE MANTENIMIENTO! 🎄', 'GRACIAS POR TODO EL AÑO DE TRABAJO 💪', '¡A COBRAR, GENTE! 💸');
+  MESSAGES.splice(0, MESSAGES.length, '🎉 ¡HOY SE COBRA EL AGUINALDO! 🎉', '¡FELIZ NAVIDAD, EQUIPO DE MANTENIMIENTO! 🎄', 'GRACIAS POR TODO EL AÑO DE TRABAJO 💪', '¡A COBRAR, GENTE! 💸', '🥂 ¡BRINDIS CON SIDRA Y PAN DULCE PARA TODO EL TALLER! 🍞');
   tickerAnim?.cancel(); runTicker();
   $('#treeStar') && ($('#treeStar').style.opacity = 1);
   const cheers = ['¡AGUINALDO! 🎉', '¡A cobrar, gente!', '¡Feliz Navidad, taller! 🎄', '¡Lo logramos!', '¡Tereré y aguinaldo!'];
@@ -2089,6 +2414,7 @@ async function celebrate() {
     a.el.classList.remove('no-chipa', 'no-wrench');
     a.show();
     a.el.classList.add('party');
+    if (['bear', 'pig', 'rabbit', 'octo', 'duck', 'monkey'].includes(a.def.id)) holdProp(a, 'sidra');
   }
   document.querySelectorAll('.bubble').forEach((b) => b.remove()); activeBubbles = 0;
   setInterval(() => {
