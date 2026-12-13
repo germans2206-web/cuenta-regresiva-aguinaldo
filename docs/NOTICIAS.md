@@ -24,7 +24,9 @@ Antes de publicar: `node scripts/validar-noticias.mjs` (falla si algo no cumple)
 
 ## Criterios editoriales
 
-**Qué buscar** (últimas 24 h, como máximo 48 h): 2 de política, 2 o 3 de fútbol (clubes paraguayos y la Albirroja: resultados, títulos, fichajes, clásicos) y el resto de economía, clima o actualidad. Fuentes: ABC Color, Última Hora y D10, La Nación, Hoy, NPY, IP Paraguay, APF, Tigo Sports, o agencias (EFE, AFP, AP).
+**Qué buscar** (últimas 24 h, como máximo 48 h). **El foco principal es el clima:** 6 o 7 noticias de lluvias, tormentas y alertas (avisos de la DMH, pronóstico, departamentos en alerta, río Paraguay, restablecimiento de servicios), que van primero en el archivo. Después, 2 de política y 2 o 3 de fútbol (clubes paraguayos y la Albirroja: resultados, títulos, fichajes, clásicos). Si no hay alertas ni lluvias, igual van 2 o 3 de clima y el resto de economía o actualidad.
+
+**Humor en el clima:** el remate es liviano y sobre el propio taller (el piloto, el paraguas, los baldes, el pinscher que se esconde con los truenos) o un consejo de cuidado (seguir los avisos oficiales, no cruzar cauces, no tocar cables caídos). Nunca un chiste sobre personas o familias afectadas; si la nota mezcla pronóstico con víctimas o damnificados del temporal, se usa solo el dato de la alerta o el pronóstico. Fuentes: ABC Color, Última Hora y D10, La Nación, Hoy, NPY, IP Paraguay, APF, Tigo Sports, o agencias (EFE, AFP, AP).
 
 **Los hechos son sagrados.** Nunca inventar resultados, cifras, citas ni detalles: cada dato debe estar en la nota de la fuente. Si no se pudo verificar, no va.
 
