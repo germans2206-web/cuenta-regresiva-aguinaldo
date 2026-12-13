@@ -1228,4 +1228,19 @@ export const AGUI_PLANS = {
   monkey: ['Bananas, un parlante y la previa del 24 🍌🔊', 'Hendapaitéma: celular nuevo pa\' más selfies 🤳', '¡Un columpio en el taller! …¿se puede, jefe? 🐒'],
 };
 
+/* Ya falta muy poco: frases navideñas de cada uno cuando el aguinaldo está cerca ({falta} = «1 día y 14 horas») */
+export const CASI = {
+  bear: ['¡Ya falta muy poco, gente! Solo {falta} para el aguinaldo 🐻🎄', 'Ya huelo el aguinaldo… y el asado de Navidad 🐻🔥', 'Aguanten, que ya falta poquito: {falta} y cobramos 💪'],
+  bird: ['Mitãnguéra, ya falta muy poco: {falta}. La paciencia ya da su fruto 🐦🎄', '«Mbeguekatúpe»: despacito… pero el aguinaldo ya casi llega 🐦✨'],
+  octo: ['¿Ya falta muy poquito para el aguinaldo? ¡SEEEEEE! 🐙🎄', '¡Faltan {falta}! ¡Ocho brazos listos para cobrar! ¡SEEEEEE!'],
+  rabbit: ['¡Pedaleo más rápido que el reloj: ya falta muy poco! 🚲🎄', 'Solo {falta}… ¡ya veo el cajero al final de la bicisenda! 🐰'],
+  duck: ['¡CUAC! ¡Ya falta muy poco para el aguinaldo! 🦆🎄', 'Faltan {falta}… ¡y todavía no rompí nada hoy! 🦆'],
+  pinscher: ['¡GUAU! ¡Ya falta muy poco! ¡Y no estoy nervioso! …un poquito 🐕', '¿{falta}? ¡Que llegue ya el aguinaldo, que no aguanto! 😬🎄'],
+  pig: ['¡Ya falta muy poco! Voy calentando el horno pa\' la chipa 🐷🎄', 'Faltan {falta}: ya separé mi lugar en la mesa del 24 🐷🍞'],
+  mouse: ['Ya falta muy poco… y este regalo no hace falta «tomarlo prestado» 🐭🎁', '{falta} y cobro. Ya preparé el cofre de la cueva 🐭✨'],
+  parrot: ['¡Falta poquito! ¡Falta poquito! ¡Aguinaldo, aguinaldo! 🦜🎄', '¡Atención, taller! ¡Faltan {falta}! ¡Repito: {falta}! 🦜'],
+  monkey: ['¡Ya falta muy poco! Ya armé la playlist navideña 🐒🎶', 'Selfie con el reloj: «faltan {falta}» 🤳🎄'],
+};
+export const CASI_REPLY = ['¡Ya casi, ya casi! 🎄', '¡Qué rápido pasó el año, che! 🎅', 'Un empujoncito más y cobramos 💪', '¡Que llegue, que llegue! 🎁', 'Ya se siente el aguinaldo en el aire ✨', '¡Y después, a armar el pesebre! 🌼'];
+
 export const CHARACTERS = [bear, bird, octo, rabbit, duck, pinscher, pig, mouse, parrot, monkey];

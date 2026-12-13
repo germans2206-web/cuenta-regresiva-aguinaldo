@@ -262,6 +262,72 @@ export async function dropBulb(x = rnd(120, 1800)) {
   b.remove();
 }
 
+
+/* ---------- Más Navidad: estrella, bastones, flores de Pascua, banderines y purpurina ---------- */
+const star = (x, y, r = 26) => {
+  const pts = Array.from({ length: 10 }, (_, i) => { const a = -Math.PI / 2 + (i * Math.PI) / 5, rr = i % 2 ? r * 0.45 : r; return `${(x + Math.cos(a) * rr).toFixed(1)},${(y + Math.sin(a) * rr).toFixed(1)}`; }).join(' ');
+  return `<g class="xstar" style="transform-origin:${x}px ${y}px"><circle cx="${x}" cy="${y}" r="${r * 1.7}" fill="#ffd166" opacity=".18"/>
+    <polygon points="${pts}" fill="#ffd166" stroke="#1d1612" stroke-width="3" stroke-linejoin="round"/>
+    <polygon points="${pts}" fill="#fff6c8" opacity=".55" transform="translate(${x * 0.3} ${y * 0.3}) scale(.7)"/></g>`;
+};
+const cane = (x, y, h = 120, flip = 1) => {
+  const id = 'cane' + Math.round(x);
+  return `<defs><pattern id="${id}" width="18" height="18" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="18" height="18" fill="#fffaf0"/><rect width="8" height="18" fill="#d7263d"/></pattern></defs>
+  <g transform="translate(${x} ${y}) scale(${flip} 1)">
+    <path d="M0 0 L0 ${-h} A22 22 0 0 1 44 ${-h}" fill="none" stroke="#1d1612" stroke-width="18" stroke-linecap="round"/>
+    <path d="M0 0 L0 ${-h} A22 22 0 0 1 44 ${-h}" fill="none" stroke="url(#${id})" stroke-width="12" stroke-linecap="round"/>
+  </g>`;
+};
+const poinsettia = (x, y, s = 1) => `<g transform="translate(${x} ${y}) scale(${s})">
+  ${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M0 0 C10 -10 10 -34 0 -46 C-10 -34 -10 -10 0 0 Z" fill="#2bb673" stroke="#1d1612" stroke-width="2.5" transform="rotate(${i * 60 + 30})"/>`).join('')}
+  ${[0, 1, 2, 3, 4, 5].map((i) => `<path d="M0 0 C9 -8 9 -30 0 -40 C-9 -30 -9 -8 0 0 Z" fill="#d7263d" stroke="#1d1612" stroke-width="2.5" transform="rotate(${i * 60})"/>`).join('')}
+  <circle r="7" fill="#ffd166" stroke="#1d1612" stroke-width="2"/><circle cx="-3" cy="-2" r="2" fill="#2bb673"/><circle cx="3" cy="2" r="2" fill="#2bb673"/></g>`;
+function pennants(svg, text, x0, x1, y) {
+  const ch = [...text], n = ch.length, w = (x1 - x0) / n, cols = ['#d7263d', '#2bb673', '#ffd166'];
+  let d = `M${x0 - 10} ${y - 6}`;
+  for (let i = 0; i <= n; i++) d += ` L${x0 + i * w} ${y + (i % 2 ? 4 : 0)}`;
+  d += ` L${x1 + 10} ${y - 6}`;
+  g(svg, `<path d="${d}" fill="none" stroke="#1d1612" stroke-width="3"/>` + ch.map((c, i) => {
+    if (c === ' ') return '';
+    const cx = x0 + i * w + w / 2, yy = y + 2;
+    return `<g class="swing slow" style="transform-origin:${cx}px ${yy}px;animation-delay:${(-i * 0.3).toFixed(1)}s">
+      <path d="M${cx - w * 0.42} ${yy} L${cx + w * 0.42} ${yy} L${cx} ${yy + w * 1.05} Z" fill="${cols[i % 3]}" stroke="#1d1612" stroke-width="2.5" stroke-linejoin="round"/>
+      <text x="${cx}" y="${yy + w * 0.5}" text-anchor="middle" font-family="Baloo 2, sans-serif" font-weight="800" font-size="${Math.round(w * 0.5)}" fill="${i % 3 === 2 ? '#1d1612' : '#fffaf0'}">${c}</text></g>`;
+  }).join(''));
+}
+// purpurina dorada que cae despacito (nieve no: es diciembre en Paraguay)
+function glitter(stage, before) {
+  const box = document.createElement('div');
+  box.id = 'xmasGlitter'; box.setAttribute('aria-hidden', 'true');
+  for (let i = 0; i < 28; i++) {
+    const p = document.createElement('i');
+    p.textContent = pick(['✦', '✧', '❄', '★', '✦']);
+    p.style.cssText = `left:${rnd(0, 1900).toFixed(0)}px;font-size:${rnd(12, 26).toFixed(0)}px;animation-duration:${rnd(14, 26).toFixed(1)}s,${rnd(2.5, 4.5).toFixed(1)}s;animation-delay:${(-rnd(0, 26)).toFixed(1)}s,${(-rnd(0, 4)).toFixed(1)}s;color:${pick(['#ffd166', '#fff6dc', '#ffd166', '#ff9aa5', '#9fe3b8'])}`;
+    box.appendChild(p);
+  }
+  stage.insertBefore(box, before);
+}
+
+/* Gorrito de Papá Noel para cada personaje: se pone sobre la cabeza (y se mueve con ella) */
+function putHat(el) {
+  // el pulpo no tiene grupo de cabeza: el gorro va sobre el manto
+  const box = el.classList.contains('c-octo') ? { x: 96, y: 34, width: 108, height: 120 } : null;
+  const head = el.querySelector('svg .head') || (box && el.querySelector('svg .root'));
+  if (!head) { el.dataset.hat = 'none'; return; }
+  let b; try { b = box || head.getBBox(); } catch (e) { return; }
+  if (!b || b.width < 4) return;
+  const s = (b.width * 0.78) / 134, x = b.x + b.width * 0.5 - 8 * s, y = b.y + b.height * 0.16;
+  const h = document.createElementNS(NS, 'g');
+  h.setAttribute('class', 'santa-hat');
+  h.innerHTML = santaHat(x, y, s, -10);
+  head.appendChild(h);
+  el.dataset.hat = '1';
+}
+export function hatsLoop() {
+  const run = () => document.querySelectorAll('.char.on:not([data-hat])').forEach(putHat);
+  run(); setInterval(run, 1200);
+}
+
 /* ---------- Armado ---------- */
 export function buildXmas() {
   STAGE = document.getElementById('stage');
@@ -285,6 +351,13 @@ export function buildXmas() {
   g(panelDeco, snowman(560, 790));
   // Mesita con pan dulce y sidra (debajo del panel, a la derecha)
   partyTable(panelDeco);
+  // Estrella en el medio de la guirnalda, bastones de caramelo y flores de Pascua en las esquinas del panel
+  g(panelDeco, star(960, 226, 24));
+  g(panelDeco, cane(452, 700, 150, 1) + cane(1468, 700, 150, -1));
+  g(panelDeco, poinsettia(472, 712, 0.75) + poinsettia(1448, 712, 0.75));
+  // Banderines «FELIZ NAVIDAD» colgando debajo del cartel de avisos
+  pennants(back, 'FELIZ NAVIDAD', 640, 1280, 92);
+  glitter(STAGE, document.getElementById('charsBack'));
   // Corona en el tanque de agua fría
   g(front, `<g transform="translate(170 862)">
     <circle r="30" fill="none" stroke="#0c3d24" stroke-width="18"/><circle r="30" fill="none" stroke="#1f7a46" stroke-width="12" stroke-dasharray="3 5"/>

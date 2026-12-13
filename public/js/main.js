@@ -1,9 +1,9 @@
 import { buildMachine, lightsY, machineCtl } from './machine.js';
-import { CHARACTERS, SAGE, SAGE_FOR, AGUI_ASK, AGUI_PLANS } from './characters.js';
+import { CHARACTERS, SAGE, SAGE_FOR, AGUI_ASK, AGUI_PLANS, CASI, CASI_REPLY } from './characters.js';
 import { W, startWeather, onWeather } from './weather.js';
 import { buildWeatherFx, setWeatherFx, LEAKS, openLeaks, setPatched, isRainy, lightning } from './weatherfx.js';
 import { WX_LINES, WX_CHAR, wxGroup } from './weatherlines.js';
-import { buildXmas, ambientXmas, holdProp, dropProp, raiseProp, nibble, popText, sparkle, corkFly, swingLights, snag, snagPoint, dropBulb } from './xmas.js';
+import { buildXmas, ambientXmas, hatsLoop, holdProp, dropProp, raiseProp, nibble, popText, sparkle, corkFly, swingLights, snag, snagPoint, dropBulb } from './xmas.js';
 
 /* ------------------------------------------------------------------
    Configuración
@@ -106,6 +106,11 @@ function tick() {
     const pct = Math.min(100, Math.max(0, ((Date.now() - YEAR_START) / (TARGET - YEAR_START)) * 100));
     $('#batteryFill').style.width = pct.toFixed(2) + '%';
     $('#batteryPct').textContent = pct.toFixed(1) + '%';
+    const casi = $('#casiText');
+    if (casi && !window.__party) {
+      const t = CASI_ON() ? `¡YA FALTA MUY POCO! · ${faltaTxt().toUpperCase()}` : '¡SE VIENEN LA NAVIDAD Y EL AGUINALDO!';
+      if (casi.textContent !== t) casi.textContent = t;
+    }
     if (sec % 60 === 0 || !$('#srText').textContent) {
       $('#srText').textContent = `Faltan ${remain.d} días, ${remain.h} horas, ${remain.m} minutos y ${remain.s} segundos para el aguinaldo.`;
     }
@@ -121,7 +126,16 @@ let sepOff = null;
 const seps = document.querySelectorAll('.sep');
 tick();
 
-const fill = (t) => t.replace('{d}', remain.d).replace('{h}', remain.h).replace('{m}', remain.m).replaceAll('{T}', W.temp != null ? Math.round(W.temp) : '');
+// «1 día y 14 horas», «14 horas y 3 minutos», «3 minutos»
+function faltaTxt() {
+  const { d, h, m } = remain;
+  if (d > 0) return `${d} ${d === 1 ? 'día' : 'días'} y ${h} ${h === 1 ? 'hora' : 'horas'}`;
+  if (h > 0) return `${h} ${h === 1 ? 'hora' : 'horas'} y ${m} ${m === 1 ? 'minuto' : 'minutos'}`;
+  return m > 0 ? `${m} ${m === 1 ? 'minuto' : 'minutos'}` : 'unos segundos';
+}
+// ¿estamos en la recta final? (última semana antes del cobro)
+function CASI_ON() { return remain.ms > 0 && remain.d < 7 && !window.__party; }
+const fill = (t) => t.replaceAll('{falta}', faltaTxt()).replaceAll('{FALTA}', faltaTxt().toUpperCase()).replace('{d}', remain.d).replace('{h}', remain.h).replace('{m}', remain.m).replaceAll('{T}', W.temp != null ? Math.round(W.temp) : '');
 
 /* ---------------- Cartel LED ---------------- */
 const MESSAGES = [
@@ -149,7 +163,12 @@ const MESSAGES = [
   '⛄ EL MUÑECO DE NIEVE DEL TALLER PIDIÓ VACACIONES: «ES DICIEMBRE EN PARAGUAY, CHE»',
   '🌼 FLOR DE COCO EN EL PESEBRE: EL TALLER YA HUELE A NAVIDAD',
   '🎁 EL REGALO QUE DICE «AGUINALDO» SE MUEVE SOLO. NADIE LO TOQUE HASTA EL 15',
+  '🎅 ¡YA FALTA MUY POCO! SOLO {FALTA} PARA EL AGUINALDO 🎄',
+  '⭐ CUENTA REGRESIVA NAVIDEÑA: {FALTA} Y COBRAMOS',
+  '🔔 JINGLE BELLS, JINGLE BELLS… ¡EL AGUINALDO YA VIENE EN EL TRINEO! 🛷',
 ];
+// en la recta final, el «ya falta muy poco» sale más seguido en el cartel
+if (remain.d < 7) MESSAGES.splice(1, 0, '🎅 ¡YA FALTA MUY POCO! SOLO {FALTA} PARA EL AGUINALDO 🎄');
 // Temporal del 8 de diciembre: avisos de apoyo y de seguridad (hasta fin de año)
 const STORM_ON = Date.now() < new Date('2027-01-01T00:00:00-03:00').getTime();
 const STORM_MSGS = [
@@ -482,6 +501,7 @@ class Actor {
       if (this.def.id === 'mouse' && Math.random() < (this.def.tripChance || 0)) { this.inChat = true; try { await mouseHeist(this); } finally { this.inChat = false; } continue; }
       if (this.def.id === 'bird' && Math.random() < 0.55 && (await sageVisit(this))) continue;
       if (this.def.id === 'pinscher' && Math.random() < (this.def.tripChance || 0)) { this.inChat = true; try { await zoomies(this); } finally { this.inChat = false; } continue; }
+      if (CASI_ON() && Math.random() < (remain.d < 3 ? 0.24 : 0.12) && (await casiChat(this))) continue;
       if (this.def.id !== 'bird' && Math.random() < 0.14 && (await aguiChat(this))) continue;
       if (STORM_ON && Math.random() < 0.13 && (await stormChat(this))) continue;
       if (Math.random() < 0.1 && (await xmasSnack(this))) continue;
@@ -489,7 +509,7 @@ class Actor {
       const a = this.act(this.nextAction().id);
       let wait = a.dur * 1000;
       if (a.say && Math.random() < 0.7) {
-        const line = pick(a.say);
+        const line = CASI_ON() && this.def.id !== 'bird' && Math.random() < 0.25 ? pick(CASI[this.def.id]) : pick(a.say);
         // el pájaro se queda quieto hasta que se pueda leer su frase completa
         if (this.def.id === 'bird') wait = Math.max(wait, readMs(fill(line)) + 500);
         clearTimeout(this.sayTimer);
@@ -669,6 +689,24 @@ async function aguiChat(a) {
       a.say(r, 2600, true); await sleep(2400);
     }
   } finally { release(); }
+  return true;
+}
+
+/* ---------------- ¡Ya falta muy poco! (comentario navideño; a veces otro le contesta) ---------------- */
+async function casiChat(a) {
+  if (a.held || a.inChat || !CASI[a.def.id]) return false;
+  const line = pick(CASI[a.def.id]);
+  const others = actors.filter((o) => canTalkTo(o, a));
+  const t = others.length && Math.random() < 0.6 ? pick(others) : null;
+  const release = t ? engage(a, t) : null;
+  try {
+    a.say(line, talkMs(a, fill(line)) + 400, true);
+    await sleep(talkMs(a, fill(line)) + 200);
+    if (t && stillHere(t) && stillHere(a)) {
+      const r = Math.random() < 0.5 ? pick(CASI_REPLY) : pick(CASI[t.def.id] || CASI_REPLY);
+      t.say(r, talkMs(t, fill(r)) + 400, true); await sleep(talkMs(t, fill(r)) + 200);
+    }
+  } finally { release?.(); }
   return true;
 }
 
@@ -2100,6 +2138,47 @@ const REACT = {
 };
 SCENES.push(
   {
+    // ¡Ya falta muy poco! El loro anuncia, todos se suman y el panel festeja
+    cast: ['parrot', 'pig', 'duck', 'octo'], when: () => CASI_ON(), calm: true, w: 5,
+    async run() {
+      const L = A.parrot, G = A.pig, D = A.duck, Oc = A.octo;
+      await Promise.all([G.enter(), sleep(400).then(() => D.enter()), sleep(800).then(() => Oc.enter())]);
+      await come(L, 1630, 660);
+      L.act('radio'); L.say('📢 ¡Atención, taller! ¡Faltan {falta} para el aguinaldo! 🦜', 3200, true); await sleep(3200);
+      G.act('dream'); G.say('¿Tan poquito? ¡Ya huelo la chipa y el pan dulce! 🐷🍞', 3000, true); await sleep(3000);
+      D.act('quack'); D.say('¡CUAC! ¡Ya falta muy poco! ¡Hay que festejar! 🦆🎄', 2800, true); await sleep(2800);
+      Oc.say('¿Que si ya falta muy poquito? ¡SEEEEEE! 🐙', 2600, true); await sleep(1800);
+      popText(960, 610, '¡YA FALTA MUY POCO! 🎅', 'big'); sparkle(960, 640, 22, ['#ffd166', '#ff5a5f', '#46d38b', '#fff']);
+      swingLights();
+      await sleep(1200);
+      const cheer = ['¡Ya casi! 🎄', '¡Falta poquito! 🎁', '¡Aguinaldo, aguinaldo! 🦜', '¡Feliz Navidad, taller! 🎅'];
+      [G, D, Oc, L].forEach((a, i) => setTimeout(() => stillHere(a) && a.say(cheer[i], 2200, true), i * 450));
+      await sleep(3200);
+      [G, D, Oc, L].forEach((a) => a.act(null));
+      await Promise.all([G.exit(), D.exit(), Oc.exit(), L.exit()]);
+    },
+  },
+  {
+    // El oso hace de Papá Noel: el regalo de este año llega el 15
+    cast: ['bear', 'mouse', 'rabbit'], when: () => CASI_ON(), calm: true, w: 4,
+    async run() {
+      const O = A.bear, M = A.mouse, R = A.rabbit;
+      await Promise.all([O.enter(), sleep(600).then(() => R.enter())]);
+      popText(O.x, headY(O) - 30, '¡JO, JO, JO! 🎅', 'big');
+      O.say('¡Jo, jo, jo! ¿Quién se portó bien este año en el taller? 🎅🐻', 3200, true); await sleep(3200);
+      M.setLayer('front'); M.show(); M.place(2040, FLOOR);
+      await M.moveTo(O.x + 170, FLOOR, { mode: 'run' });
+      M.say('¡Yo! …bueno, devolví casi todos los repuestos 🐭😇', 2800, true); await sleep(2800);
+      R.say('¡Yo hice todos los preventivos a tiempo! 🐰📋', 2600, true); await sleep(2600);
+      O.say('Entonces el regalo llega en {falta}: ¡el aguinaldo! 🎁', 3200, true); await sleep(3200);
+      sparkle(O.x, headY(O), 16);
+      M.say('¡Ya falta muy poco! ¡Ya falta muy poco! 🐭🎄', 2600, true);
+      R.say('¡Feliz Navidad, compañeros! 🎄', 2600, true); await sleep(2800);
+      await M.moveTo(2060, FLOOR, { mode: 'run' }); M.resetHome();
+      await Promise.all([O.exit(), R.exit()]);
+    },
+  },
+  {
     // Brindis con sidra: el pulpo descorcha… y el corcho va directo a las luces
     cast: ['octo', 'bear', 'pig', 'rabbit'], when: () => true, calm: true, w: 3,
     async run() {
@@ -2384,6 +2463,7 @@ if (params.has('parada')) {
   setTimeout(() => { const s = SCENES[n % SCENES.length]; s.cast.forEach((id) => (A[id].busy = true)); s.run(); }, 1200);
 } else if (!params.has('quieto')) director.loop();
 // luces y adornos con vida propia (focos que se caen, tirones en el engranaje)
+hatsLoop();
 if (!params.has('quieto')) ambientXmas(() => !BD.active && !director.party && !snag.on && !clockState.stopped);
 
 /* ---------------- ¡Llegó el aguinaldo! ---------------- */
@@ -2401,6 +2481,7 @@ async function celebrate() {
   window.scene3d?.celebrate(true);
   const lbl = $('#faltanLabel');
   lbl.textContent = '¡LLEGÓ EL AGUINALDO!';
+  if ($('#casiText')) $('#casiText').textContent = '¡FELIZ NAVIDAD Y A COBRAR! 🎉';
   lbl.classList.add('done');
   setStatus('¡A COBRAR! 🎉', 'ok');
   setTickerAlarm(false);

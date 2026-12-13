@@ -490,3 +490,27 @@ body.lite .wx-rain-b { display: none; }
 #stage.blackout .tangle-bulbs { opacity: .1; }
 body.lite .xmas-layer .swing, body.lite #snowman .melt, body.lite .held-prop .fizz, body.lite #tableFlutes .fizz { animation: none; }
 @media (prefers-reduced-motion: reduce) { .xmas-layer *, .held-prop * { animation: none !important; } }
+
+/* ---------- Más Navidad: cinta «ya falta muy poco», estrella, purpurina y gorritos ---------- */
+.casi { margin-top: 14px; display: flex; align-items: center; gap: 14px; padding: 6px 26px; border-radius: 30px;
+  background: linear-gradient(180deg, #e2283b, #a8172a); color: #fff6dc;
+  box-shadow: 0 0 0 3px #1a1206, 0 0 0 6px var(--gold), 0 0 0 8px #1a1206, 0 6px 18px rgba(0,0,0,.5), 0 0 30px rgba(226,40,59,.45);
+  font: 800 25px/1.2 "Baloo 2", system-ui, sans-serif; letter-spacing: 1.5px; white-space: nowrap;
+  text-shadow: 0 2px 0 #5b0c16; animation: casiGlow 2.4s ease-in-out infinite; position: relative; z-index: 2; }
+.casi b { font-weight: 800; }
+.casi-ico { font-size: 26px; display: inline-block; animation: casiBob 1.6s ease-in-out infinite; }
+.casi-ico:last-child { animation-delay: -.8s; }
+@keyframes casiGlow { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(1.18); } }
+@keyframes casiBob { 0%, 100% { transform: translateY(0) rotate(-6deg); } 50% { transform: translateY(-4px) rotate(6deg); } }
+.panel-foot { margin-top: auto; }
+.xstar { animation: xstar 3s ease-in-out infinite; }
+@keyframes xstar { 0%, 100% { transform: scale(1) rotate(0); filter: drop-shadow(0 0 4px #ffd166); } 50% { transform: scale(1.12) rotate(8deg); filter: drop-shadow(0 0 14px #ffd166); } }
+#xmasGlitter { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: hidden; pointer-events: none; z-index: 1; }
+#xmasGlitter i { position: absolute; top: -40px; font-style: normal; opacity: .75; text-shadow: 0 0 8px currentColor;
+  animation-name: gfall, gsway; animation-timing-function: linear, ease-in-out; animation-iteration-count: infinite; will-change: transform; }
+@keyframes gfall { from { top: -40px; } to { top: 1100px; } }
+@keyframes gsway { 0%, 100% { transform: translateX(-14px) rotate(-20deg); } 50% { transform: translateX(14px) rotate(20deg); } }
+#stage.blackout #xmasGlitter { opacity: .2; }
+body.lite #xmasGlitter i:nth-child(2n), body.lite .casi, body.lite .casi-ico, body.lite .xstar { animation: none; }
+body.lite #xmasGlitter i:nth-child(2n) { display: none; }
+@media (prefers-reduced-motion: reduce) { #xmasGlitter { display: none; } .casi, .casi-ico, .xstar { animation: none; } }
