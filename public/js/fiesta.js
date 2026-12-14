@@ -178,7 +178,8 @@ export function bigCount(n) {
   if (n == null) { el.classList.remove('on'); el.textContent = ''; return; }
   el.textContent = n;
   el.classList.add('on');
-  el.animate([{ transform: 'translate(-50%,-50%) scale(1.9)', opacity: 0 }, { transform: 'translate(-50%,-50%) scale(1)', opacity: 0.95, offset: 0.2 }, { transform: 'translate(-50%,-50%) scale(.92)', opacity: 0.9, offset: 0.8 }, { transform: 'translate(-50%,-50%) scale(.8)', opacity: 0 }], { duration: 960, easing: 'ease-out' });
+  // la opacidad la fija la clase (así se ve aunque el equipo vaya lento); la animación solo hace el «pop»
+  el.classList.remove('pop'); void el.offsetWidth; el.classList.add('pop');
 }
 
 /* ---------- Cotillón en la mano: globo y cornetita (se suman a los accesorios de xmas.js) ---------- */

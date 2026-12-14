@@ -573,3 +573,6 @@ body[data-fase="cobro"] .digit .seg.on, body[data-fase="fin"] .digit .seg.on { a
 @media (prefers-reduced-motion: reduce) { .fiesta-bob, .fiesta-sign-swing, .mini-ico { animation: none; } }
 body.lite .fiesta-bob, body.lite .fiesta-sign-swing { animation: none; }
 .battery { top: 750px; }
+#bigCount.on { opacity: .95; }
+#bigCount.pop { animation: bigpop .45s cubic-bezier(.2,.9,.3,1.2); }
+@keyframes bigpop { from { transform: translate(-50%,-50%) scale(1.6); } to { transform: translate(-50%,-50%) scale(1); } }
