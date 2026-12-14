@@ -3,24 +3,52 @@ import { CHARACTERS, SAGE, SAGE_FOR, AGUI_ASK, AGUI_PLANS, CASI, CASI_REPLY } fr
 import { W, startWeather, onWeather } from './weather.js';
 import { buildWeatherFx, setWeatherFx, LEAKS, openLeaks, setPatched, isRainy, lightning } from './weatherfx.js';
 import { WX_LINES, WX_CHAR, wxGroup } from './weatherlines.js';
-import { buildXmas, ambientXmas, hatsLoop, holdProp, dropProp, raiseProp, nibble, popText, sparkle, corkFly, swingLights, snag, snagPoint, dropBulb } from './xmas.js';
+import { buildFiesta, setSign, confettiWave, confettiCannon, balloonRise, firework, bigCount, PARTY_PROPS, FIESTA_COLS } from './fiesta.js';
+import { PHASE_LINES, PHASE_UI, PHASE_TICKER, CELEB } from './fiestalines.js';
+import { buildXmas, ambientXmas, hatsLoop, addProps, holdProp, dropProp, raiseProp, nibble, popText, sparkle, corkFly, swingLights, snag, snagPoint, dropBulb } from './xmas.js';
 
 /* ------------------------------------------------------------------
    Configuración
    - Fecha objetivo: 15/12/2026 00:00 hora de Paraguay (UTC-3)
    - ?fecha=2026-12-15T08:00  → cambia la fecha/hora objetivo
    - ?demo=20                 → la cuenta llega a cero en 20 segundos
+   - ?ahora=2026-12-14T23:59:40 → simula que «ahora» es esa fecha/hora (el reloj sigue corriendo desde ahí)
+   - ?fiesta=60               → la fiesta del 00:00 dura 60 segundos (por defecto, 3 minutos)
+   Calendario (cada etapa cambia sola):
+     hasta el 14/12 → cuenta al aguinaldo (+ mini cuentas a Navidad y Año Nuevo)
+     últimas 24 h   → víspera: el taller ya está de fiesta
+     15/12          → «¡ES HOY! ¡ES HOY!» con el reloj en ceros: ¿ya cobraste? ¿en qué lo gastás?
+     16/12 al 24/12 → la cuenta principal es Navidad (mini: Año Nuevo)
+     25/12 al 31/12 → la cuenta principal es Año Nuevo
 ------------------------------------------------------------------- */
 const params = new URLSearchParams(location.search);
 const TZ = '-03:00';
-let TARGET = new Date(`2026-12-15T00:00:00${TZ}`);
-if (params.get('fecha')) {
-  const f = params.get('fecha');
-  const d = new Date(/[zZ]|[+-]\d\d:\d\d$/.test(f) ? f : `${f.length <= 10 ? f + 'T00:00:00' : f}${TZ}`);
-  if (!isNaN(d)) TARGET = d;
+const parseLocal = (f) => new Date(/[zZ]|[+-]\d\d:\d\d$/.test(f) ? f : `${f.length <= 10 ? f + 'T00:00:00' : f}${TZ}`);
+// reloj del panel (con ?ahora= se simula otra fecha, para probar los días clave)
+let OFFSET = 0;
+if (params.get('ahora')) { const d = parseLocal(params.get('ahora')); if (!isNaN(d)) OFFSET = d - Date.now(); }
+export const now = () => Date.now() + OFFSET;
+let AGUI = new Date(`2026-12-15T00:00:00${TZ}`);
+if (params.get('fecha')) { const d = parseLocal(params.get('fecha')); if (!isNaN(d)) AGUI = d; }
+if (params.get('demo')) AGUI = new Date(now() + (parseInt(params.get('demo'), 10) || 20) * 1000);
+const DAY = 86400000;
+const DATES = { agui: AGUI, navidad: new Date(`2026-12-25T00:00:00${TZ}`), anio: new Date(`2027-01-01T00:00:00${TZ}`) };
+const YEAR_START = new Date(`${AGUI.getFullYear()}-01-01T00:00:00${TZ}`);
+// etapa del calendario en un instante dado
+function phaseAt(t) {
+  if (t < DATES.agui) return DATES.agui - t <= DAY ? 'vispera' : 'pre';
+  if (t < +DATES.agui + DAY) return 'cobro';
+  if (t < DATES.navidad) return 'navidad';
+  if (t < DATES.anio) return 'anio';
+  return 'fin';
 }
-if (params.get('demo')) TARGET = new Date(Date.now() + (parseInt(params.get('demo'), 10) || 20) * 1000);
-const YEAR_START = new Date(`${TARGET.getFullYear()}-01-01T00:00:00${TZ}`);
+const MAIN_OF = { pre: 'agui', vispera: 'agui', cobro: 'agui', navidad: 'navidad', anio: 'anio', fin: 'anio' };
+const MINIS_OF = { pre: ['navidad', 'anio'], vispera: ['navidad', 'anio'], cobro: ['navidad', 'anio'], navidad: [null, 'anio'], anio: [], fin: [] };
+const PH = { cur: phaseAt(now()), init: false };
+const PRE = () => PH.cur === 'pre' || PH.cur === 'vispera';
+const POST = () => !PRE();
+const ZERO = () => PH.cur === 'cobro' || PH.cur === 'fin';
+let TARGET = DATES.agui;
 
 const $ = (s, r = document) => r.querySelector(s);
 // tiempo de lectura de los consejos de Don Anó (frases largas, español + guaraní)
@@ -41,6 +69,8 @@ fit();
 /* ---------------- Maquinaria ---------------- */
 buildMachine($('#machine'), $('#frontProps'));
 buildXmas();
+buildFiesta();
+addProps(PARTY_PROPS);
 buildWeatherFx($('#stage'), $('#bubbles'));
 
 /* ---------------- Reloj de 7 segmentos ---------------- */
@@ -78,64 +108,89 @@ function renderUnit(key, value, minLen = 2) {
 
 /* ---------------- Cuenta regresiva ---------------- */
 const pad = (n) => String(n).padStart(2, '0');
-$('#targetLabel').textContent = `${pad(TARGET.getDate())}/${pad(TARGET.getMonth() + 1)}/${TARGET.getFullYear()}`;
 export const remain = { d: 0, h: 0, m: 0, s: 0, ms: 0 };
 let lastSec = -1, finished = false;
 const clockState = { stopped: false, frozen: 0, calibrating: false };
 const panelEl = $('#panel');
+{ const sec0 = Math.floor(Math.max(0, TARGET - now()) / 1000); Object.assign(remain, { ms: sec0 * 1000, d: Math.floor(sec0 / 86400), h: Math.floor((sec0 % 86400) / 3600), m: Math.floor((sec0 % 3600) / 60), s: sec0 % 60 }); }
 function renderMs(ms) {
   const sec = Math.floor(Math.max(0, ms) / 1000);
   renderUnit('d', Math.floor(sec / 86400), 2); renderUnit('h', Math.floor((sec % 86400) / 3600));
   renderUnit('m', Math.floor((sec % 3600) / 60)); renderUnit('s', sec % 60);
 }
-function setStatus(text, cls = '') {
-  if (window.__party && !/COBRAR/.test(text)) return;
+function setStatus(text, cls = '', force = false) {
+  if (window.__party && !force) return;
   $('#statusLabel').textContent = text;
   const st = $('.status'); st.classList.remove('alert', 'ok'); if (cls) st.classList.add(cls);
 }
+let bigSec = -1;
 function tick() {
-  const ms = Math.max(0, TARGET - Date.now());
+  const t = now();
+  const ph = phaseAt(t);
+  if (!PH.init || ph !== PH.cur) onPhase(ph);
+  const ms = Math.max(0, TARGET - t);
   const sec = Math.floor(ms / 1000);
   remain.ms = ms;
   remain.d = Math.floor(sec / 86400); remain.h = Math.floor((sec % 86400) / 3600);
   remain.m = Math.floor((sec % 3600) / 60); remain.s = sec % 60;
-  if (sec !== lastSec) {
-    lastSec = sec;
-    if (!clockState.stopped && !clockState.calibrating) renderMs(ms);
+  const tsec = Math.floor(t / 1000);       // segundo real (sigue corriendo aunque la cuenta principal esté en cero)
+  if (tsec !== lastSec) {
+    lastSec = tsec;
+    if (!clockState.stopped && !clockState.calibrating && !window.__party) renderMs(ms);
     $('#clock').classList.toggle('wide', remain.d > 99);
-    const pct = Math.min(100, Math.max(0, ((Date.now() - YEAR_START) / (TARGET - YEAR_START)) * 100));
+    const from = { agui: YEAR_START, navidad: DATES.agui, anio: DATES.navidad }[MAIN_OF[PH.cur]];
+    const pct = ZERO() ? 100 : Math.min(100, Math.max(0, ((t - from) / (TARGET - from)) * 100));
     $('#batteryFill').style.width = pct.toFixed(2) + '%';
     $('#batteryPct').textContent = pct.toFixed(1) + '%';
     const casi = $('#casiText');
     if (casi && !window.__party) {
-      const t = CASI_ON() ? `¡YA FALTA MUY POCO! · ${faltaTxt().toUpperCase()}` : '¡SE VIENEN LA NAVIDAD Y EL AGUINALDO!';
-      if (casi.textContent !== t) casi.textContent = t;
+      const ct = casiFor(PH.cur);
+      if (casi.textContent !== ct) casi.textContent = ct;
     }
+    updateMinis(t);
+    if (OFFSET) simBadge(t);
     if (sec % 60 === 0 || !$('#srText').textContent) {
-      $('#srText').textContent = `Faltan ${remain.d} días, ${remain.h} horas, ${remain.m} minutos y ${remain.s} segundos para el aguinaldo.`;
+      $('#srText').textContent = ZERO() ? PHASE_UI[PH.cur].title : `Faltan ${remain.d} días, ${remain.h} horas, ${remain.m} minutos y ${remain.s} segundos. ${PHASE_UI[PH.cur].title}.`;
     }
+    // los últimos 10 segundos: número gigante en el medio
+    const showBig = !ZERO() && ms > 0 && sec <= 10 && sec >= 1 && !clockState.stopped && !window.__party;
+    if (showBig && sec !== bigSec) { bigSec = sec; bigCount(sec); }
+    else if (!showBig && bigSec !== -1) { bigSec = -1; bigCount(null); }
   }
-  // la fiesta se dispara apenas el tiempo llega a cero (aunque queden milisegundos del último segundo)
-  if (ms === 0 && !finished) { finished = true; setTimeout(celebrate, 50); }
   const off = clockState.stopped || ((ms % 1000) < 500 && ms > 0);
   if (off !== sepOff) { sepOff = off; seps.forEach((s) => s.classList.toggle('off', off)); }
   // el reloj sólo necesita despertarse en cada medio segundo (no en cada cuadro)
-  setTimeout(tick, ms > 0 ? (ms % 500) + 4 : 250);
+  setTimeout(tick, ms > 0 ? Math.min(ms % 500 + 4, 500) : 1000 - (t % 1000) + 4);
 }
 let sepOff = null;
 const seps = document.querySelectorAll('.sep');
-tick();
 
 // «1 día y 14 horas», «14 horas y 3 minutos», «3 minutos»
-function faltaTxt() {
-  const { d, h, m } = remain;
+function faltaMs(ms) {
+  const sec = Math.floor(Math.max(0, ms) / 1000);
+  return faltaTxt({ d: Math.floor(sec / 86400), h: Math.floor((sec % 86400) / 3600), m: Math.floor((sec % 3600) / 60) });
+}
+function faltaTxt(r = remain) {
+  const { d, h, m } = r;
   if (d > 0) return `${d} ${d === 1 ? 'día' : 'días'} y ${h} ${h === 1 ? 'hora' : 'horas'}`;
   if (h > 0) return `${h} ${h === 1 ? 'hora' : 'horas'} y ${m} ${m === 1 ? 'minuto' : 'minutos'}`;
   return m > 0 ? `${m} ${m === 1 ? 'minuto' : 'minutos'}` : 'unos segundos';
 }
 // ¿estamos en la recta final? (última semana antes del cobro)
-function CASI_ON() { return remain.ms > 0 && remain.d < 7 && !window.__party; }
-const fill = (t) => t.replaceAll('{falta}', faltaTxt()).replaceAll('{FALTA}', faltaTxt().toUpperCase()).replace('{d}', remain.d).replace('{h}', remain.h).replace('{m}', remain.m).replaceAll('{T}', W.temp != null ? Math.round(W.temp) : '');
+function CASI_ON() { return PRE() && remain.ms > 0 && remain.d < 7 && !window.__party; }
+// texto de la cinta roja del panel
+function casiFor(ph) {
+  const ui = PHASE_UI[ph];
+  if (ui.casi) return ui.casi;
+  const f = faltaTxt().toUpperCase();
+  if (ph === 'vispera') return `¡YA ESTAMOS FESTEJANDO! · FALTAN ${f}`;
+  if (ph === 'navidad') return `¡SE VIENE LA NOCHEBUENA! · FALTAN ${f}`;
+  if (ph === 'anio') return `¡SE VIENE EL 2027! · FALTAN ${f}`;
+  return CASI_ON() ? `¡YA FALTA MUY POCO! · ${f}` : '¡SE VIENEN LA NAVIDAD Y EL AGUINALDO!';
+}
+const fill = (t) => t.replaceAll('{nav}', faltaMs(DATES.navidad - now())).replaceAll('{an}', faltaMs(DATES.anio - now()))
+  .replaceAll('{NAV}', faltaMs(DATES.navidad - now()).toUpperCase()).replaceAll('{AN}', faltaMs(DATES.anio - now()).toUpperCase())
+  .replaceAll('{falta}', faltaTxt()).replaceAll('{FALTA}', faltaTxt().toUpperCase()).replace('{d}', remain.d).replace('{h}', remain.h).replace('{m}', remain.m).replaceAll('{T}', W.temp != null ? Math.round(W.temp) : '');
 
 /* ---------------- Cartel LED ---------------- */
 const MESSAGES = [
@@ -170,7 +225,8 @@ const MESSAGES = [
 // en la recta final, el «ya falta muy poco» sale más seguido en el cartel
 if (remain.d < 7) MESSAGES.splice(1, 0, '🎅 ¡YA FALTA MUY POCO! SOLO {FALTA} PARA EL AGUINALDO 🎄');
 // Temporal del 8 de diciembre: avisos de apoyo y de seguridad (hasta fin de año)
-const STORM_ON = Date.now() < new Date('2027-01-01T00:00:00-03:00').getTime();
+// los avisos y charlas del temporal del 8/12 se retiran solos antes de Navidad («la tormenta del martes» ya no aplica)
+const STORM_ON = now() < new Date('2026-12-21T00:00:00-03:00').getTime();
 const STORM_MSGS = [
   '🇵🇾 FUERZA, PARAGUAY: UN ABRAZO A LAS FAMILIAS AFECTADAS POR EL TEMPORAL DEL 8 DE DICIEMBRE',
   '🤝 ¿TU COMPAÑERO ESTÁ BIEN DESPUÉS DE LA TORMENTA? PREGUNTALE. EN ESTE TALLER NADIE SE QUEDA SOLO',
@@ -179,7 +235,18 @@ const STORM_MSGS = [
   '💛 HOY POR VOS, MAÑANA POR MÍ: SI ALGUIEN DEL TALLER NECESITA UNA MANO, QUE AVISE',
 ];
 if (STORM_ON) MESSAGES.splice(1, 0, STORM_MSGS[0], STORM_MSGS[1]), MESSAGES.splice(8, 0, STORM_MSGS[2], STORM_MSGS[3]), MESSAGES.push(STORM_MSGS[4]);
-const ALARM = ['⚠ PARADA DE EMERGENCIA — RELOJ DETENIDO ⚠', 'TODO EL EQUIPO DE MANTENIMIENTO AL TALLER', '⚠ NO SE PREOCUPEN: EL AGUINALDO SIGUE EN PIE ⚠'];
+const ALARM = ['⚠ PARADA DE EMERGENCIA — RELOJ DETENIDO ⚠', 'TODO EL EQUIPO DE MANTENIMIENTO AL TALLER', '⚠ NO SE PREOCUPEN: {QUE} SIGUE EN PIE ⚠'];
+const SAFE_MSGS = MESSAGES.filter((m) => !/AGUINALDO|COBR|15 DE|\{d\}|FALTA|HENDAPAIT|BULÓN|BANCO|UENO|PEÑA|PRESIDENTE/i.test(m));
+let tickerOverride = null;
+// mensajes del cartel según la etapa del calendario
+function tickerMsgs() {
+  if (tickerOverride) return tickerOverride;
+  const ph = PH.cur || 'pre';
+  if (ph === 'pre') return MESSAGES;
+  if (ph === 'vispera') return [...PHASE_TICKER.vispera, ...MESSAGES];
+  const storm = STORM_ON ? STORM_MSGS : [];
+  return [...PHASE_TICKER[ph], ...storm, ...SAFE_MSGS];
+}
 let tickerAlarm = false, tickerAnim = null;
 const WX_TICKER = {
   lluvia: ['DÍA DE LLUVIA: SE RUEGA TAPAR GOTERAS Y NO DEJAR LA ROPA AFUERA 👕', 'POR LA LLUVIA, EL TERERÉ SE REEMPLAZA POR MATE COCIDO ☕', 'AVISO: CERRAR LAS VENTANAS DE LOS AUTOS 🚗'],
@@ -224,8 +291,9 @@ const track = $('#tickerTrack');
 function setTickerAlarm(on) { if (on === tickerAlarm) return; tickerAlarm = on; tickerAnim?.cancel(); runTicker(); }
 function runTicker() {
   // texto plano siempre (las noticias vienen de afuera: nunca se interpretan como HTML)
-  track.replaceChildren(...(tickerAlarm ? ALARM : [...weatherTicker(), ...mixNews(MESSAGES)]).map((m) => {
-    const sp = document.createElement('span'); sp.textContent = fill(m); return sp;
+  const que = PRE() || PH.cur === 'cobro' ? 'EL AGUINALDO' : PH.cur === 'navidad' ? 'LA NAVIDAD' : 'EL AÑO NUEVO';
+  track.replaceChildren(...(tickerAlarm ? ALARM : tickerOverride ? tickerOverride : [...weatherTicker(), ...mixNews(tickerMsgs())]).map((m) => {
+    const sp = document.createElement('span'); sp.textContent = fill(m.replace('{QUE}', que)); return sp;
   }));
   track.style.color = tickerAlarm ? '#ff5a3c' : '';
   const win = track.parentElement.clientWidth;
@@ -335,6 +403,7 @@ class Actor {
   }
   say(text, ms = 3000, force = false, party = false) {
     if (director.party && !party) return;   // en la fiesta solo se escuchan festejos
+    if (!party && staleLine(text)) return;   // después del cobro, nada de «falta para el aguinaldo»
     if (!force && activeBubbles >= 2) return;
     activeBubbles++;
     const b = document.createElement('div');
@@ -360,12 +429,22 @@ class Actor {
       if (topNow > CL.y1 - 40 && CL.y1 + 10 + bh <= 1000) y = CL.y1 + 10;
       else x = cx < 960 ? Math.max(20, CL.x0 - bw - 8) : Math.min(1900 - bw, CL.x1 + 8);
     }
+    // ni las mini cuentas regresivas (Navidad / Año Nuevo) del pie del panel
+    const MN = { x0: 500, x1: 1420, y0: 628, y1: 716 };
+    const avoidMini = () => {
+      if (x < MN.x1 && x + bw > MN.x0 && y < MN.y1 && y + bh > MN.y0) {
+        if (MN.y1 + 8 + bh <= 1000 && topNow > MN.y0) y = MN.y1 + 8;
+        else x = cx < 960 ? Math.max(20, MN.x0 - bw - 8) : Math.min(1900 - bw, MN.x1 + 8);
+      }
+    };
+    avoidMini();
     // evita que dos globos se encimen
     for (const o of bubblesLayer.querySelectorAll('.bubble:not(.out)')) {
       if (o === b) continue;
       const ox = parseFloat(o.style.left), oy = parseFloat(o.style.top), ow = o.offsetWidth, oh = o.offsetHeight;
       if (x < ox + ow && x + bw > ox && y < oy + oh && y + bh > oy) y = oy - bh - 34 >= 84 ? oy - bh - 34 : oy + oh + 34;
     }
+    avoidMini();
     b.style.left = x + 'px'; b.style.top = y + 'px';
     b.style.setProperty('--tail', Math.max(26, Math.min(bw - 26, cx - x)) + 'px');
     b._t = setTimeout(() => { b.classList.add('out'); setTimeout(() => { if (b.isConnected) { b.remove(); activeBubbles--; } }, 260); }, ms);
@@ -501,19 +580,23 @@ class Actor {
       if (this.def.id === 'mouse' && Math.random() < (this.def.tripChance || 0)) { this.inChat = true; try { await mouseHeist(this); } finally { this.inChat = false; } continue; }
       if (this.def.id === 'bird' && Math.random() < 0.55 && (await sageVisit(this))) continue;
       if (this.def.id === 'pinscher' && Math.random() < (this.def.tripChance || 0)) { this.inChat = true; try { await zoomies(this); } finally { this.inChat = false; } continue; }
-      if (CASI_ON() && Math.random() < (remain.d < 3 ? 0.24 : 0.12) && (await casiChat(this))) continue;
-      if (this.def.id !== 'bird' && Math.random() < 0.14 && (await aguiChat(this))) continue;
+      // desde la víspera: charlas de la etapa (¿ya cobraste? / ¿qué vas a cenar el 24?…) y cotillón
+      if (PH.cur !== 'pre' && Math.random() < 0.3 && (await phaseChat(this))) continue;
+      if (PH.cur !== 'pre' && Math.random() < (PH.cur === 'vispera' || ZERO() ? 0.2 : 0.07) && (await partyBit(this))) continue;
+      if (CASI_ON() && Math.random() < (PH.cur === 'vispera' ? 0.12 : remain.d < 3 ? 0.24 : 0.12) && (await casiChat(this))) continue;
+      if (PRE() && this.def.id !== 'bird' && Math.random() < (PH.cur === 'vispera' ? 0.08 : 0.14) && (await aguiChat(this))) continue;
       if (STORM_ON && Math.random() < 0.13 && (await stormChat(this))) continue;
       if (Math.random() < 0.1 && (await xmasSnack(this))) continue;
       if (W.ok && Math.random() < (wxGroup(W.kind) ? 0.2 : 0.07) && (await weatherChat(this))) continue;
       const a = this.act(this.nextAction().id);
       let wait = a.dur * 1000;
       if (a.say && Math.random() < 0.7) {
-        const line = CASI_ON() && this.def.id !== 'bird' && Math.random() < 0.25 ? pick(CASI[this.def.id]) : pick(a.say);
+        let line = CASI_ON() && this.def.id !== 'bird' && Math.random() < 0.25 ? pick(CASI[this.def.id]) : pick(a.say);
+        if (PH.cur !== 'pre' && (staleLine(line) || Math.random() < 0.5)) line = phaseSolo(this.def.id) || line;
         // el pájaro se queda quieto hasta que se pueda leer su frase completa
         if (this.def.id === 'bird') wait = Math.max(wait, readMs(fill(line)) + 500);
         clearTimeout(this.sayTimer);
-        this.sayTimer = setTimeout(() => { this.sayTimer = null; if (!this.held && !this.leaving) this.say(line, Math.min(3400, a.dur * 1000 - 400)); }, 350);
+        if (!staleLine(line)) this.sayTimer = setTimeout(() => { this.sayTimer = null; if (!this.held && !this.leaving) this.say(line, Math.min(3400, a.dur * 1000 - 400)); }, 350);
       }
       await sleep(wait);
       await this.waitHeld();
@@ -540,7 +623,7 @@ const actors = CHARACTERS.map((c) => new Actor(c));
 const A = Object.fromEntries(actors.map((a) => [a.def.id, a]));
 window.__actors = actors;
 window.__aguiChat = (...a) => aguiChat(...a);
-window.__stormChat = (...a) => stormChat(...a); window.__snack = (...a) => xmasSnack(...a);
+window.__stormChat = (...a) => stormChat(...a); window.__partyBit = (...a) => partyBit(...a); window.__phaseChat = (...a) => phaseChat(...a); window.__snack = (...a) => xmasSnack(...a);
 
 /* Los textos dentro de los personajes se pasan a imágenes nítidas (4×) al cargar.
    Un <text> SVG se vuelve a medir en cada cuadro cuando el personaje se anima; una imagen no. */
@@ -615,7 +698,8 @@ async function sageVisit(b) {
     t.act(null);
     faceEachOther(b, t);
     b.act('advise');
-    const line = STORM_ON && Math.random() < 0.3 ? pick(STORM_SAGE) : SAGE_FOR[t.def.id] || pick(SAGE);
+    let line = STORM_ON && Math.random() < 0.3 ? pick(STORM_SAGE) : SAGE_FOR[t.def.id] || pick(SAGE);
+    if (staleLine(line)) line = pick(SAGE.filter((l) => !staleLine(l))) || pick(STORM_SAGE);
     b.say(line, 4600, true);
     await sleep(readMs(line) + 300);
     if (stillHere(t)) {
@@ -713,8 +797,8 @@ async function casiChat(a) {
 /* ---------------- Comentarios sobre el clima real de Asunción ---------------- */
 function weatherLine(id) {
   const g = wxGroup(W.kind), own = g && WX_CHAR[g]?.[id];
-  const pool = own && Math.random() < 0.5 ? own : WX_LINES[W.kind];
-  return pool ? pick(pool) : null;
+  const pool = (own && Math.random() < 0.5 ? own : WX_LINES[W.kind])?.filter((l) => !staleLine(l));
+  return pool?.length ? pick(pool) : null;
 }
 async function weatherChat(a) {
   if (a.held || a.inChat) return false;
@@ -801,7 +885,7 @@ async function xmasSnack(a) {
   try {
     a.act(null);
     holdProp(a, kind);
-    const l = a.def.id === 'pinscher' ? '¿Pan dulce? ¡GRR! …bueno, un pedacito 🐕🍞' : pick(SNACK[kind]);
+    const l = a.def.id === 'pinscher' ? '¿Pan dulce? ¡GRR! …bueno, un pedacito 🐕🍞' : pick(SNACK[kind].filter((x) => !staleLine(x)));
     a.say(l, talkMs(a, l) + 600, true);
     await sleep(500);
     await (kind === 'sidra' ? raiseProp(a, 500) : nibble(a));
@@ -1880,7 +1964,7 @@ const stageEl = $('#stage');
 function stopClock(msg) {
   if (director.party) return;
   clockState.stopped = true;
-  clockState.frozen = Math.max(0, TARGET - Date.now());
+  clockState.frozen = Math.max(0, TARGET - now());
   panelEl.classList.add('frozen');
   stageEl.classList.add('alarm');
   setStatus(msg || '⚠ PARADA', 'alert');
@@ -1890,7 +1974,7 @@ function stopClock(msg) {
 function plannedStop(label) {
   if (director.party || BD.active) return;
   clockState.stopped = true;
-  clockState.frozen = Math.max(0, TARGET - Date.now());
+  clockState.frozen = Math.max(0, TARGET - now());
   panelEl.classList.add('frozen');
   setStatus('🔧 ' + label, 'ok');
   machineCtl.stop(1400);
@@ -1908,7 +1992,7 @@ async function calibrate(dur = 4200) {
   await new Promise((res) => {
     const step = () => {
       const k = Math.min(1, (performance.now() - t0) / dur);
-      const real = Math.max(0, TARGET - Date.now());
+      const real = Math.max(0, TARGET - now());
       const e = k < 0.5 ? 2 * k * k : 1 - Math.pow(-2 * k + 2, 2) / 2;
       let v = from + (real - from) * e;
       if (k < 0.8) v += (Math.random() - 0.5) * 7200000 * (1 - k);   // los dígitos "giran" buscando la hora
@@ -1917,7 +2001,7 @@ async function calibrate(dur = 4200) {
     };
     step();
   });
-  renderMs(Math.max(0, TARGET - Date.now()));
+  renderMs(Math.max(0, TARGET - now()));
   setStatus('CALIBRADO ✔', 'ok');
   clockState.calibrating = false;
   await sleep(2200);
@@ -2383,7 +2467,7 @@ const director = {
   nextScene: performance.now() + 25000,
   nextBreakdown: performance.now() + 70000,
   async breakdown(n) {
-    const opts = BREAKDOWNS.filter((b) => !A[b.instigator].busy);
+    const opts = BREAKDOWNS.filter((b) => !A[b.instigator].busy && sceneOk(b));
     const bd = n != null ? BREAKDOWNS[n % BREAKDOWNS.length] : pick(opts);
     if (!bd) return false;
     BD.active = true; A[bd.instigator].busy = true;
@@ -2396,7 +2480,7 @@ const director = {
   async scene() {
     const visibles = actors.filter((a) => a.busy).length;
     if (visibles > 1) return false;
-    const options = SCENES.filter((s) => free(...s.cast) && (!s.when || s.when()));
+    const options = SCENES.filter((s) => free(...s.cast) && (!s.when || s.when()) && sceneOk(s));
     if (!options.length) return false;
     const wx = options.filter((s) => s.when && !s.calm);
     const wpick = (arr) => { let r = Math.random() * arr.reduce((t, s) => t + (s.w || 1), 0); return arr.find((s) => (r -= s.w || 1) < 0) || arr[0]; };
@@ -2414,7 +2498,8 @@ const director = {
       const now = performance.now();
       if (BD.active) { await sleep(1000); continue; }
       if (now > this.nextBreakdown) {
-        const opts = BREAKDOWNS.filter((b) => !A[b.instigator].busy);
+        // nada de paradas el día del cobro (reloj en cero) ni en los últimos 3 minutos antes de una fiesta
+        const opts = ZERO() || remain.ms < 180000 ? [] : BREAKDOWNS.filter((b) => !A[b.instigator].busy && sceneOk(b));
         if (opts.length && !clockState.stopped && !clockState.calibrating) { this.nextBreakdown = Infinity; this.breakdown().then(() => { this.nextBreakdown = performance.now() + rnd(150000, 240000); }); await sleep(1000); continue; }
         this.nextBreakdown = now + 5000;
       }
@@ -2466,12 +2551,174 @@ if (params.has('parada')) {
 hatsLoop();
 if (!params.has('quieto')) ambientXmas(() => !BD.active && !director.party && !snag.on && !clockState.stopped);
 
-/* ---------------- ¡Llegó el aguinaldo! ---------------- */
-async function celebrate() {
+/* ================= Calendario: víspera, día del cobro, Navidad y Año Nuevo ================= */
+// frases que ya no corresponden después del cobro («falta para el aguinaldo», «hendapaitéma», etc.)
+const STALE = /aguinaldo|cobr|quincena|\b15\b|hendapait/i;
+const STALE_ZERO = /falta|\{[dhm]\}/i;
+const STALE_SRC = /aguinaldo|cobr|quincena|hendapait/i;
+const ALLOWED = new Set();
+for (const L of Object.values(PHASE_LINES)) {
+  const add = (x) => (Array.isArray(x) ? x.forEach(add) : typeof x === 'string' ? ALLOWED.add(x) : x && typeof x === 'object' && Object.values(x).forEach(add));
+  add(L);
+}
+function staleLine(t) {
+  if (!t || PRE() || ALLOWED.has(t)) return false;
+  return STALE.test(t) || (ZERO() && STALE_ZERO.test(t));
+}
+const SRC = new WeakMap();
+function sceneOk(sc) {
+  if (PRE()) return true;
+  let src = SRC.get(sc);
+  if (src == null) { src = sc.run.toString(); SRC.set(sc, src); }
+  return !STALE_SRC.test(src) && !(ZERO() && STALE_ZERO.test(src));
+}
+// elige sin repetir las últimas frases dichas (así no se escucha tres veces lo mismo seguido)
+const recent = [];
+function pickFresh(pool) {
+  const fresh = pool.filter((l) => !recent.includes(l));
+  const l = pick(fresh.length ? fresh : pool);
+  recent.push(l); if (recent.length > 8) recent.shift();
+  return l;
+}
+function phaseSolo(id) {
+  const L = PHASE_LINES[PH.cur];
+  if (!L) return null;
+  const pool = [...(L.solo[id] || []), ...(L.solo._all || [])];
+  return pool.length ? pickFresh(pool) : null;
+}
+
+/* ¿Ya cobraste? ¿En qué lo estás gastando? / ¿Qué vas a cenar el 24? / ¿Qué le pedís al 2027? */
+async function phaseChat(a) {
+  const L = PHASE_LINES[PH.cur];
+  if (!L || a.held || a.inChat) return false;
+  const others = actors.filter((o) => canTalkTo(o, a));
+  if (!others.length) return false;
+  const t = pick(others);
+  const release = engage(a, t);
+  try {
+    const [q, idx] = [].concat(pickFresh(L.ask));   // a veces la pregunta dice qué respuesta le corresponde
+    a.say(q, talkMs(a, fill(q)) + 400, true);
+    await sleep(talkMs(a, fill(q)) + 200);
+    if (!stillHere(a) || !stillHere(t)) return true;
+    let pool;
+    if (L.ans) {
+      const own = L.ans[t.def.id] || L.ans._all || [];
+      pool = idx != null && own[idx] ? [own[idx]] : own;
+      if (!pool.length) pool = L.ans._all || ['¡Sí! 🎉'];
+    } else pool = L.reply;
+    const ans = pick(pool);
+    t.say(ans, talkMs(t, fill(ans)) + 600, true);
+    await sleep(talkMs(t, fill(ans)) + 400);
+    if (L.reactOk && stillHere(a) && Math.random() < 0.85) {
+      const kind = /fin de mes|nada|cero|se fue|ya gast|y ya gast|sin nada|comprobante|hendapait|dure|no queda|me lo com|3 horas|no me queda|no puedo|\(no\)|o el 3|capaz/i.test(ans) ? 'reactSpent'
+        : /todav[ií]a no|no me acredit|no me cay|lechón|cenar|rico/i.test(ans) && !/ya cobr/i.test(ans) ? 'reactWait' : 'reactOk';
+      const r = pick(L[kind] || L.reactOk);
+      a.say(r, talkMs(a, r) + 400, true); await sleep(talkMs(a, r) + 200);
+    }
+  } finally { release(); }
+  return true;
+}
+
+/* Cotillón: un globo o una cornetita en la mano, unos saltitos de fiesta */
+async function partyBit(a) {
+  if (a.held || a.inChat || a.layer === 'back' || a.def.id === 'bird' || a.moving) return false;
+  a.inChat = true;
+  try {
+    a.act(null);
+    const horn = Math.random() < 0.5;
+    holdProp(a, horn ? 'corneta' : pick(['globo', 'globo2', 'globo3']));
+    a.el.classList.add('party');
+    const l = phaseSolo(a.def.id);
+    if (l && Math.random() < 0.75) a.say(l, talkMs(a, fill(l)) + 500, true);
+    if (horn) {
+      for (let i = 0; i < 3 && stillHere(a); i++) {
+        await sleep(650);
+        a.prop?.querySelector('.horn-curl')?.animate([{ transform: 'scaleX(.25)' }, { transform: 'scaleX(1.1)' }, { transform: 'scaleX(.25)' }], { duration: 520, easing: 'ease-out' });
+        popText(a.x + (a.el.classList.contains('face-left') ? -60 : 60), a.top + a.pos.y + 10, pick(['¡PRRRT! 🎉', '¡TUUUU! 🎺', '¡PRRRT!']));
+      }
+      await sleep(900);
+    } else await sleep(2800);
+    await sleep(l ? Math.max(400, talkMs(a, fill(l)) - 2600) : 400);
+  } finally { a.el.classList.remove('party'); dropProp(a); a.inChat = false; }
+  return true;
+}
+
+/* ---------- Mini cuentas regresivas en el tablero (Navidad y Año Nuevo) ---------- */
+const MINI_DEF = { navidad: { lbl: 'NAVIDAD', ico: '🎄', cls: 'nav' }, anio: { lbl: 'AÑO NUEVO', ico: '🎆', cls: 'an' } };
+const miniEls = [$('#miniA'), $('#miniB')];
+let miniKeys = [];
+function buildMinis(ph) {
+  miniKeys = MINIS_OF[ph] || [];
+  miniEls.forEach((el, i) => {
+    if (!el) return;
+    const k = miniKeys[i];
+    el.className = 'mini' + (k ? ' ' + MINI_DEF[k].cls : ' off');
+    if (!k) { el.replaceChildren(); el.dataset.k = ''; return; }
+    if (el.dataset.k === k) return;
+    el.dataset.k = k;
+    const D = MINI_DEF[k];
+    el.innerHTML = `<div class="mini-lbl"><span class="mini-ico">${D.ico}</span>${D.lbl}</div><div class="mini-disp"><span class="mg" data-u="d"></span><i class="mu">D</i><span class="mg" data-u="h"></span><i class="mc">:</i><span class="mg" data-u="m"></span><i class="mc">:</i><span class="mg" data-u="s"></span></div>`;
+    el.querySelectorAll('.mg').forEach((g) => g.append(makeDigit(), makeDigit()));
+  });
+}
+function updateMinis(t) {
+  miniEls.forEach((el, i) => {
+    const k = miniKeys[i];
+    if (!el || !k) return;
+    const sec = Math.floor(Math.max(0, DATES[k] - t) / 1000);
+    const v = { d: Math.min(99, Math.floor(sec / 86400)), h: Math.floor((sec % 86400) / 3600), m: Math.floor((sec % 3600) / 60), s: sec % 60 };
+    el.querySelectorAll('.mg').forEach((g) => { const str = pad(v[g.dataset.u]); setDigit(g.children[0], +str[0]); setDigit(g.children[1], +str[1]); });
+  });
+}
+// cartelito cuando se simula otra fecha (?ahora=…), para no confundir a nadie
+function simBadge(t) {
+  let b = $('#simBadge');
+  if (!b) { b = document.createElement('div'); b.id = 'simBadge'; stageEl.appendChild(b); }
+  const d = new Date(t - 3 * 3600000);
+  b.textContent = `⏱ SIMULACIÓN · ${pad(d.getUTCDate())}/${pad(d.getUTCMonth() + 1)} ${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}:${pad(d.getUTCSeconds())} · ${PH.cur.toUpperCase()}`;
+}
+
+/* ---------- Cambio de etapa ---------- */
+function onPhase(ph) {
+  const prev = PH.init ? PH.cur : null;
+  PH.cur = ph; PH.init = true;
+  TARGET = DATES[MAIN_OF[ph]];
+  applyPhase();
+  if (!prev) { if (ZERO()) setTimeout(welcomeBurst, 2500); else if (ph === 'vispera') setTimeout(() => balloonRise(6), 3000); return; }
+  const kind = ph === 'cobro' && (prev === 'pre' || prev === 'vispera') ? 'agui' : ph === 'anio' && prev === 'navidad' ? 'navidad' : ph === 'fin' && prev === 'anio' ? 'anio' : null;
+  if (kind) setTimeout(() => celebrate(kind), 30);
+  else if (ph === 'vispera') balloonRise(10);
+}
+function applyPhase() {
+  const ph = PH.cur, ui = PHASE_UI[ph];
+  document.body.dataset.fase = ph;
+  stageEl.classList.toggle('fest-on', ph !== 'pre');
+  buildMinis(ph);
+  if (director.party) return;          // la fiesta manda; al terminar se vuelve a aplicar
+  const lbl = $('#faltanLabel');
+  lbl.textContent = ui.title;
+  lbl.classList.toggle('done', !!ui.done);
+  setStatus(ui.status, ui.done ? 'ok' : ph === 'vispera' ? 'alert' : '');
+  $('.battery-lbl').textContent = ui.battery;
+  setSign(ui.sign || '');
+  if ($('#casiText')) $('#casiText').textContent = casiFor(ph);
+  if (!tickerAlarm) { tickerAnim?.cancel(); runTicker(); }
+}
+
+/* ---------------- ¡Llegó! (aguinaldo, Navidad o Año Nuevo) ----------------
+   Lluvia de confeti, globos, cañones de papelitos, fuegos artificiales y todos bailando.
+   Dura 3 minutos (?fiesta=N para probar) y después el taller sigue con la etapa nueva. */
+const PARTY_MS = (parseInt(params.get('fiesta'), 10) || 180) * 1000;
+let partyTimers = [], savedCtl = null;
+function celebrate(kind = 'agui') {
+  if (director.party) return;
+  const C = CELEB[kind];
   director.party = true;
   window.__party = true;
+  bigCount(null);
+  savedCtl = { stop: machineCtl.stop, jam: machineCtl.jam };
   machineCtl.stop = machineCtl.jam = () => {};
-  // si había una parada en curso, se resuelve sola: ¡es día de cobro!
+  // si había una parada en curso, se resuelve sola: ¡es día de fiesta!
   clockState.stopped = false; clockState.calibrating = false;
   panelEl.classList.remove('frozen', 'calibrating');
   machineCtl.pin(true); machineCtl.unjam(); restartMachine();
@@ -2480,45 +2727,80 @@ async function celebrate() {
   stageEl.classList.add('party-time');
   window.scene3d?.celebrate(true);
   const lbl = $('#faltanLabel');
-  lbl.textContent = '¡LLEGÓ EL AGUINALDO!';
-  if ($('#casiText')) $('#casiText').textContent = '¡FELIZ NAVIDAD Y A COBRAR! 🎉';
+  lbl.textContent = C.title;
+  if ($('#casiText')) $('#casiText').textContent = C.casi;
   lbl.classList.add('done');
-  setStatus('¡A COBRAR! 🎉', 'ok');
+  setStatus(C.status, 'ok', true);
+  setSign(kind === 'agui' ? '💸 ¡ES HOY! ¡ES HOY! 💸' : kind === 'navidad' ? '🎄 ¡FELIZ NAVIDAD! 🎄' : '🎆 ¡FELIZ 2027! 🎆');
   setTickerAlarm(false);
-  MESSAGES.splice(0, MESSAGES.length, '🎉 ¡HOY SE COBRA EL AGUINALDO! 🎉', '¡FELIZ NAVIDAD, EQUIPO DE MANTENIMIENTO! 🎄', 'GRACIAS POR TODO EL AÑO DE TRABAJO 💪', '¡A COBRAR, GENTE! 💸', '🥂 ¡BRINDIS CON SIDRA Y PAN DULCE PARA TODO EL TALLER! 🍞');
+  tickerOverride = C.ticker;
   tickerAnim?.cancel(); runTicker();
   $('#treeStar') && ($('#treeStar').style.opacity = 1);
-  const cheers = ['¡AGUINALDO! 🎉', '¡A cobrar, gente!', '¡Feliz Navidad, taller! 🎄', '¡Lo logramos!', '¡Tereré y aguinaldo!'];
+  const PROP = { bear: 'sidra', pig: 'sidra', rabbit: 'sidra', octo: 'sidra', duck: 'sidra', monkey: 'sidra', pinscher: 'globo', mouse: 'globo3', parrot: 'globo2' };
   for (const a of actors) {
     a.el.getAnimations().forEach((x) => x.cancel());
     a.resetHome(true);
     a.el.classList.remove('no-chipa', 'no-wrench');
     a.show();
     a.el.classList.add('party');
-    if (['bear', 'pig', 'rabbit', 'octo', 'duck', 'monkey'].includes(a.def.id)) holdProp(a, 'sidra');
+    if (PROP[a.def.id]) holdProp(a, PROP[a.def.id]);
   }
   document.querySelectorAll('.bubble').forEach((b) => b.remove()); activeBubbles = 0;
-  setInterval(() => {
+  // ¡el instante del cero!
+  confettiCannon(160, 55); confettiCannon(960, 70); confettiCannon(1760, 55);
+  balloonRise(22);
+  for (let i = 0; i < 5; i++) setTimeout(() => firework(), 200 + i * 380);
+  partyTimers.push(setInterval(() => {
     stageEl.classList.remove('alarm', 'blackout', 'flicker');
     machineCtl.pin(true); renderMs(0);
-  }, 400);
-  setInterval(() => { activeBubbles = Math.min(activeBubbles, 1); pick(actors).say(pick(cheers), 2400, false, true); }, 1600);
-  const cols = ['#ff3b3b', '#3dff7a', '#ffd23f', '#4fc3ff', '#ff7bd5', '#fff'];
-  setInterval(() => {
-    for (let i = 0; i < 6; i++) {
-      const isBill = Math.random() < 0.3;
-      const p = document.createElement('div');
-      p.className = isBill ? 'bill' : 'confetti';
-      if (isBill) p.textContent = '₲'; else p.style.background = pick(cols);
-      p.style.left = rnd(0, 1900) + 'px'; p.style.top = '-80px';
-      fxLayer.appendChild(p);
-      p.animate([
-        { transform: `translate(0,0) rotate(${rnd(0, 360)}deg)` },
-        { transform: `translate(${rnd(-200, 200)}px, 1200px) rotate(${rnd(360, 1080)}deg)` },
-      ], { duration: rnd(3000, 6000), easing: 'cubic-bezier(.3,.1,.6,1)' }).finished.then(() => p.remove());
-    }
-  }, 260);
+  }, 400));
+  partyTimers.push(setInterval(() => { activeBubbles = Math.min(activeBubbles, 1); pick(actors).say(pick(C.cheers), 2400, false, true); }, 1600));
+  partyTimers.push(setInterval(() => confettiWave(6, C.bills), 260));
+  partyTimers.push(setInterval(() => balloonRise(3), 3200));
+  partyTimers.push(setInterval(() => { if (Math.random() < C.fireworks) firework(); }, 900));
+  partyTimers.push(setInterval(() => confettiCannon(pick([160, 960, 1760]), 30), 12000));
+  setTimeout(endParty, PARTY_MS);
 }
+function endParty() {
+  partyTimers.forEach(clearInterval); partyTimers = [];
+  if (savedCtl) Object.assign(machineCtl, savedCtl);
+  director.party = false; window.__party = false;
+  BD.active = false;
+  tickerOverride = null;
+  stageEl.classList.remove('party-time');
+  window.scene3d?.celebrate(false);
+  document.querySelectorAll('.bubble').forEach((b) => b.remove()); activeBubbles = 0;
+  for (const a of actors) {
+    a.el.getAnimations().forEach((x) => x.cancel());
+    a.el.classList.remove('party');
+    dropProp(a);
+    a.resetHome(true);
+    Object.assign(a, { busy: false, solo: false, held: 0, inChat: false, moving: false, leaving: false, lastShown: performance.now() - 6000 });
+  }
+  applyPhase();
+  renderMs(Math.max(0, TARGET - now()));
+  director.nextScene = performance.now() + 20000;
+  director.nextBreakdown = performance.now() + 150000;
+  if (!params.has('quieto')) director.loop();
+}
+// al abrir el panel el día del cobro (o el 1 de enero): una bienvenida con papelitos y globos
+function welcomeBurst() {
+  if (director.party) return;
+  confettiCannon(160, 40); confettiCannon(1760, 40);
+  balloonRise(12);
+  if (PH.cur === 'fin') for (let i = 0; i < 4; i++) setTimeout(() => firework(), i * 500);
+  let n = 0;
+  const iv = setInterval(() => { confettiWave(6, PH.cur === 'cobro'); if (++n > 30) clearInterval(iv); }, 280);
+}
+// durante el día del cobro (y la víspera) cada tanto vuelven los globos y el confeti
+setInterval(() => {
+  if (director.party || BD.active || document.hidden) return;
+  if (ZERO()) welcomeBurst();
+  else if (PH.cur === 'vispera') balloonRise(5);
+  else if (PH.cur === 'navidad' || PH.cur === 'anio') { if (Math.random() < 0.5) balloonRise(3); }
+}, 5 * 60 * 1000);
+
+tick();
 
 /* ---------------- Fluidez automática (TV y equipos modestos) ----------------
    Mide los cuadros por segundo reales. Si el equipo no llega, baja la carga del fondo 3D

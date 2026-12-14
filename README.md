@@ -50,14 +50,33 @@ Panel online que muestra **PARA EL AGUINALDO FALTA _días · horas · minutos ·
 - **Gags navideños del entorno**: una tira de luces quedó **enredada en un engranaje** y gira con él; cada tanto se traba, las luces parpadean como locas y la máquina pierde fuerza; también **se cae un foco** rebotando por el piso o la tira se hamaca.
 - **Escenas navideñas**: el **brindis con sidra** (el pulpo descorcha y el corcho va directo a las luces) · el ratón y el chanchito con el eterno debate de las **frutitas del pan dulce** · el pato descubre **las luces atoradas en el engranaje** y el mono las desenreda · el pinscher le ladra a un foco caído. Además, los personajes picotean pan dulce o toman un traguito de sidra mientras trabajan, y en la fiesta final todos brindan.
 - **Noticias del Paraguay**: el loro trae «el último momento» por radio (las mismas noticias verificadas del cartel) y el oso opina.
-- **Tormenta del 8 de diciembre**: hasta fin de año, los personajes se preguntan si están bien, cuentan cómo la pasaron y se ofrecen una mano (sin chistes sobre la tragedia). El cartel suma avisos de apoyo y de seguridad (911 · Bomberos 132 · ANDE 160), y Don Anó habla de «oñondivepa» y «ñopytyvõ».
+- **Tormenta del 8 de diciembre**: hasta el 20 de diciembre, los personajes se preguntan si están bien, cuentan cómo la pasaron y se ofrecen una mano (sin chistes sobre la tragedia). El cartel suma avisos de apoyo y de seguridad (911 · Bomberos 132 · ANDE 160), y Don Anó habla de «oñondivepa» y «ñopytyvõ».
 - **Batería “Nivel de carga del aguinaldo”** (avance del año hasta la fecha objetivo).
 - **Cartel LED** con avisos del taller.
-- Al llegar a cero: **“¡LLEGÓ EL AGUINALDO!”**, fiesta de todos los personajes, confeti y billetes.
+- **Mini cuentas regresivas** en el pie del panel: **Navidad** (verde) y **Año Nuevo** (dorado).
+- **Calendario automático** (el panel cambia solo, sin tocar nada):
+  | Cuándo | Qué muestra |
+  |---|---|
+  | Hasta el 14/12 | Cuenta al aguinaldo + mini cuentas a Navidad y Año Nuevo |
+  | Últimas 24 h (víspera) | Globos, serpentinas, cartel «¡ESTA NOCHE SE COBRA!», personajes con cornetitas y globos: ya están festejando. En los últimos 10 segundos, un número gigante en el medio |
+  | 15/12 a las 00:00 | **Lluvia de confeti**, cañones de papelitos, globos que suben (y algunos revientan), billetes, fuegos artificiales y todos bailando con sidra (3 minutos) |
+  | Todo el 15/12 | Reloj en ceros y **«¡ES HOY! ¡ES HOY!»**. Se preguntan «¿ya cobraste?» y «¿en qué estás gastando tu aguinaldo?»; algunos ya gastaron todo y esperan el cobro de fin de mes |
+  | 16/12 al 24/12 | La cuenta principal pasa a **Navidad** (mini: Año Nuevo). Charlas: ¿te queda algo del aguinaldo? ¿qué vas a cenar el 24? |
+  | 25/12 a las 00:00 | Fiesta «¡FELIZ NAVIDAD!» y la cuenta principal pasa a **Año Nuevo** |
+  | 01/01 a las 00:00 | Fiesta «¡FELIZ AÑO NUEVO 2027!» con fuegos artificiales |
 
 ## Parámetros de URL
 - `?fecha=2026-12-15T08:00` → cambia la fecha/hora objetivo (hora de Paraguay).
 - `?demo=20` → prueba: la cuenta llega a cero en 20 segundos.
+- `?ahora=2026-12-14T23:59:45` → **simula** que ahora es esa fecha y hora (el reloj sigue corriendo desde ahí, con un cartelito rojo «SIMULACIÓN»). Sirve para ver los días clave:
+  - víspera: `?ahora=2026-12-14T20:00`
+  - el cero del aguinaldo: `?ahora=2026-12-14T23:59:45`
+  - día del cobro: `?ahora=2026-12-15T10:00`
+  - cuenta a Navidad: `?ahora=2026-12-18T15:00`
+  - Nochebuena → Navidad: `?ahora=2026-12-24T23:59:45`
+  - Año Nuevo: `?ahora=2026-12-31T23:59:45`
+- `?fiesta=30` → la fiesta del cero dura 30 segundos (por defecto, 3 minutos).
+- **`/simular.html`** → página con botones para abrir cada día clave en modo simulación.
 - `?escena=0` … `?escena=57` (26–31: chistes del caso Ueno; 32–37: «¿qué vas a hacer con tu aguinaldo?» y hendapaitéma) (15–17: préstamos "hasta que cobre el aguinaldo"; 18–25: trabajos en pareja) (48: brindis con sidra; 49: pan dulce; 50: luces atoradas en el engranaje; 51: el foco caído; 52: noticias por radio; 53–57: charlas después de la tormenta) → muestra una escena entre animales puntual.
 - `?parada=0` … `?parada=2` → muestra una parada puntual (perno robado, apagón, atasco).
 - `?clima=lluvia` (o `llovizna`, `tormenta`, `granizo`, `calor`, `frio`, `nublado`, `sol`, `niebla`) y `?temp=38` → fuerzan un clima para probar. Sin ese parámetro, el panel lee el **clima real de Asunción** cada 10 minutos ([Open-Meteo](https://open-meteo.com), gratuito y sin clave): con lluvia aparecen la lluvia, las goteras y los baldes; con tormenta, relámpagos; con calor, sol y frases de calor. Escenas de clima: `?escena=38` … `?escena=47`.

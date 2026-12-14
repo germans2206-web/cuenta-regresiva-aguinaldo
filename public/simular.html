@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>Simular los días clave · Cuenta regresiva</title>
+  <style>
+    body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 50% 30%, #1c3150, #0a1426); color: #f4ead0;
+      font: 17px/1.45 system-ui, sans-serif; display: grid; place-items: center; }
+    main { width: min(880px, 92vw); padding: 32px 0; }
+    h1 { margin: 0 0 6px; font-size: 30px; color: #f2d995; }
+    p { margin: 0 0 22px; color: #c7d2e4; }
+    ol { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
+    a { display: flex; gap: 16px; align-items: center; padding: 14px 18px; border-radius: 14px; text-decoration: none; color: inherit;
+      background: rgba(6,12,23,.7); box-shadow: 0 0 0 2px #8a6a2a; }
+    a:hover, a:focus-visible { box-shadow: 0 0 0 3px #f2d995; background: rgba(20,32,56,.9); outline: none; }
+    .ico { font-size: 30px; width: 40px; text-align: center; }
+    b { display: block; color: #fff; font-size: 18px; }
+    small { color: #a9b6c9; }
+    .note { margin-top: 22px; font-size: 15px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Simular los días clave</h1>
+    <p>Cada botón abre el panel como si fuera ese momento. El reloj sigue corriendo desde ahí y abajo a la izquierda aparece el cartel rojo «SIMULACIÓN».</p>
+    <ol>
+      <li><a href="/?ahora=2026-12-14T20:00:00"><span class="ico">🎈</span><span><b>Víspera · 14/12 20:00</b><small>Globos, serpentinas, «¡ESTA NOCHE SE COBRA!», cornetitas: ya están festejando.</small></span></a></li>
+      <li><a href="/?ahora=2026-12-14T23:59:45"><span class="ico">🎉</span><span><b>El cero del aguinaldo · 14/12 23:59:45</b><small>Cuenta final gigante 10, 9, 8… y a las 00:00 lluvia de confeti, globos y fiesta.</small></span></a></li>
+      <li><a href="/?ahora=2026-12-15T10:00:00"><span class="ico">💸</span><span><b>Día del cobro · 15/12 10:00</b><small>«¡ES HOY! ¡ES HOY!» con el reloj en ceros: ¿ya cobraste? ¿en qué lo gastás? Algunos ya esperan fin de mes.</small></span></a></li>
+      <li><a href="/?ahora=2026-12-16T09:00:00"><span class="ico">🎄</span><span><b>Cuenta a Navidad · 16/12 09:00</b><small>La cuenta principal pasa a Navidad; la mini muestra Año Nuevo.</small></span></a></li>
+      <li><a href="/?ahora=2026-12-24T23:59:45"><span class="ico">🎅</span><span><b>Nochebuena → Navidad · 24/12 23:59:45</b><small>Fiesta «¡FELIZ NAVIDAD!» y después la cuenta pasa a Año Nuevo.</small></span></a></li>
+      <li><a href="/?ahora=2026-12-31T23:59:45"><span class="ico">🎆</span><span><b>Año Nuevo · 31/12 23:59:45</b><small>Fuegos artificiales y «¡FELIZ AÑO NUEVO 2027!».</small></span></a></li>
+      <li><a href="/"><span class="ico">⏱</span><span><b>Volver a la hora real</b><small>El panel normal, sin simulación.</small></span></a></li>
+    </ol>
+    <p class="note">Tip: sumá <code>&amp;fiesta=30</code> al final de la dirección para que la fiesta del 00:00 dure 30 segundos en vez de 3 minutos.</p>
+  </main>
+</body>
+</html>

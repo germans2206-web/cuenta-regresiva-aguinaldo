@@ -175,6 +175,7 @@ const PROPS = {
   pandulce: { w: 80, h: 60, svg: PANDULCE(40, 55, 1.08) },
   botella: { w: 36, h: 100, svg: BOTTLE(18, 97, 0.95) },
 };
+export const addProps = (o) => Object.assign(PROPS, o);
 export function holdProp(actor, kind) {
   dropProp(actor);
   const p = PROPS[kind], [fx, fy] = HAND[actor.def.id] || [0.6, 0.5];

@@ -514,3 +514,62 @@ body.lite .xmas-layer .swing, body.lite #snowman .melt, body.lite .held-prop .fi
 body.lite #xmasGlitter i:nth-child(2n), body.lite .casi, body.lite .casi-ico, body.lite .xstar { animation: none; }
 body.lite #xmasGlitter i:nth-child(2n) { display: none; }
 @media (prefers-reduced-motion: reduce) { #xmasGlitter { display: none; } .casi, .casi-ico, .xstar { animation: none; } }
+
+/* ======================= FIESTA: víspera, día del cobro, Navidad y Año Nuevo ======================= */
+/* Panel: un poco más alto para las dos mini cuentas regresivas */
+#panel { height: 488px; padding-bottom: 16px; }
+.faltan { margin-top: 18px; }
+.casi { margin-top: 10px; }
+.panel-foot { margin: auto 0 0; display: grid; grid-template-columns: 300px 1fr 300px; align-items: end; gap: 12px; font-size: 16px; letter-spacing: 1.5px; }
+.foot-mid { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-bottom: 6px; white-space: nowrap; }
+.foot-mid .status { gap: 8px; }
+.mini { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.mini.off { visibility: hidden; }
+.mini-lbl { font: 700 15px "Cinzel", serif; letter-spacing: 2.5px; color: var(--gold-hi); display: flex; align-items: center; gap: 6px; }
+.mini-ico { font-size: 16px; display: inline-block; animation: casiBob 1.8s ease-in-out infinite; }
+.mini-disp { display: flex; align-items: center; gap: 3px; padding: 7px 14px 6px; border-radius: 12px; background: #04070d;
+  box-shadow: inset 0 0 20px #000, 0 0 0 2px #000, 0 0 0 3px var(--gold-lo), 0 0 0 4px var(--gold); }
+.mini .mg { display: flex; gap: 2px; }
+.mini .digit { width: 21px; height: 36px; }
+.mini .mu, .mini .mc { font: 700 15px "Chakra Petch"; font-style: normal; color: var(--gold-hi); margin: 0 3px; opacity: .85; }
+.mini .mc { font-size: 22px; margin: 0 1px; line-height: 1; }
+.mini.nav .digit .seg.on { fill: #3dff7a; filter: drop-shadow(0 0 4px rgba(61,255,122,.75)); }
+.mini.nav .digit .seg { fill: rgba(61,255,122,.07); }
+.mini.an .digit .seg.on { fill: #ffd23f; filter: drop-shadow(0 0 4px rgba(255,210,63,.75)); }
+.mini.an .digit .seg { fill: rgba(255,210,63,.07); }
+body.lite .mini .digit .seg.on { filter: none; }
+
+/* Decoración de fiesta: aparece desde la víspera */
+#fiestaDeco { position: absolute; inset: 0; width: 1920px; height: 1080px; pointer-events: none; z-index: 4; opacity: 0; transition: opacity 1.2s ease; }
+#stage.fest-on #fiestaDeco { opacity: 1; }
+#fiestaSign.hidden { display: none; }
+.fiesta-bob { animation: fbob 3.2s ease-in-out infinite; }
+@keyframes fbob { 0%, 100% { transform: translateY(0) rotate(-4deg); } 50% { transform: translateY(-14px) rotate(4deg); } }
+.fiesta-sign-swing { animation: fsign 3.6s ease-in-out infinite; }
+@keyframes fsign { 0%, 100% { transform: rotate(-1.6deg); } 50% { transform: rotate(1.6deg); } }
+/* la estrella de la guirnalda queda tapada por el cartel: se corre un poco */
+#stage.fest-on #fiestaSign ~ * { }
+.rise-balloon { position: absolute; z-index: 15; will-change: transform; pointer-events: none; }
+.confetti.curl { background: none !important; width: 22px; height: 22px; border: 4px solid; border-radius: 50%; border-right-color: transparent !important; border-bottom-color: transparent !important; }
+.fw-rocket { position: absolute; width: 6px; height: 20px; margin-left: -3px; border-radius: 3px; z-index: 15; box-shadow: 0 0 12px currentColor, 0 8px 14px rgba(255,220,150,.6); }
+.fw-spark { position: absolute; width: 8px; height: 8px; margin: -4px 0 0 -4px; border-radius: 50%; z-index: 15; box-shadow: 0 0 10px currentColor, 0 0 18px currentColor; }
+.char.party .held-prop.prop-globo, .char.party .held-prop.prop-globo2, .char.party .held-prop.prop-globo3 { animation: fbob 1.4s ease-in-out infinite; transform-origin: 50% 100%; }
+.held-prop .horn-curl { transform-box: fill-box; transform-origin: 0% 50%; transform: scaleX(.25); }
+
+/* Últimos 10 segundos: número gigante */
+#bigCount { position: absolute; left: 960px; top: 470px; z-index: 16; pointer-events: none; opacity: 0;
+  font: 800 420px/1 "Baloo 2", system-ui, sans-serif; color: #fff6dc; transform: translate(-50%,-50%);
+  -webkit-text-stroke: 10px #1a1206; paint-order: stroke fill;
+  text-shadow: 0 0 60px rgba(255,210,63,.9), 0 14px 0 #a8172a; }
+
+/* Etapa del calendario: «¡ES HOY! ¡ES HOY!» parpadea en dorado y rojo */
+body[data-fase="cobro"] .faltan.done, body[data-fase="fin"] .faltan.done { animation: eshoy 1s ease-in-out infinite alternate; }
+@keyframes eshoy { from { transform: scale(1); filter: drop-shadow(0 2px 0 rgba(0,0,0,.6)); } to { transform: scale(1.07); filter: drop-shadow(0 0 22px rgba(255,210,63,.9)); } }
+.faltan.done { white-space: nowrap; }
+body[data-fase="cobro"] .digit .seg.on, body[data-fase="fin"] .digit .seg.on { animation: zeroGlow 1s steps(2, start) infinite; }
+@keyframes zeroGlow { 50% { fill: #ffd23f; filter: drop-shadow(0 0 8px rgba(255,210,63,.9)); } }
+#simBadge { position: absolute; left: 14px; bottom: 10px; z-index: 30; padding: 6px 14px; border-radius: 14px; background: rgba(255,59,92,.92); color: #fff;
+  font: 700 18px "Chakra Petch"; letter-spacing: 1.5px; box-shadow: 0 4px 12px rgba(0,0,0,.5); }
+@media (prefers-reduced-motion: reduce) { .fiesta-bob, .fiesta-sign-swing, .mini-ico { animation: none; } }
+body.lite .fiesta-bob, body.lite .fiesta-sign-swing { animation: none; }
+.battery { top: 750px; }
