@@ -1,78 +1,72 @@
 {
   "fecha": "2026-12-15",
-  "generado": "2026-12-15T05:55:56-03:00",
+  "generado": "2026-12-15T14:56:38-03:00",
   "noticias": [
     {
       "tema": "clima",
-      "texto": "ALERTA DE LA DMH HOY: LLUVIAS INTENSAS, TORMENTAS Y GRANIZO EN CONCEPCIÓN, SAN PEDRO, AMAMBAY, PDTE. HAYES, BOQUERÓN Y ALTO PARAGUAY. EL PATO GUARDÓ EL TERMO EN EL CASCO ⛈️",
+      "texto": "ALERTA DMH (7:09): TORMENTAS, RÁFAGAS MUY FUERTES Y PROBABLE GRANIZO EN CONCEPCIÓN, AMAMBAY, ALTO PARAGUAY, BOQUERÓN Y PARTE DE SAN PEDRO Y HAYES. EL PINSCHER, BAJO EL ELEVADOR 🐕",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/15/clima-en-paraguay-mas-lluvias-alerta-de-tormentas-y-granizo-este-martes/"
+      "url": "https://www.abc.com.py/clima/2026/12/15/alerta-meteorologica-lluvias-intensas-tormentas-severas-y-viento-fuerte-en-el-norte-y-el-chaco/"
     },
     {
       "tema": "clima",
-      "texto": "MARTES 15 MÁS FRESCO: MÁXIMAS DE 27 °C EN ASUNCIÓN Y ENCARNACIÓN, 25 °C EN CIUDAD DEL ESTE Y 29 °C EN EL CHACO. EL OSO SACÓ LA CAMPERA... Y EL TERERÉ IGUAL 🐻",
+      "texto": "NUEVA ALERTA DMH (10:34): LLUVIAS INTENSAS EN EL NORESTE DE CONCEPCIÓN, NORTE DE AMAMBAY Y CENTRO Y NORTE DE ALTO PARAGUAY. EL PATO PUSO UN BALDE... DEBAJO DE OTRO BALDE 🪣",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/15/clima-en-paraguay-mas-lluvias-alerta-de-tormentas-y-granizo-este-martes/"
+      "url": "https://www.abc.com.py/clima/2026/12/15/alerta-meteorologica-preven-lluvias-intensas-y-tormentas-en-el-norte-y-noreste-del-pais/"
     },
     {
       "tema": "clima",
-      "texto": "MIÉRCOLES Y JUEVES, SIN LLUVIA EN LA MAYOR PARTE DEL PAÍS SALVO EL NORTE; LA CAPITAL SUBE A 31 Y 33 °C. EL CONEJO YA INFLÓ LAS RUEDAS PARA VOLVER EN BICI 🐰",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/15/clima-en-paraguay-mas-lluvias-alerta-de-tormentas-y-granizo-este-martes/"
+      "texto": "MINGO (DMH): «ESTE VIERNES Y SÁBADO TENEMOS PROBABILIDAD DE UN EVENTO IMPORTANTE»; ALERTA PARA ASUNCIÓN Y CENTRAL HASTA EL DOMINGO 20. EL OSO YA AGENDÓ EL PREVENTIVO DE CHAPAS 🐻",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/pais/2026/12/15/meteorologia-se-mantienen-alertas-de-tormentas-desde-el-viernes/"
     },
     {
       "tema": "clima",
-      "texto": "AVISO DE LA DMH DEL LUNES A LAS 17:43 PARA ASUNCIÓN Y 17 DEPARTAMENTOS; EL BOLETÍN ESPECIAL RIGE HASTA LA NOCHE DE HOY. EL PULPO REVISA LAS OCHO GOTERAS: «¡SEEEEEE!» 🐙",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/14/anuncian-lluvias-intensas-y-vientos-fuertes-en-todo-el-pais-durante-la-tarde-y-noche/"
+      "texto": "EL ÚNICO RADAR METEOROLÓGICO DEL PAÍS, EN SAN LORENZO, SIGUE FUERA DE SERVICIO. EN EL TALLER EL RADAR ES EL PINSCHER: LADRA ANTES DEL PRIMER TRUENO 📡",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/pais/2026/12/15/meteorologia-se-mantienen-alertas-de-tormentas-desde-el-viernes/"
     },
     {
       "tema": "clima",
-      "texto": "LA LLUVIA DEL LUNES DEJÓ RAUDALES EN ASUNCIÓN Y CENTRAL, CON LUQUE ENTRE LAS ZONAS MÁS AFECTADAS. EL PÁJARO SABIO INSISTE: NUNCA CRUZAR UN RAUDAL, NI A PIE NI EN AUTO 🦉",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/intensa-lluvia-provoco-raudales-en-varias-zonas-de-asuncion-y-central"
-    },
-    {
-      "tema": "clima",
-      "texto": "RÍO PARAGUAY: CONCEPCIÓN LLEGÓ A 7,69 M, NIVEL DE DESASTRE SEGÚN LA DMH; ASUNCIÓN, 6,82 M. EL LORO YA NO DA EL PARTE: LO CANTA. SEGUIR LOS AVISOS OFICIALES 🦜",
+      "texto": "HOY MÁXIMA DE 27 °C EN ASUNCIÓN; EL MIÉRCOLES SUBE A 31 Y EL JUEVES A 33 °C, CON LLUVIAS SOLO EN ZONAS DEL NORTE. EL CHANCHO YA PIDIÓ HIELO EXTRA PARA EL TERERÉ DEL JUEVES 🧊",
       "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/14/rio-paraguay-se-acerca-a-los-7-metros-en-asuncion"
+      "url": "https://www.rdn.com.py/2026/12/15/meteorologia-preve-lluvias-y-tormentas-para-este-martes"
     },
     {
       "tema": "clima",
-      "texto": "ANDE: ENTRE 8.000 Y 10.000 HOGARES MUY AFECTADOS SEGUIRÍAN SIN LUZ AL MENOS HASTA EL SÁBADO; TRABAJAN 170 CUADRILLAS. EL MONO RECUERDA: NO TOCAR CABLES CAÍDOS 🔌",
+      "texto": "RÍO PARAGUAY: 7,10 M EN ASUNCIÓN ESTE MARTES Y SIGUE SUBIENDO; LA DMH PREVÉ 8 M ANTES DE FIN DE AÑO. EL PÁJARO SABIO: SEGUIR SOLO LOS AVISOS OFICIALES 🦉",
       "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/ande-admite-que-no-podra-reponer-el-servicio-para-10-000-hogares-de-asuncion-y-central-esta-semana"
+      "url": "https://www.ultimahora.com/gobierno-reporta-que-crecida-del-rio-paraguay-llego-a-7-10-metros-y-que-8-000-familias-fueron-asistidas"
+    },
+    {
+      "tema": "clima",
+      "texto": "ANDE: DE 550.000 CLIENTES AFECTADOS QUEDAN 50.000 SIN LUZ; FÉLIX SOSA PROMETE REGULARIZAR «UN PORCENTAJE MUY IMPORTANTE» EL MIÉRCOLES. EL CONEJO PEDALEA PARA CARGAR LA RADIO 🐰",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/12/15/temporal-quedan-50000-clientes-sin-energia-y-ande-promete-avances-para-este-miercoles/"
     },
     {
       "tema": "politica",
-      "texto": "DIPUTADOS SANCIONÓ POR UNANIMIDAD LA EMERGENCIA EN TODO EL PAÍS POR 30 DÍAS, CON ADELANTO DE ROYALTIES; PASA AL EJECUTIVO. EL CHANCHO YA ADELANTÓ ALGO: SU MERIENDA DE CHIPA 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/14/emergencia-nacional-diputados-libera-fondos-de-royalties-y-pide-a-intendentes-no-robar/"
+      "texto": "ALERTA TEMPRANA: DIPUTADOS DIO MEDIA SANCIÓN CON CAMBIOS Y LA DMH SERÍA LA AUTORIDAD DE APLICACIÓN; EL SENADO LO TRATARÍA EL MIÉRCOLES. EL LORO SE OFRECE DE SIRENA, GRATIS 🦜",
+      "fuente": "RDN",
+      "url": "https://www.rdn.com.py/2026/12/15/diputados-aprueba-proyecto-de-ley-de-alerta-temprana"
     },
     {
       "tema": "politica",
-      "texto": "DIPUTADOS APROBÓ CREAR EL SISTEMA NACIONAL DE ALERTA TEMPRANA, CON ALERTAS GRATIS POR TELEFONÍAS Y MEDIOS; VA AL SENADO. EN EL TALLER LA ÚNICA ALERTA DE HOY: ¡HENDAPAITÉMA! 💰",
+      "texto": "DIPUTADOS TIENE HOY SU ÚLTIMA SESIÓN ORDINARIA: 23 PUNTOS, ENTRE ELLOS ELEGIR AL DEFENSOR DEL PUEBLO Y SU ADJUNTO. EN EL TALLER, CON EL AGUINALDO, HAY UNANIMIDAD 💰",
       "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/diputados-aprueban-creacion-de-sistema-de-alerta-temprana-de-fenomenos-meteorologicos"
+      "url": "https://www.ultimahora.com/diputados-elegiran-al-defensor-del-pueblo-y-tratara-22-proyectos-en-ultima-sesion-ordinaria"
     },
     {
       "tema": "futbol",
-      "texto": "FIFA: CERRO TIENE HASTA EL 28 DE DICIEMBRE PARA PAGAR USD 1,2 MILLONES AL SPORT RECIFE POR FABRICIO DOMÍNGUEZ. EL RATÓN OFRECE PAGAR CON REPUESTOS... QUE NO SON SUYOS 🐭",
+      "texto": "LA CATÓLICA DE CHILE Y DANIEL GARNERO CORTARON EL VÍNCULO DE MUTUO ACUERDO; EL DT SE ENCAMINA A LIBERTAD. EL MONO YA LE GUARDA LUGAR EN LA RONDA DE TERERÉ 🐒",
       "fuente": "D10",
-      "url": "https://d10.ultimahora.com/cerro-tiene-hasta-el-28-para-pagarle-a-sport-recife-por-fabricio-dominguez"
+      "url": "https://d10.ultimahora.com/catolica-despide-a-daniel-garnero"
     },
     {
       "tema": "futbol",
-      "texto": "CERRO ARRANCA LA PRETEMPORADA EL 27 DE DICIEMBRE EN LA NUEVA OLLA Y DEL 4 AL 12 DE ENERO VA A MINGA GUAZÚ. EL PINSCHER YA HACE FLEXIONES AL LADO DEL TORNO 🐕",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/cerro-porteno-calendariza-los-trabajos-de-pretemporada"
-    },
-    {
-      "tema": "futbol",
-      "texto": "ALAN BENÍTEZ, LATERAL DERECHO QUE VIENE DE LIBERTAD, ESTÁ EN LA ÓRBITA DE CERRO PARA 2027. EN EL TALLER EL ÚNICO EN ÓRBITA ES EL AGUINALDO DE HOY, 15: ¡ATERRIZÁ YA! 🚀",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/alan-benitez-en-la-orbita-de-cerro-porteno"
+      "texto": "LA U DE CHILE NEGOCIA CON SANTIAGO «KILI» ROJAS, ARQUERO Y CAPITÁN DE NACIONAL. EL PULPO SE OFRECE DE ARQUERO DEL TALLER: OCHO BRAZOS Y UN «¡SEEEEEE!» 🐙",
+      "fuente": "Radio Monumental",
+      "url": "https://monumental.com.py/noticias/futbol-a-lo-grande/garnero-se-encamina-a-libertad-y-santiago-kili-rojas-negocia-su-llegada-a-la-u"
     }
   ]
 }
