@@ -1,17 +1,78 @@
 {
-  "fecha": "2026-12-14",
-  "generado": "2026-12-14T14:55:11-03:00",
+  "fecha": "2026-12-15",
+  "generado": "2026-12-15T05:55:56-03:00",
   "noticias": [
-    {"tema": "clima", "texto": "AVISO N.º 1464 DE LA DMH (13:45): LLUVIAS INTENSAS Y TORMENTAS HASTA LA NOCHE DE HOY EN ASUNCIÓN, CENTRAL, CORDILLERA, GUAIRÁ Y MÁS. EL OSO SUSPENDIÓ LA SIESTA EN LA HAMACA 🐻", "fuente": "La Nación", "url": "https://www.lanacion.com.py/pais/2026/12/14/emiten-nueva-alerta-por-tormentas-que-afectara-a-11-departamentos-incluyendo-asuncion/"},
-    {"tema": "clima", "texto": "252 MM EN EL AEROPUERTO DE ENCARNACIÓN Y UNOS 250 EN PILAR; LAS TORMENTAS AVANZAN A ASUNCIÓN Y CENTRAL EN LA SIESTA Y LA TARDE. EL PULPO SOSTIENE OCHO BALDES: «¡SEEEEEE!» 🐙", "fuente": "ABC Color", "url": "https://www.abc.com.py/nacionales/2026/12/14/temporal-mas-de-250-mm-en-encarnacion-y-pilar-y-tormentas-avanzan-a-central/"},
-    {"tema": "clima", "texto": "PRONÓSTICO: MARTES 15 GENERALMENTE LLUVIOSO, CON VIENTOS DEL SUR AL FINAL DE LA TARDE; MIÉRCOLES Y JUEVES, BAJA PROBABILIDAD DE LLUVIA. EL 15 SE COBRA IGUAL, CON PARAGUAS ☂️", "fuente": "ABC Color", "url": "https://www.abc.com.py/clima/2026/12/14/intensa-lluvia-sobre-el-sur-de-paraguay-a-que-hora-llegarian-a-asuncion/"},
-    {"tema": "clima", "texto": "RÍO PARAGUAY: 6,82 M EN ASUNCIÓN, 19 CM MÁS ESTE LUNES, Y 7,03 M EN PILAR, SEGÚN LA DMH. EL PÁJARO SABIO REPITE: SEGUIR LOS AVISOS OFICIALES 🦉", "fuente": "ABC Color", "url": "https://www.abc.com.py/clima/2026/12/14/rio-paraguay-sigue-subiendo-y-se-acerca-a-7-metros-en-asuncion/"},
-    {"tema": "clima", "texto": "EDUARDO MINGO (DMH): EL RÍO LLEGARÍA A 7 M EN ASUNCIÓN «ESTA MISMA SEMANA», UN VALOR CRÍTICO. EL LORO ACTUALIZA EL PARTE DEL RÍO CADA HORA SIN QUE NADIE SE LO PIDA 🦜", "fuente": "La Nación", "url": "https://www.lanacion.com.py/negocios/2026/12/14/el-rio-paraguay-alcanzara-su-nivel-critico-en-asuncion-esta-semana/"},
-    {"tema": "clima", "texto": "ANDE: 490.000 CLIENTES YA TIENEN LUZ Y 60.000 SIGUEN SIN SERVICIO; UNOS 50.000 LO RECUPERARÍAN HASTA EL MIÉRCOLES, DIJO FÉLIX SOSA. EL RATÓN ESCONDIÓ LA LINTERNA 🐭", "fuente": "Hoy", "url": "https://www.hoy.com.py/nacionales/2026/12/14/de-60000-clientes-sin-luz-50000-recuperaran-el-servicio-el-miercoles"},
-    {"tema": "clima", "texto": "LA ANDE ADVIERTE QUE REPONER LA LUZ ES GRATIS: «NADIE ESTÁ AUTORIZADO A COBRAR». DENUNCIAS AL WHATSAPP 0992 286 850. EL MONO YA LO PEGÓ AL LADO DEL DE LA CHIPERA 🐒", "fuente": "RDN", "url": "https://www.rdn.com.py/2026/12/14/ande-advierte-que-la-reposicion-de-electricidad-es-gratuita"},
-    {"tema": "politica", "texto": "DIPUTADOS ANALIZA EN SESIÓN EXTRAORDINARIA EL PROYECTO CON MEDIA SANCIÓN QUE DECLARA EN EMERGENCIA TODO EL TERRITORIO. EL CHANCHO DECLARÓ LA SUYA: NO QUEDA HIELO 🐷", "fuente": "1000 Noticias", "url": "https://1000noticias.com.py/2026/12/13/diputados-analizara-fondos-para-municipios-y-usd-632-millones-para-compromisos-del-estado/"},
-    {"tema": "politica", "texto": "TAMBIÉN EN AGENDA: ROYALTIES PARA MUNICIPIOS Y POSTERGAR AL 1 DE MARZO EL DEPÓSITO DEL 15 % DE CIERTOS RECURSOS. EN EL TALLER EL 15 NO SE POSTERGA: ¡HENDAPAITÉMA! 💰", "fuente": "1000 Noticias", "url": "https://1000noticias.com.py/2026/12/13/diputados-analizara-fondos-para-municipios-y-usd-632-millones-para-compromisos-del-estado/"},
-    {"tema": "futbol", "texto": "APERTURA 2027, FECHA 1: OLIMPIA-TRINIDENSE, CERRO-SANTANÍ, LIBERTAD-GUARANÍ Y RECOLETA-NACIONAL, ENTRE OTROS. EL PATO PEGÓ EL FIXTURE EN LA PUERTA DEL HORNO 🦆", "fuente": "ABC Color", "url": "https://www.abc.com.py/deportes/futbol/2026/12/14/oficial-la-fecha-1-del-torneo-apertura-2027-de-paraguay/"},
-    {"tema": "futbol", "texto": "EL APERTURA ARRANCA EL VIERNES 29 DE ENERO Y EL CLAUSURA EL 16 DE JULIO: 12 EQUIPOS Y 22 FECHAS. EL PINSCHER YA CUENTA LOS DÍAS, COMO CON EL AGUINALDO 🐕", "fuente": "D10", "url": "https://d10.ultimahora.com/fixture-listo-asi-se-jugaran-los-torneos-apertura-y-el-clausura"}
+    {
+      "tema": "clima",
+      "texto": "ALERTA DE LA DMH HOY: LLUVIAS INTENSAS, TORMENTAS Y GRANIZO EN CONCEPCIÓN, SAN PEDRO, AMAMBAY, PDTE. HAYES, BOQUERÓN Y ALTO PARAGUAY. EL PATO GUARDÓ EL TERMO EN EL CASCO ⛈️",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/15/clima-en-paraguay-mas-lluvias-alerta-de-tormentas-y-granizo-este-martes/"
+    },
+    {
+      "tema": "clima",
+      "texto": "MARTES 15 MÁS FRESCO: MÁXIMAS DE 27 °C EN ASUNCIÓN Y ENCARNACIÓN, 25 °C EN CIUDAD DEL ESTE Y 29 °C EN EL CHACO. EL OSO SACÓ LA CAMPERA... Y EL TERERÉ IGUAL 🐻",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/15/clima-en-paraguay-mas-lluvias-alerta-de-tormentas-y-granizo-este-martes/"
+    },
+    {
+      "tema": "clima",
+      "texto": "MIÉRCOLES Y JUEVES, SIN LLUVIA EN LA MAYOR PARTE DEL PAÍS SALVO EL NORTE; LA CAPITAL SUBE A 31 Y 33 °C. EL CONEJO YA INFLÓ LAS RUEDAS PARA VOLVER EN BICI 🐰",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/15/clima-en-paraguay-mas-lluvias-alerta-de-tormentas-y-granizo-este-martes/"
+    },
+    {
+      "tema": "clima",
+      "texto": "AVISO DE LA DMH DEL LUNES A LAS 17:43 PARA ASUNCIÓN Y 17 DEPARTAMENTOS; EL BOLETÍN ESPECIAL RIGE HASTA LA NOCHE DE HOY. EL PULPO REVISA LAS OCHO GOTERAS: «¡SEEEEEE!» 🐙",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/14/anuncian-lluvias-intensas-y-vientos-fuertes-en-todo-el-pais-durante-la-tarde-y-noche/"
+    },
+    {
+      "tema": "clima",
+      "texto": "LA LLUVIA DEL LUNES DEJÓ RAUDALES EN ASUNCIÓN Y CENTRAL, CON LUQUE ENTRE LAS ZONAS MÁS AFECTADAS. EL PÁJARO SABIO INSISTE: NUNCA CRUZAR UN RAUDAL, NI A PIE NI EN AUTO 🦉",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/intensa-lluvia-provoco-raudales-en-varias-zonas-de-asuncion-y-central"
+    },
+    {
+      "tema": "clima",
+      "texto": "RÍO PARAGUAY: CONCEPCIÓN LLEGÓ A 7,69 M, NIVEL DE DESASTRE SEGÚN LA DMH; ASUNCIÓN, 6,82 M. EL LORO YA NO DA EL PARTE: LO CANTA. SEGUIR LOS AVISOS OFICIALES 🦜",
+      "fuente": "RDN",
+      "url": "https://www.rdn.com.py/2026/12/14/rio-paraguay-se-acerca-a-los-7-metros-en-asuncion"
+    },
+    {
+      "tema": "clima",
+      "texto": "ANDE: ENTRE 8.000 Y 10.000 HOGARES MUY AFECTADOS SEGUIRÍAN SIN LUZ AL MENOS HASTA EL SÁBADO; TRABAJAN 170 CUADRILLAS. EL MONO RECUERDA: NO TOCAR CABLES CAÍDOS 🔌",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/ande-admite-que-no-podra-reponer-el-servicio-para-10-000-hogares-de-asuncion-y-central-esta-semana"
+    },
+    {
+      "tema": "politica",
+      "texto": "DIPUTADOS SANCIONÓ POR UNANIMIDAD LA EMERGENCIA EN TODO EL PAÍS POR 30 DÍAS, CON ADELANTO DE ROYALTIES; PASA AL EJECUTIVO. EL CHANCHO YA ADELANTÓ ALGO: SU MERIENDA DE CHIPA 🐷",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/14/emergencia-nacional-diputados-libera-fondos-de-royalties-y-pide-a-intendentes-no-robar/"
+    },
+    {
+      "tema": "politica",
+      "texto": "DIPUTADOS APROBÓ CREAR EL SISTEMA NACIONAL DE ALERTA TEMPRANA, CON ALERTAS GRATIS POR TELEFONÍAS Y MEDIOS; VA AL SENADO. EN EL TALLER LA ÚNICA ALERTA DE HOY: ¡HENDAPAITÉMA! 💰",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/diputados-aprueban-creacion-de-sistema-de-alerta-temprana-de-fenomenos-meteorologicos"
+    },
+    {
+      "tema": "futbol",
+      "texto": "FIFA: CERRO TIENE HASTA EL 28 DE DICIEMBRE PARA PAGAR USD 1,2 MILLONES AL SPORT RECIFE POR FABRICIO DOMÍNGUEZ. EL RATÓN OFRECE PAGAR CON REPUESTOS... QUE NO SON SUYOS 🐭",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/cerro-tiene-hasta-el-28-para-pagarle-a-sport-recife-por-fabricio-dominguez"
+    },
+    {
+      "tema": "futbol",
+      "texto": "CERRO ARRANCA LA PRETEMPORADA EL 27 DE DICIEMBRE EN LA NUEVA OLLA Y DEL 4 AL 12 DE ENERO VA A MINGA GUAZÚ. EL PINSCHER YA HACE FLEXIONES AL LADO DEL TORNO 🐕",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/cerro-porteno-calendariza-los-trabajos-de-pretemporada"
+    },
+    {
+      "tema": "futbol",
+      "texto": "ALAN BENÍTEZ, LATERAL DERECHO QUE VIENE DE LIBERTAD, ESTÁ EN LA ÓRBITA DE CERRO PARA 2027. EN EL TALLER EL ÚNICO EN ÓRBITA ES EL AGUINALDO DE HOY, 15: ¡ATERRIZÁ YA! 🚀",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/alan-benitez-en-la-orbita-de-cerro-porteno"
+    }
   ]
 }
