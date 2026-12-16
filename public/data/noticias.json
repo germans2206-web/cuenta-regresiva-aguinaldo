@@ -1,72 +1,72 @@
 {
-  "fecha": "2026-12-15",
-  "generado": "2026-12-15T14:56:38-03:00",
+  "fecha": "2026-12-16",
+  "generado": "2026-12-16T05:54:16-03:00",
   "noticias": [
     {
       "tema": "clima",
-      "texto": "ALERTA DMH (7:09): TORMENTAS, RÁFAGAS MUY FUERTES Y PROBABLE GRANIZO EN CONCEPCIÓN, AMAMBAY, ALTO PARAGUAY, BOQUERÓN Y PARTE DE SAN PEDRO Y HAYES. EL PINSCHER, BAJO EL ELEVADOR 🐕",
+      "texto": "DMH: MIÉRCOLES CÁLIDO, CON NEBLINA TEMPRANO Y SIN LLUVIAS HOY NI MAÑANA, SALVO ZONAS DEL CHACO Y AMAMBAY. EL PATO COLGÓ EL PILOTO A SECAR... EN EL VENTILADOR 🦆",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/15/alerta-meteorologica-lluvias-intensas-tormentas-severas-y-viento-fuerte-en-el-norte-y-el-chaco/"
+      "url": "https://www.abc.com.py/clima/2026/12/16/clima-en-paraguay-hasta-cuando-vamos-a-descansar-de-las-lluvias/"
     },
     {
       "tema": "clima",
-      "texto": "NUEVA ALERTA DMH (10:34): LLUVIAS INTENSAS EN EL NORESTE DE CONCEPCIÓN, NORTE DE AMAMBAY Y CENTRO Y NORTE DE ALTO PARAGUAY. EL PATO PUSO UN BALDE... DEBAJO DE OTRO BALDE 🪣",
+      "texto": "HOY 20/31 °C EN ASUNCIÓN, 23/31 EN FUERTE OLIMPO, 17/30 EN ENCARNACIÓN Y 20/28 EN PEDRO JUAN. EL CHANCHO VOLVIÓ A ABRIR LA HELADERA DEL TERERÉ 🐷",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/15/alerta-meteorologica-preven-lluvias-intensas-y-tormentas-en-el-norte-y-noreste-del-pais/"
+      "url": "https://www.abc.com.py/clima/2026/12/16/clima-en-paraguay-hasta-cuando-vamos-a-descansar-de-las-lluvias/"
     },
     {
       "tema": "clima",
-      "texto": "MINGO (DMH): «ESTE VIERNES Y SÁBADO TENEMOS PROBABILIDAD DE UN EVENTO IMPORTANTE»; ALERTA PARA ASUNCIÓN Y CENTRAL HASTA EL DOMINGO 20. EL OSO YA AGENDÓ EL PREVENTIVO DE CHAPAS 🐻",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/pais/2026/12/15/meteorologia-se-mantienen-alertas-de-tormentas-desde-el-viernes/"
+      "texto": "MINGO (DMH): TORMENTAS MODERADAS A FUERTES ENTRE LA TARDE DEL VIERNES Y LA MADRUGADA DEL SÁBADO; SUGIERE EVALUAR LAS ACTIVIDADES DEL FINDE. EL OSO YA MOVIÓ EL ASADO DEL TALLER 🐻",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/nacionales/2026/12/15/atencion-anuncian-posibles-tormentas-de-alto-impacto-este-fin-de-semana/"
     },
     {
       "tema": "clima",
-      "texto": "EL ÚNICO RADAR METEOROLÓGICO DEL PAÍS, EN SAN LORENZO, SIGUE FUERA DE SERVICIO. EN EL TALLER EL RADAR ES EL PINSCHER: LADRA ANTES DEL PRIMER TRUENO 📡",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/pais/2026/12/15/meteorologia-se-mantienen-alertas-de-tormentas-desde-el-viernes/"
+      "texto": "JUEVES DE 21 A 33 °C EN ASUNCIÓN; VIERNES Y SÁBADO VUELVEN LLUVIAS DISPERSAS Y OCASIONALES TORMENTAS ELÉCTRICAS. EL MONO APROVECHA LA TREGUA PARA SUBIR A REVISAR CHAPAS 🐒",
+      "fuente": "Hoy",
+      "url": "https://www.hoy.com.py/nacionales/2026/12/15/lluvias-y-tormentas-hasta-hoy-tregua-de-dos-dias-desde-manana"
     },
     {
       "tema": "clima",
-      "texto": "HOY MÁXIMA DE 27 °C EN ASUNCIÓN; EL MIÉRCOLES SUBE A 31 Y EL JUEVES A 33 °C, CON LLUVIAS SOLO EN ZONAS DEL NORTE. EL CHANCHO YA PIDIÓ HIELO EXTRA PARA EL TERERÉ DEL JUEVES 🧊",
+      "texto": "RÍO PARAGUAY: 7,10 M EN ASUNCIÓN; LA DMH ESTIMA QUE PODRÍA LLEGAR A 8 M ANTES DE FIN DE AÑO Y SUPERAR LOS 7,88 M DE 2015. EL PÁJARO SABIO: ATENTOS A LOS AVISOS OFICIALES 🦉",
       "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/15/meteorologia-preve-lluvias-y-tormentas-para-este-martes"
+      "url": "https://www.rdn.com.py/2026/12/15/rio-paraguay-llega-a-710-metros-y-asisten-a-8-033-familias"
     },
     {
       "tema": "clima",
-      "texto": "RÍO PARAGUAY: 7,10 M EN ASUNCIÓN ESTE MARTES Y SIGUE SUBIENDO; LA DMH PREVÉ 8 M ANTES DE FIN DE AÑO. EL PÁJARO SABIO: SEGUIR SOLO LOS AVISOS OFICIALES 🦉",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/gobierno-reporta-que-crecida-del-rio-paraguay-llego-a-7-10-metros-y-que-8-000-familias-fueron-asistidas"
+      "texto": "PUERTO DE ASUNCIÓN: EL MUELLE ESTÁ A 8,50 M, CON 1,40 M DE MARGEN; LA ANNP ACTIVÓ SU PLAN DE CONTINGENCIA Y LLEVÓ EQUIPOS A VILLETA. EL RATÓN TAMBIÉN MUDÓ REPUESTOS... AJENOS 🐭",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/nacionales/2026/12/15/ante-avance-de-las-aguas-puertos-ya-inicia-su-plan-de-contingencia-y-evacuaciones/"
     },
     {
       "tema": "clima",
-      "texto": "ANDE: DE 550.000 CLIENTES AFECTADOS QUEDAN 50.000 SIN LUZ; FÉLIX SOSA PROMETE REGULARIZAR «UN PORCENTAJE MUY IMPORTANTE» EL MIÉRCOLES. EL CONEJO PEDALEA PARA CARGAR LA RADIO 🐰",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/12/15/temporal-quedan-50000-clientes-sin-energia-y-ande-promete-avances-para-este-miercoles/"
+      "texto": "ANDE: 50.000 CLIENTES SEGUÍAN SIN LUZ; EN LAS 8.000 ZONAS MÁS DAÑADAS LOS TRABAJOS VAN DEL JUEVES AL SÁBADO. EL CONEJO RECUERDA: NO TOCAR CABLES CAÍDOS, NI CON GUANTES 🔌",
+      "fuente": "Hoy",
+      "url": "https://www.hoy.com.py/nacionales/2026/12/15/unas-250000-personas-continuan-sin-luz-a-una-semana-del-temporal"
     },
     {
       "tema": "politica",
-      "texto": "ALERTA TEMPRANA: DIPUTADOS DIO MEDIA SANCIÓN CON CAMBIOS Y LA DMH SERÍA LA AUTORIDAD DE APLICACIÓN; EL SENADO LO TRATARÍA EL MIÉRCOLES. EL LORO SE OFRECE DE SIRENA, GRATIS 🦜",
-      "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/15/diputados-aprueba-proyecto-de-ley-de-alerta-temprana"
+      "texto": "DIPUTADOS DESIGNÓ A WALTER OLMEDO DEFENSOR DEL PUEBLO (55 VOTOS) Y A OLGA PAREDES ADJUNTA (68), HASTA 2031. EL DEFENSOR DEL AGUINALDO EN EL TALLER ES EL PULPO: «¡SEEEEEE!» 🐙",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/15/diputados-elige-al-colorado-walter-olmedo-como-defensor-del-pueblo-y-a-la-liberal-olga-paredes-como-adjunta/"
     },
     {
       "tema": "politica",
-      "texto": "DIPUTADOS TIENE HOY SU ÚLTIMA SESIÓN ORDINARIA: 23 PUNTOS, ENTRE ELLOS ELEGIR AL DEFENSOR DEL PUEBLO Y SU ADJUNTO. EN EL TALLER, CON EL AGUINALDO, HAY UNANIMIDAD 💰",
+      "texto": "EL SENADO SESIONA HOY POR ÚLTIMA VEZ EN EL AÑO: ALERTAS TEMPRANAS, PAUSA A NUEVAS UNIVERSIDADES PRIVADAS Y LEY DE DIABETES. EL LORO PIDE QUE LA ALERTA SUENE COMO ÉL 🦜",
       "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/diputados-elegiran-al-defensor-del-pueblo-y-tratara-22-proyectos-en-ultima-sesion-ordinaria"
+      "url": "https://www.ultimahora.com/senado-sesionara-el-miercoles-por-ultima-vez-en-el-ano"
     },
     {
       "tema": "futbol",
-      "texto": "LA CATÓLICA DE CHILE Y DANIEL GARNERO CORTARON EL VÍNCULO DE MUTUO ACUERDO; EL DT SE ENCAMINA A LIBERTAD. EL MONO YA LE GUARDA LUGAR EN LA RONDA DE TERERÉ 🐒",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/catolica-despide-a-daniel-garnero"
+      "texto": "OLIMPIA: PUMPIDO BUSCA «2 O 3 PUESTOS PUNTUALES» Y ADMITE QUE RETENER A DELMÁS «SERÁ DIFÍCIL». EL PINSCHER SE OFRECE DE VOLANTE: CORRE MUCHO, AUNQUE SIN RUMBO 🐕",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/16/retener-mas-tiempo-a-delmas-sera-dificil/"
     },
     {
       "tema": "futbol",
-      "texto": "LA U DE CHILE NEGOCIA CON SANTIAGO «KILI» ROJAS, ARQUERO Y CAPITÁN DE NACIONAL. EL PULPO SE OFRECE DE ARQUERO DEL TALLER: OCHO BRAZOS Y UN «¡SEEEEEE!» 🐙",
-      "fuente": "Radio Monumental",
-      "url": "https://monumental.com.py/noticias/futbol-a-lo-grande/garnero-se-encamina-a-libertad-y-santiago-kili-rojas-negocia-su-llegada-a-la-u"
+      "texto": "GARNERO NO RENUEVA EN LA CATÓLICA Y SU ACUERDO CON LIBERTAD «SE CERRARÍA EN ESTOS DÍAS»; EL GUMARELO MIRA A SEBASTIÁN FERREIRA. COMO LA OT DEL MES: CASI FIRMADA 📋",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/16/retener-mas-tiempo-a-delmas-sera-dificil/"
     }
   ]
 }
