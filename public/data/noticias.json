@@ -1,70 +1,76 @@
 {
   "fecha": "2026-12-16",
-  "generado": "2026-12-16T05:54:16-03:00",
+  "generado": "2026-12-16T14:54:41-03:00",
   "noticias": [
     {
       "tema": "clima",
-      "texto": "DMH: MIÉRCOLES CÁLIDO, CON NEBLINA TEMPRANO Y SIN LLUVIAS HOY NI MAÑANA, SALVO ZONAS DEL CHACO Y AMAMBAY. EL PATO COLGÓ EL PILOTO A SECAR... EN EL VENTILADOR 🦆",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/16/clima-en-paraguay-hasta-cuando-vamos-a-descansar-de-las-lluvias/"
+      "texto": "RÍO PARAGUAY: 7,30 M EN ASUNCIÓN (+20 CM), NIVEL CRÍTICO; CONCEPCIÓN (8,10) Y ROSARIO (8,02), EN DESASTRE, SEGÚN LA DMH. EL LORO: SEGUIR SOLO LOS AVISOS OFICIALES 🦜",
+      "fuente": "El Nacional",
+      "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-sube-20-centimetros-asuncion-alcanza-730-metros-n116848"
     },
     {
       "tema": "clima",
-      "texto": "HOY 20/31 °C EN ASUNCIÓN, 23/31 EN FUERTE OLIMPO, 17/30 EN ENCARNACIÓN Y 20/28 EN PEDRO JUAN. EL CHANCHO VOLVIÓ A ABRIR LA HELADERA DEL TERERÉ 🐷",
+      "texto": "ANNP: EN ASUNCIÓN EL RÍO SUBIRÍA HASTA 8,20 U 8,50 M ESTE MES Y VOLVERÍA A UNOS 3 M RECIÉN A MEDIADOS DE 2027. EL OSO YA AGENDÓ EL PREVENTIVO... PARA JULIO 🐻",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/16/clima-en-paraguay-hasta-cuando-vamos-a-descansar-de-las-lluvias/"
+      "url": "https://www.abc.com.py/clima/2026/12/16/cuando-volveria-a-la-normalidad-el-rio-paraguay-esto-estima-la-annp/"
     },
     {
       "tema": "clima",
-      "texto": "MINGO (DMH): TORMENTAS MODERADAS A FUERTES ENTRE LA TARDE DEL VIERNES Y LA MADRUGADA DEL SÁBADO; SUGIERE EVALUAR LAS ACTIVIDADES DEL FINDE. EL OSO YA MOVIÓ EL ASADO DEL TALLER 🐻",
+      "texto": "LA ANNP ELIMINÓ LAS RESTRICCIONES DE CALADO PARA NAVEGAR EL RÍO PARAGUAY. EN EL TALLER LA ÚNICA RESTRICCIÓN QUE SIGUE: EL PATO CERCA DE LA AMOLADORA 🦆",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/16/cuando-volveria-a-la-normalidad-el-rio-paraguay-esto-estima-la-annp/"
+    },
+    {
+      "tema": "clima",
+      "texto": "ANDE: QUEDAN UNOS 10.000 CLIENTES SIN LUZ Y 540.000 YA LA RECUPERARON; FÉLIX SOSA ESPERA REPARAR TODO PARA EL JUEVES. EL CONEJO YA PUEDE DEJAR DE PEDALEAR 🐰",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/negocios/2026/12/16/para-el-jueves-la-ande-espera-reponer-el-servicio-a-los-10000-clientes-sin-energia-electrica/"
+    },
+    {
+      "tema": "clima",
+      "texto": "ANDE: LAS REPARACIONES POR EL TEMPORAL SON GRATIS; DENUNCIAR A FALSOS FUNCIONARIOS QUE COBRAN. RECLAMOS AL 160 OPCIÓN 1. EL PINSCHER NO DEJA PASAR A NADIE SIN CREDENCIAL 🐕",
+      "fuente": "1000 Noticias",
+      "url": "https://1000noticias.com.py/2026/12/16/todavia-hay-cerca-de-10-000-usuarios-sin-energia-electrica"
+    },
+    {
+      "tema": "clima",
+      "texto": "CIUDAD DEL ESTE: JUEVES DE 20 A 31 °C Y EL VIERNES LLUVIAS DISPERSAS CON OCASIONALES TORMENTAS ELÉCTRICAS (23/29 °C). EL MONO YA ESTÁ ATANDO LA LONA DEL PATIO 🐒",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/este/2026/12/16/se-vienen-dias-calurosos-y-humedos-con-posibles-tormentas-el-viernes/"
+    },
+    {
+      "tema": "clima",
+      "texto": "MINGO (DMH) SUGIERE EVALUAR LAS ACTIVIDADES DEL FINDE: TORMENTAS MODERADAS A FUERTES DE LA TARDE DEL VIERNES A LA MADRUGADA DEL SÁBADO. EL PULPO YA REVISA LAS CANALETAS 🐙",
       "fuente": "ABC Color",
       "url": "https://www.abc.com.py/nacionales/2026/12/15/atencion-anuncian-posibles-tormentas-de-alto-impacto-este-fin-de-semana/"
     },
     {
-      "tema": "clima",
-      "texto": "JUEVES DE 21 A 33 °C EN ASUNCIÓN; VIERNES Y SÁBADO VUELVEN LLUVIAS DISPERSAS Y OCASIONALES TORMENTAS ELÉCTRICAS. EL MONO APROVECHA LA TREGUA PARA SUBIR A REVISAR CHAPAS 🐒",
-      "fuente": "Hoy",
-      "url": "https://www.hoy.com.py/nacionales/2026/12/15/lluvias-y-tormentas-hasta-hoy-tregua-de-dos-dias-desde-manana"
-    },
-    {
-      "tema": "clima",
-      "texto": "RÍO PARAGUAY: 7,10 M EN ASUNCIÓN; LA DMH ESTIMA QUE PODRÍA LLEGAR A 8 M ANTES DE FIN DE AÑO Y SUPERAR LOS 7,88 M DE 2015. EL PÁJARO SABIO: ATENTOS A LOS AVISOS OFICIALES 🦉",
-      "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/15/rio-paraguay-llega-a-710-metros-y-asisten-a-8-033-familias"
-    },
-    {
-      "tema": "clima",
-      "texto": "PUERTO DE ASUNCIÓN: EL MUELLE ESTÁ A 8,50 M, CON 1,40 M DE MARGEN; LA ANNP ACTIVÓ SU PLAN DE CONTINGENCIA Y LLEVÓ EQUIPOS A VILLETA. EL RATÓN TAMBIÉN MUDÓ REPUESTOS... AJENOS 🐭",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/nacionales/2026/12/15/ante-avance-de-las-aguas-puertos-ya-inicia-su-plan-de-contingencia-y-evacuaciones/"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANDE: 50.000 CLIENTES SEGUÍAN SIN LUZ; EN LAS 8.000 ZONAS MÁS DAÑADAS LOS TRABAJOS VAN DEL JUEVES AL SÁBADO. EL CONEJO RECUERDA: NO TOCAR CABLES CAÍDOS, NI CON GUANTES 🔌",
-      "fuente": "Hoy",
-      "url": "https://www.hoy.com.py/nacionales/2026/12/15/unas-250000-personas-continuan-sin-luz-a-una-semana-del-temporal"
-    },
-    {
       "tema": "politica",
-      "texto": "DIPUTADOS DESIGNÓ A WALTER OLMEDO DEFENSOR DEL PUEBLO (55 VOTOS) Y A OLGA PAREDES ADJUNTA (68), HASTA 2031. EL DEFENSOR DEL AGUINALDO EN EL TALLER ES EL PULPO: «¡SEEEEEE!» 🐙",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/15/diputados-elige-al-colorado-walter-olmedo-como-defensor-del-pueblo-y-a-la-liberal-olga-paredes-como-adjunta/"
-    },
-    {
-      "tema": "politica",
-      "texto": "EL SENADO SESIONA HOY POR ÚLTIMA VEZ EN EL AÑO: ALERTAS TEMPRANAS, PAUSA A NUEVAS UNIVERSIDADES PRIVADAS Y LEY DE DIABETES. EL LORO PIDE QUE LA ALERTA SUENE COMO ÉL 🦜",
+      "texto": "27 PARTIDOS Y MOVIMIENTOS DE OPOSICIÓN FIRMARON UN COMPROMISO DE UNIDAD RUMBO A 2028, CON CHAPA ÚNICA COMO META. EN EL TALLER LA UNIDAD YA EXISTE: TODOS ESPERAN EL 15 💰",
       "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/senado-sesionara-el-miercoles-por-ultima-vez-en-el-ano"
+      "url": "https://www.ultimahora.com/lo-que-tenes-que-saber-rio-paraguay-en-7-10-metros-ley-de-venta-de-activos-de-ueno-y-acuerdo-de-unidad"
+    },
+    {
+      "tema": "politica",
+      "texto": "ALLIANA PROMULGÓ LA LEY QUE DA HASTA 180 DÍAS, RENOVABLES, PARA DISPONER DE LOS ACTIVOS DE UENO Y PAGAR A ACREEDORES. EL RATÓN PIDIÓ LO MISMO PARA DEVOLVER REPUESTOS 🐭",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/lo-que-tenes-que-saber-rio-paraguay-en-7-10-metros-ley-de-venta-de-activos-de-ueno-y-acuerdo-de-unidad"
     },
     {
       "tema": "futbol",
-      "texto": "OLIMPIA: PUMPIDO BUSCA «2 O 3 PUESTOS PUNTUALES» Y ADMITE QUE RETENER A DELMÁS «SERÁ DIFÍCIL». EL PINSCHER SE OFRECE DE VOLANTE: CORRE MUCHO, AUNQUE SIN RUMBO 🐕",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/16/retener-mas-tiempo-a-delmas-sera-dificil/"
+      "texto": "CERRO TIENE ENCAMINADO A GASPAR SERVIO, ARQUERO DE 34 AÑOS, PARA 2027; ANTES DEBE LEVANTAR INHIBICIONES FIFA POR UNOS USD 800.000. EL LORO YA ENSAYA «¡QUÉ ATAJADA!» 🦜",
+      "fuente": "RDN",
+      "url": "https://www.rdn.com.py/2026/12/16/gaspar-servio-seria-el-nuevo-arquero-de-cerro-porteno"
     },
     {
       "tema": "futbol",
-      "texto": "GARNERO NO RENUEVA EN LA CATÓLICA Y SU ACUERDO CON LIBERTAD «SE CERRARÍA EN ESTOS DÍAS»; EL GUMARELO MIRA A SEBASTIÁN FERREIRA. COMO LA OT DEL MES: CASI FIRMADA 📋",
+      "texto": "EN CERRO, ROBERTO JUNIOR FERNÁNDEZ Y MANUEL ROFFO NO SEGUIRÍAN EN 2027; A FERNÁNDEZ LE OFRECIERON SER GERENTE DEPORTIVO. EL OSO QUIERE ASCENDER A GERENTE DEL TERERÉ 🐻",
+      "fuente": "El Nacional",
+      "url": "https://elnacional.com.py/deportes/cerro-porteno-ya-encontro-guardian-su-porteria-n116871"
+    },
+    {
+      "tema": "futbol",
+      "texto": "OLIMPIA: PUMPIDO BUSCA «2 O 3 PUESTOS PUNTUALES» Y RETENER A DELMÁS «SERÁ DIFÍCIL». EL CHANCHO SE POSTULA PARA UN PUESTO PUNTUAL: PROBADOR DE CHIPA 🐷",
       "fuente": "La Nación",
       "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/16/retener-mas-tiempo-a-delmas-sera-dificil/"
     }
