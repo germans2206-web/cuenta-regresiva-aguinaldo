@@ -1,78 +1,18 @@
 {
-  "fecha": "2026-12-16",
-  "generado": "2026-12-16T14:54:41-03:00",
+  "fecha": "2026-12-17",
+  "generado": "2026-12-17T05:54:18-03:00",
   "noticias": [
-    {
-      "tema": "clima",
-      "texto": "RÍO PARAGUAY: 7,30 M EN ASUNCIÓN (+20 CM), NIVEL CRÍTICO; CONCEPCIÓN (8,10) Y ROSARIO (8,02), EN DESASTRE, SEGÚN LA DMH. EL LORO: SEGUIR SOLO LOS AVISOS OFICIALES 🦜",
-      "fuente": "El Nacional",
-      "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-sube-20-centimetros-asuncion-alcanza-730-metros-n116848"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANNP: EN ASUNCIÓN EL RÍO SUBIRÍA HASTA 8,20 U 8,50 M ESTE MES Y VOLVERÍA A UNOS 3 M RECIÉN A MEDIADOS DE 2027. EL OSO YA AGENDÓ EL PREVENTIVO... PARA JULIO 🐻",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/16/cuando-volveria-a-la-normalidad-el-rio-paraguay-esto-estima-la-annp/"
-    },
-    {
-      "tema": "clima",
-      "texto": "LA ANNP ELIMINÓ LAS RESTRICCIONES DE CALADO PARA NAVEGAR EL RÍO PARAGUAY. EN EL TALLER LA ÚNICA RESTRICCIÓN QUE SIGUE: EL PATO CERCA DE LA AMOLADORA 🦆",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/16/cuando-volveria-a-la-normalidad-el-rio-paraguay-esto-estima-la-annp/"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANDE: QUEDAN UNOS 10.000 CLIENTES SIN LUZ Y 540.000 YA LA RECUPERARON; FÉLIX SOSA ESPERA REPARAR TODO PARA EL JUEVES. EL CONEJO YA PUEDE DEJAR DE PEDALEAR 🐰",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/negocios/2026/12/16/para-el-jueves-la-ande-espera-reponer-el-servicio-a-los-10000-clientes-sin-energia-electrica/"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANDE: LAS REPARACIONES POR EL TEMPORAL SON GRATIS; DENUNCIAR A FALSOS FUNCIONARIOS QUE COBRAN. RECLAMOS AL 160 OPCIÓN 1. EL PINSCHER NO DEJA PASAR A NADIE SIN CREDENCIAL 🐕",
-      "fuente": "1000 Noticias",
-      "url": "https://1000noticias.com.py/2026/12/16/todavia-hay-cerca-de-10-000-usuarios-sin-energia-electrica"
-    },
-    {
-      "tema": "clima",
-      "texto": "CIUDAD DEL ESTE: JUEVES DE 20 A 31 °C Y EL VIERNES LLUVIAS DISPERSAS CON OCASIONALES TORMENTAS ELÉCTRICAS (23/29 °C). EL MONO YA ESTÁ ATANDO LA LONA DEL PATIO 🐒",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/este/2026/12/16/se-vienen-dias-calurosos-y-humedos-con-posibles-tormentas-el-viernes/"
-    },
-    {
-      "tema": "clima",
-      "texto": "MINGO (DMH) SUGIERE EVALUAR LAS ACTIVIDADES DEL FINDE: TORMENTAS MODERADAS A FUERTES DE LA TARDE DEL VIERNES A LA MADRUGADA DEL SÁBADO. EL PULPO YA REVISA LAS CANALETAS 🐙",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/nacionales/2026/12/15/atencion-anuncian-posibles-tormentas-de-alto-impacto-este-fin-de-semana/"
-    },
-    {
-      "tema": "politica",
-      "texto": "27 PARTIDOS Y MOVIMIENTOS DE OPOSICIÓN FIRMARON UN COMPROMISO DE UNIDAD RUMBO A 2028, CON CHAPA ÚNICA COMO META. EN EL TALLER LA UNIDAD YA EXISTE: TODOS ESPERAN EL 15 💰",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/lo-que-tenes-que-saber-rio-paraguay-en-7-10-metros-ley-de-venta-de-activos-de-ueno-y-acuerdo-de-unidad"
-    },
-    {
-      "tema": "politica",
-      "texto": "ALLIANA PROMULGÓ LA LEY QUE DA HASTA 180 DÍAS, RENOVABLES, PARA DISPONER DE LOS ACTIVOS DE UENO Y PAGAR A ACREEDORES. EL RATÓN PIDIÓ LO MISMO PARA DEVOLVER REPUESTOS 🐭",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/lo-que-tenes-que-saber-rio-paraguay-en-7-10-metros-ley-de-venta-de-activos-de-ueno-y-acuerdo-de-unidad"
-    },
-    {
-      "tema": "futbol",
-      "texto": "CERRO TIENE ENCAMINADO A GASPAR SERVIO, ARQUERO DE 34 AÑOS, PARA 2027; ANTES DEBE LEVANTAR INHIBICIONES FIFA POR UNOS USD 800.000. EL LORO YA ENSAYA «¡QUÉ ATAJADA!» 🦜",
-      "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/16/gaspar-servio-seria-el-nuevo-arquero-de-cerro-porteno"
-    },
-    {
-      "tema": "futbol",
-      "texto": "EN CERRO, ROBERTO JUNIOR FERNÁNDEZ Y MANUEL ROFFO NO SEGUIRÍAN EN 2027; A FERNÁNDEZ LE OFRECIERON SER GERENTE DEPORTIVO. EL OSO QUIERE ASCENDER A GERENTE DEL TERERÉ 🐻",
-      "fuente": "El Nacional",
-      "url": "https://elnacional.com.py/deportes/cerro-porteno-ya-encontro-guardian-su-porteria-n116871"
-    },
-    {
-      "tema": "futbol",
-      "texto": "OLIMPIA: PUMPIDO BUSCA «2 O 3 PUESTOS PUNTUALES» Y RETENER A DELMÁS «SERÁ DIFÍCIL». EL CHANCHO SE POSTULA PARA UN PUESTO PUNTUAL: PROBADOR DE CHIPA 🐷",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/16/retener-mas-tiempo-a-delmas-sera-dificil/"
-    }
+    { "tema": "clima", "texto": "HOY JUEVES, PAUSA EN LAS LLUVIAS: MÁXIMAS DE 32 °C EN ASUNCIÓN, 31 EN CDE Y ENCARNACIÓN Y HASTA 34 EN EL CHACO. EL TERERÉ CON HIELO HACE TURNO DOBLE ANTES DEL VIERNES 🧊", "fuente": "ABC Color", "url": "https://www.abc.com.py/clima/2026/12/17/clima-en-paraguay-pausa-en-las-lluvias-pero-regresarian-pronto/" },
+    { "tema": "clima", "texto": "DMH: ENTRE LA TARDE Y LA NOCHE DEL VIERNES 18 ENTRAN TORMENTAS POR EL SUROESTE DE LA REGIÓN ORIENTAL, CON 50 A 100 MM. EL PINSCHER YA ELIGIÓ ESCONDITE: DEBAJO DEL BANCO 🐕", "fuente": "La Nación", "url": "https://www.lanacion.com.py/pais/2026/12/16/preven-ingreso-de-tormentas-con-lluvias-de-hasta-100-mm-y-rafagas-de-90-kmh-desde-este-viernes/" },
+    { "tema": "clima", "texto": "RÁFAGAS CERCANAS A 90 KM/H EL VIERNES Y EL SÁBADO 19; LA DMH ACLARA QUE SON PROYECCIONES INICIALES SUJETAS A CAMBIOS. EL OSO YA ATA LAS CHAPAS Y EL TERMO, POR LAS DUDAS 🌬️", "fuente": "ABC Color", "url": "https://www.abc.com.py/clima/2026/12/16/pronostican-tormentas-severas-y-vientos-de-hasta-90-kmh-este-viernes/" },
+    { "tema": "clima", "texto": "DMH Y APRH PREVÉN QUE EL RÍO PARAGUAY LLEGUE A 8,90 M EN ASUNCIÓN EL 27 DE DICIEMBRE, A 11 CM DE 1983. EL PÁJARO SABIO ANOTÓ LA FECHA EN LA PIZARRA: ATENTOS A LOS AVISOS 🦉", "fuente": "Última Hora", "url": "https://www.ultimahora.com/el-nino-empuja-a-paraguay-hacia-una-de-sus-mayores-inundaciones" },
+    { "tema": "clima", "texto": "MINGO (DMH): LA CRECIDA «VA CAMINO A MARCAR HISTORIA»; EL MIÉRCOLES EL RÍO ESTABA EN 7,30 M EN ASUNCIÓN. EL LORO REPITE LO IMPORTANTE: NO CRUZAR CAUCES Y SEGUIR LOS AVISOS 🦜", "fuente": "Última Hora", "url": "https://www.ultimahora.com/el-nino-empuja-a-paraguay-hacia-una-de-sus-mayores-inundaciones" },
+    { "tema": "clima", "texto": "ANDE: QUEDABAN UNOS 10.000 CLIENTES SIN LUZ Y LA META ES LLEGAR AL 100 % ESTE JUEVES, SI EL CLIMA LO PERMITE, CON 170 CUADRILLAS. EL CONEJO YA PRUEBA LA LUZ DEL ELEVADOR 🐰", "fuente": "NPY", "url": "https://www.npy.com.py/noticias/nacionales/ande-informa-que-10-000-clientes-siguen-sin-energia-electrica-tras-el-temporal" },
+    { "tema": "clima", "texto": "ANDE PIDE A QUIENES SIGUEN SIN LUZ VOLVER A REGISTRAR EL RECLAMO: APP MI ANDE, LÍNEA 160 OPCIÓN 1 O WHATSAPP 0962 160 160. EL RATÓN ANOTÓ EL NÚMERO EN UN REPUESTO AJENO 🐭", "fuente": "RDN", "url": "https://www.rdn.com.py/2026/12/16/ande-pide-volver-a-registrar-reclamos-por-falta-de-luz" },
+    { "tema": "economia", "texto": "DESDE EL MIÉRCOLES 16 SE PAGA EL AGUINALDO EN LA FUNCIÓN PÚBLICA, EN DOS ETAPAS SEGÚN EL MEF. EL PULPO, CON LOS OCHO BRAZOS ARRIBA: «¡SEEEEEE!» 🐙", "fuente": "La Nación", "url": "https://www.lanacion.com.py/tapa-lnpm/2026/12/16/ln-pm-edicion-del-16-de-diciembre/" },
+    { "tema": "politica", "texto": "EL SENADO DIO MEDIA SANCIÓN A LA LEY DE PROTECCIÓN DE INFRAESTRUCTURA CRÍTICA: LOS INCIDENTES GRAVES SE REPORTAN EN 12 HORAS. SI EL PATO ROMPE ALGO, EN 12 SEGUNDOS 🦆", "fuente": "Hoy", "url": "https://www.hoy.com.py/nacionales/2026/12/16/aprueban-proyecto-que-blinda-infraestructuras-criticas-ante-ciberataques-y-desastres-naturales" },
+    { "tema": "politica", "texto": "EL SENADO APROBÓ CON 28 VOTOS 135 ASCENSOS, 107 MILITARES Y 28 POLICIALES, CON OBJECIONES Y ABSTENCIONES. EN EL TALLER EL ÚNICO ASCENSO PENDIENTE: EL DEL TERMO AL ESTANTE 🧉", "fuente": "ABC Color", "url": "https://www.abc.com.py/politica/2026/12/16/pese-a-escandalo-de-poligrafos-senado-concede-ascenso-a-lovera-jefes-militares-y-policiales/" },
+    { "tema": "futbol", "texto": "OLIMPIA APUNTA A TOMÁS BOTTARI, DE 26 AÑOS, DE INDEPENDIENTE RIVADAVIA, Y SE HABLA DE COMPRAR PARTE DE SU FICHA. EL CHANCHO OFRECE PAGAR SU PARTE EN CHIPA 🐷", "fuente": "La Nación", "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/17/gatito-ya-no-sigue-en-el-plantel/" },
+    { "tema": "futbol", "texto": "LORENZO MELGAREJO, CON CONTRATO EN LIBERTAD HASTA MEDIADOS DE 2027, AVISÓ: «TODO PUEDE PASAR». LO MISMO DICE EL OSO CADA VEZ QUE ABRE UNA OT 🐻", "fuente": "La Nación", "url": "https://www.lanacion.com.py/futboledicion-impresa/2026/12/17/gatito-ya-no-sigue-en-el-plantel/" }
   ]
 }
