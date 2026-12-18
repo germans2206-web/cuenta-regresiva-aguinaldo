@@ -1,72 +1,78 @@
 {
-  "fecha": "2026-12-17",
-  "generado": "2026-12-17T14:55:09-03:00",
+  "fecha": "2026-12-18",
+  "generado": "2026-12-18T05:59:11-03:00",
   "noticias": [
     {
       "tema": "clima",
-      "texto": "MINGO (DMH): HASTA 90 MM EN 24 HORAS; LAS TORMENTAS LLEGAN AL SUR EN LA SIESTA DEL VIERNES 18 Y LO MÁS FUERTE, DE NOCHE Y EN LA MADRUGADA DEL SÁBADO. EL PATO BUSCA SU PILOTO ☔",
-      "fuente": "Prensa Mercosur",
-      "url": "https://prensamercosur.org/2026/12/17/paraguay-tormentas-lentas-podrian-dejar-hasta-90-milimetros-en-24-horas-el-viernes-y-sabado/"
+      "texto": "HOY VIERNES, 34 °C EN ASUNCIÓN, 30 EN CDE Y ENCARNACIÓN Y HASTA 37 EN EL CHACO; LAS LLUVIAS SEGUIRÍAN AL MENOS HASTA EL DOMINGO. EL PINSCHER NO SUELTA EL VENTILADOR 🐕",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/18/clima-en-paraguay-fin-de-semana-traeria-lluvias-y-tormentas-intensas/"
     },
     {
       "tema": "clima",
-      "texto": "LAS TORMENTAS ENTRARÍAN POR ÑEEMBUCÚ, MISIONES E ITAPÚA Y LUEGO SEGUIRÍAN A ASUNCIÓN Y CENTRAL. EL LORO YA ENSAYA EL AVISO: «¡A CERRAR LAS VENTANAS DEL TALLER!» 🦜",
-      "fuente": "Prensa Mercosur",
-      "url": "https://prensamercosur.org/2026/12/17/paraguay-tormentas-lentas-podrian-dejar-hasta-90-milimetros-en-24-horas-el-viernes-y-sabado/"
+      "texto": "LAS TORMENTAS ARRANCAN ESTA NOCHE EN ÑEEMBUCÚ, MISIONES, ITAPÚA, CAAZAPÁ Y PARAGUARÍ Y EN LA MADRUGADA DEL SÁBADO LLEGAN A ASUNCIÓN Y CENTRAL. EL PATO ATÓ EL PARAGUAS AL BANCO ☔",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/nacionales/2026/12/17/activan-alerta-por-tormentas-con-vientos-de-hasta-100-kmh-desde-manana/"
     },
     {
       "tema": "clima",
-      "texto": "MINGO ADVIERTE QUE 20 O 30 MM EN POCO TIEMPO «PUEDE GENERAR MUCHO CONFLICTO EN EL ESCURRIMIENTO». EL OSO LO PEGÓ EN LA PIZARRA: NUNCA CRUZAR UN RAUDAL 🐻",
-      "fuente": "Prensa Mercosur",
-      "url": "https://prensamercosur.org/2026/12/17/paraguay-tormentas-lentas-podrian-dejar-hasta-90-milimetros-en-24-horas-el-viernes-y-sabado/"
+      "texto": "SE ESPERAN DE 80 A 150 MM EN EL CENTRO, SUR Y ESTE DE LA REGIÓN ORIENTAL Y EL SUR DEL CHACO, Y DE 40 A 70 EN EL NORTE. EL CONEJO RECUERDA: CALLE CON RAUDAL NO SE CRUZA 🐰",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/nacionales/2026/12/17/activan-alerta-por-tormentas-con-vientos-de-hasta-100-kmh-desde-manana/"
     },
     {
       "tema": "clima",
-      "texto": "ANTES DEL AGUA, CALOR: EL VIERNES MÁXIMAS DE 30 A 36 °C EN LA REGIÓN ORIENTAL Y DE 36 A 37 °C EN EL CHACO. EL CHANCHO YA RESERVÓ TODO EL HIELO PARA EL TERERÉ 🧊",
+      "texto": "BOLETÍN ESPECIAL DMH: RÁFAGAS EN TORNO A 100 KM/H, MUCHAS DESCARGAS ELÉCTRICAS Y GRANIZO PUNTUAL ENTRE HOY Y EL SÁBADO. EL LORO GRITA EL AVISO: ¡NO TOCAR CABLES CAÍDOS! 🦜",
+      "fuente": "DMH",
+      "url": "https://www.meteorologia.gov.py/boletin-especial/"
+    },
+    {
+      "tema": "clima",
+      "texto": "DMH: EL RÍO PARAGUAY LLEGARÍA A 8,75 M EN ASUNCIÓN PARA NOCHEBUENA, A 26 CM DEL RÉCORD DE 1983 (9,01 M). EL OSO LO ANOTÓ EN LA PIZARRA: SEGUIR LOS AVISOS OFICIALES 🐻",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/"
+    },
+    {
+      "tema": "clima",
+      "texto": "EL RÍO SUBIÓ 67 CM EL JUEVES Y LLEGÓ A 7,50 M EN ASUNCIÓN; EL 3 DE DICIEMBRE MARCABA 4,53 M. EL RATÓN DEVOLVIÓ LOS REPUESTOS DEL ESTANTE DE ABAJO, POR LAS DUDAS 🐭",
+      "fuente": "Hoy",
+      "url": "https://www.hoy.com.py/nacionales/2026/12/17/rio-paraguay-alcanza-nivel-de-desastre-en-asuncion-y-otras-cinco-ciudades"
+    },
+    {
+      "tema": "clima",
+      "texto": "CONCEPCIÓN: HARÁN DIQUES Y EL COE PIDE SUBIR MUEBLES, ELECTRODOMÉSTICOS Y DOCUMENTOS A UNOS 1 M DE ALTURA. EL MONO YA SUBIÓ LAS OT AL ESTANTE MÁS ALTO 🐒",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/clima/2026/12/17/concepcion-construiran-diques-y-advierten-que-las-lluvias-podrian-causar-inundaciones-subitas/"
+    },
+    {
+      "tema": "politica",
+      "texto": "LA PERMANENTE CONVOCÓ A DIPUTADOS A UNA EXTRAORDINARIA EL LUNES 21 A LAS 14:00: ASISTENCIA ALIMENTARIA Y PRÉSTAMO BID DE USD 154 MILLONES PARA EL YPACARAÍ. EL PATO ANOTÓ LA HORA 🦆",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica/2026/12/17/permanente-convoca-a-diputados-este-lunes-21-de-diciembre-para-tratar-proyectos-urgentes/"
+    },
+    {
+      "tema": "politica",
+      "texto": "EL RECESO PARLAMENTARIO VA DEL 21 DE DICIEMBRE AL 1 DE MARZO; LA PERMANENTE TIENE 18 TITULARES: 12 DIPUTADOS Y 6 SENADORES. EN EL TALLER, EL PREVENTIVO NO TOMA RECESO 🔧",
       "fuente": "El Nacional",
-      "url": "https://elnacional.com.py/nacionales/clima-paraguay-ambiente-caluroso-retorno-tormentas-partir-manana-n116887"
-    },
-    {
-      "tema": "clima",
-      "texto": "CIUDAD DEL ESTE: VIERNES DE 21 A 30 °C Y SÁBADO DE 22 A 27 °C, CON LLUVIAS Y OCASIONALES TORMENTAS ELÉCTRICAS. EL CONEJO GUARDA LA BICI Y SACA EL PARAGUAS 🐰",
-      "fuente": "ABC Color",
-      "url": "https://abc.com.py/este/2026/12/17/preven-lluvias-y-tormentas-electricas-para-el-fin-de-semana"
-    },
-    {
-      "tema": "clima",
-      "texto": "DMH: EL RÍO PARAGUAY LLEGÓ A 7,50 M EN ASUNCIÓN Y 7,35 M EN VALLEMÍ, YA EN NIVEL DE DESASTRE; AYER ESTABA EN 7,30 EN LA CAPITAL. EL PÁJARO SABIO: SEGUIR LOS AVISOS OFICIALES 🦉",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/nacionales/2026/12/17/crecida-del-rio-paraguay-asuncion-y-vallemi-pasan-a-nivel-de-desastre-en-24-horas/"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANDE: 546.000 DE 550.000 CLIENTES AFECTADOS YA TIENEN LUZ (99,3 %) Y QUEDAN UNOS 4.000 RECLAMOS. EL PINSCHER CELEBRA: VOLVIÓ EL VENTILADOR, ANTES DE LOS TRUENOS 🐕",
-      "fuente": "Revista PLUS",
-      "url": "https://revistaplus.com.py/2026/12/17/ande-restablecio-el-99-del-servicio-electrico-tras-el-temporal/"
-    },
-    {
-      "tema": "politica",
-      "texto": "JAZMÍN NARVÁEZ PRESIDIRÁ LA COMISIÓN PERMANENTE HASTA EL 1 DE MARZO, CON PATRICK KEMPER DE VICE. EN EL TALLER LA PERMANENTE ES LA RONDA DE TERERÉ: NO TIENE RECESO 🧉",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/jazmin-narvaez-presidira-la-comision-permanente-y-convoca-a-diputados-para-el-lunes-21"
-    },
-    {
-      "tema": "politica",
-      "texto": "NARVÁEZ ADELANTÓ QUE EN EL RECESO EL CONGRESO ESTARÁ EN «CÓDIGO ROJO»; DIPUTADOS TENDRÁ SESIÓN EXTRAORDINARIA EL LUNES 21. EN EL TALLER, CÓDIGO ROJO ES EL RATÓN CERCA DEL CAJÓN 🐭",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/17/jazmin-narvaez-preside-la-comision-permanente-y-adelanta-que-estaran-en-codigo-rojo-durante-receso/"
+      "url": "https://elnacional.com.py/politica/hoy-arranca-largo-receso-parlamentario-goce-sueldo-n116884"
     },
     {
       "tema": "futbol",
-      "texto": "SORTEO DE LA SUDAMERICANA 2027: CERRO PORTEÑO-GUARANÍ Y TRINIDENSE-AMELIANO EN LA FASE PRELIMINAR, IDA Y VUELTA EN MARZO. EL PULPO YA ALENTÓ A LOS CUATRO: «¡SEEEEEE!» 🐙",
+      "texto": "GUARANÍ: JUAN CARLOS ACOSTA (JCA) LANZÓ SU CANDIDATURA A LA PRESIDENCIA DEL CLUB. EL PULPO YA ARMÓ SU COMITÉ DE CAMPAÑA DEL AGUINALDO: «¡SEEEEEE!» 🐙",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/sudamericana/2026/12/17/sorteo-copa-sudamericana-2027-cerro-porteno-vs-guarani-en-la-fase-preliminar/"
+      "url": "https://www.abc.com.py/deportes/futbol/guarani/2026/12/17/guarani-jca-lanza-su-candidatura-a-la-presidencia/"
     },
     {
       "tema": "futbol",
-      "texto": "LIBERTAD SE MEDIRÁ CON LIGA DE QUITO EN LA FASE PRELIMINAR DE LA SUDAMERICANA 2027. EL MONO YA PIDE ALTURA EXTRA EN EL ELEVADOR PARA ACLIMATARSE 🐒",
-      "fuente": "EFE / Infobae",
-      "url": "https://www.infobae.com/espana/agencias/2026/12/17/liga-de-quito-se-enfrentara-con-libertad-en-la-fase-preliminar-de-la-sudamericana-2027/"
+      "texto": "SPORTIVO LUQUEÑO PRESENTÓ SU PRIMERA INCORPORACIÓN PARA 2027: EL ARGENTINO RAÚL CHAMORRO. EL CHANCHO LO RECIBE CON UNA CANASTA DE CHIPA 🐷",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/sportivo-luqueno/2026/12/17/sportivo-luqueno-presenta-su-primer-fichaje/"
+    },
+    {
+      "tema": "futbol",
+      "texto": "TRINIDENSE: UN CLUB DE EMIRATOS ÁRABES PRETENDE A NELSON GAUTO. EL CONEJO SE OFRECE A LLEVARLO EN BICI AL AEROPUERTO, «HENDAPAITÉMA» ⚽",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/deportes/futbol/sportivo-trinidense/2026/12/17/trinidense-club-emirati-pretende-a-nelson-gauto/"
     }
   ]
 }
