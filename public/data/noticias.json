@@ -1,78 +1,78 @@
 {
   "fecha": "2026-12-19",
-  "generado": "2026-12-19T06:00:48-03:00",
+  "generado": "2026-12-19T14:54:26-03:00",
   "noticias": [
     {
       "tema": "clima",
-      "texto": "AVISO DMH (23:15): LLUVIAS INTENSAS ESTA NOCHE Y MADRUGADA EN ASUNCIÓN, CENTRAL, PARAGUARÍ, ITAPÚA, ALTO PARANÁ Y 9 ZONAS MÁS. EL PINSCHER SE MUDÓ AL CAJÓN DE HERRAMIENTAS 🐕",
+      "texto": "AVISO DMH (10:11): TORMENTAS EN CONCEPCIÓN, SAN PEDRO, AMAMBAY, CANINDEYÚ, PDTE. HAYES Y EL NORTE DE CORDILLERA, CAAGUAZÚ Y ALTO PARANÁ. EL PINSCHER NO SALE DEL CAJÓN 🐕",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/18/alerta-por-lluvias-intensas-se-extiende-a-14-zonas-de-paraguay-durante-la-madrugada/"
+      "url": "https://www.abc.com.py/clima/2026/12/19/atencion-ocho-departamentos-estan-ahora-en-zona-de-tormentas/"
     },
     {
       "tema": "clima",
-      "texto": "NUEVO AVISO DMH (00:33): RÁFAGAS FUERTES A MUY FUERTES Y MUCHA LLUVIA EN POCO TIEMPO EN ASUNCIÓN Y 11 DEPARTAMENTOS. EL LORO REPITE: ¡CAUCE CRECIDO NO SE CRUZA! 🦜",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/lluvias-intensas-con-tormentas-afectan-a-12-zonas-del-paraguay"
+      "texto": "SÁBADO CON MÁXIMA DE 27 °C Y LLUVIAS QUE PERDERÍAN FUERZA A LA TARDE Y NOCHE; EL DOMINGO, LLUVIAS DISPERSAS EN EL ESTE. EL PATO TODAVÍA NO SUELTA EL PARAGUAS ☔",
+      "fuente": "RDN",
+      "url": "https://www.rdn.com.py/2026/12/19/lluvias-y-tormentas-este-sabado-con-maxima-de-27-c"
     },
     {
       "tema": "clima",
-      "texto": "EL BOLETÍN ESPECIAL SIGUE HASTA LA TARDE DEL SÁBADO EN 17 DEPARTAMENTOS: DE 40 A 150 MM Y RÁFAGAS DE UNOS 100 KM/H. EL OSO AVISA: CABLE CAÍDO NO SE TOCA, SE LLAMA A LA ANDE 🐻",
+      "texto": "DESDE EL LUNES 21, SEMANA DE CALOR: MÁXIMAS DE 34 A 37 °C Y MÍNIMAS DE MÁS DE 24 °C. EL CHANCHO YA CAMBIÓ LOS BALDES DE LAS GOTERAS POR CONSERVADORAS DE HIELO 🧊",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/pais/2026/12/19/tormentas-dan-paso-a-una-semana-de-intenso-calor-con-maximas-que-podrian-alcanzar-los-37-c/"
+    },
+    {
+      "tema": "clima",
+      "texto": "RÍO PARAGUAY: 8,07 M EN ASUNCIÓN A LAS 7:00, 37 CM MÁS EN 24 HORAS, YA EN UMBRAL DE DESASTRE. EL LORO REPITE LO ÚNICO QUE VALE: SEGUIR LOS AVISOS OFICIALES 🦜",
+      "fuente": "El Nacional",
+      "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-807-metros-asuncion-subio-37-centimetros-24-horas-n117005"
+    },
+    {
+      "tema": "clima",
+      "texto": "AGUAS ABAJO Y ARRIBA TAMBIÉN SUBE: CONCEPCIÓN 8,68 M, ALBERDI 8,60, ROSARIO 8,52, ITÁ ENRAMADA 8,29 Y PILAR 8,04. EL RATÓN MUDÓ SU ESCONDITE AL ESTANTE MÁS ALTO 🐭",
+      "fuente": "El Nacional",
+      "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-807-metros-asuncion-subio-37-centimetros-24-horas-n117005"
+    },
+    {
+      "tema": "clima",
+      "texto": "LAS AUTORIDADES PREVÉN QUE EN ASUNCIÓN EL RÍO LLEGUE O SUPERE EL PICO DE 1983, Y CONCEPCIÓN YA SOBREPASA SU MÁXIMO HISTÓRICO. EL PÁJARO SABIO: CAUCE CRECIDO NO SE CRUZA 🦉",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/18/alerta-por-lluvias-intensas-se-extiende-a-14-zonas-de-paraguay-durante-la-madrugada/"
+      "url": "https://www.abc.com.py/clima/2026/12/19/rio-paraguay-supero-hoy-los-8-metros-de-altura-en-asuncion-y-llega-al-nivel-de-desastre/"
     },
     {
       "tema": "clima",
-      "texto": "DMH: TRAS LAS TORMENTAS DE VIERNES Y SÁBADO VENDRÍA UNA PAUSA DE UNOS SIETE DÍAS CON BAJA PROBABILIDAD DE LLUVIA. EL CHANCHO YA PIDIÓ HIELO PARA UNA SEMANA DE TERERÉ 🧊",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/crecida-del-rio-paraguay-llega-a-niveles-de-desastre-en-asuncion-concepcion-y-otras-localidades"
-    },
-    {
-      "tema": "clima",
-      "texto": "RÍO PARAGUAY: 7,70 M EN ASUNCIÓN (+20 CM); EN NIVEL DE DESASTRE TAMBIÉN VALLEMÍ, VILLETA (7,67), ROSARIO (8,40) Y CONCEPCIÓN (8,47). EL RATÓN SUBIÓ SU BOTÍN AL ENTREPISO 🐭",
+      "texto": "ANDE: EL TEMPORAL SACÓ 68 DE 312 ALIMENTADORES; A LAS 13:45 YA HABÍA 85 % RECUPERADO Y UNOS 8.000 CLIENTES AFECTADOS, CON 100 CUADRILLAS. EL CONEJO: CABLE CAÍDO NO SE TOCA 🐰",
       "fuente": "ABC Color",
-      "url": "https://abc.com.py/clima/2026/12/18/crecida-del-rio-paraguay-estas-son-las-zonas-que-se-encuentran-en-nivel-de-desastre"
-    },
-    {
-      "tema": "clima",
-      "texto": "EL RÍO PODRÍA LLEGAR A 8,5 M EN ASUNCIÓN A INICIOS DE SEMANA Y NO SE DESCARTA EL RÉCORD DE 9,01 M DE 1983 ANTES DE FIN DE MES. EL PÁJARO SABIO: SOLO CANALES OFICIALES 🦉",
-      "fuente": "ABC Color",
-      "url": "https://abc.com.py/clima/2026/12/18/crecida-del-rio-paraguay-estas-son-las-zonas-que-se-encuentran-en-nivel-de-desastre"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANDE DA POR ATENDIDOS TODOS LOS RECLAMOS DEL TEMPORAL DEL 8, PERO AVISA QUE «PUEDEN REPETIRSE CORTES» POR POSTES Y CABLES DAÑADOS. EL CONEJO DEJA LA BICI-GENERADOR A MANO 🐰",
-      "fuente": "Última Hora",
-      "url": "https://www.ultimahora.com/ande-da-por-atendidos-todos-los-reclamos-pero-advierte-que-seguiran-cortes"
+      "url": "https://www.abc.com.py/economia/2026/12/19/ande-temporal-dejo-fuera-de-servicio-68-alimentadores-y-llego-a-afectar-a-unas-83000-familias-en-el-area-metropolitana/"
     },
     {
       "tema": "politica",
-      "texto": "DIPUTADOS, EN EXTRA EL LUNES 21: PASAR SALDOS NO EJECUTADOS DE 2026 A LOS BOMBEROS VOLUNTARIOS Y SOBRANTES DEL FONAE A GOBERNACIONES. EL PATO PIDE UN EXTINTOR, POR LAS DUDAS 🦆",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/convocan-a-sesion-extra-a-diputados-para-tratar-proyectos-de-ley-urgentes/"
+      "texto": "POR LAS INUNDACIONES, LA COMISIÓN PERMANENTE ADELANTA SU PRIMERA SESIÓN AL 6 DE ENERO (ERA EL 20) Y SESIONARÁ CADA 15 DÍAS. EL MONO TAMBIÉN ADELANTÓ SU OT, POR SI ACASO 🐒",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/19/inundaciones-jazmin-narvaez-reitera-necesidad-de-acortar-vacaciones-de-legisladores/"
     },
     {
       "tema": "politica",
-      "texto": "EN LA MISMA EXTRA: CAMBIOS A LA LEY 6007 DE INVESTIGACIÓN DE CANNABIS MEDICINAL E INFRAESTRUCTURA CRÍTICA, TODO CON MEDIA SANCIÓN DEL SENADO. EL MONO YA TIENE SU OT LISTA 🐒",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/convocan-a-sesion-extra-a-diputados-para-tratar-proyectos-de-ley-urgentes/"
+      "texto": "PADRÓN: INSCRIPCIONES Y TRASLADOS HASTA EL 30 DE DICIEMBRE; DESPUÉS EL TSJE LO CIERRA 16 MESES, RUMBO A LAS GENERALES DEL 30/4/2028. EL PATO YA ANOTÓ LA FECHA... EN LA MANO 🦆",
+      "fuente": "ABC Color",
+      "url": "https://www.abc.com.py/politica/2026/12/19/padron-electoral-tsje-cierra-inscripciones-y-traslados-el-30-de-diciembre/"
     },
     {
       "tema": "futbol",
-      "texto": "CERRO Y GASPAR SERVIO, EN «NEGOCIACIONES AVANZADAS»: COSTAS YA LO DIRIGIÓ EN GUARANÍ Y PELEARÍA EL ARCO CON ÁNGEL MARTÍNEZ. EL PULPO SE OFRECE DE SPARRING: «¡SEEEEEE!» 🐙",
+      "texto": "DI TORE: «EL LUNES YA VA A ESTAR EL TÉCNICO POR ACÁ»; DANIEL GARNERO LLEGA A LIBERTAD Y LA PRETEMPORADA ARRANCA EL 3 DE ENERO. EL OSO YA LE CEBA UN TERERÉ DE BIENVENIDA 🐻",
       "fuente": "D10",
-      "url": "https://d10.ultimahora.com/gaspar-servio-llegara-para-aduenarse-del-arco"
+      "url": "https://d10.ultimahora.com/di-tore-revela-cuando-llegara-garnero-para-asumir-en-libertad"
     },
     {
       "tema": "futbol",
-      "texto": "LIBERTADORES 2027: RECOLETA DEBUTA EN LA FASE 1 ANTE UNIVERSIDAD CATÓLICA DE ECUADOR, IDA Y VUELTA ENTRE EL 3 Y EL 10 DE FEBRERO. EL CHANCHO YA LES PREPARA CHIPA PARA EL VIAJE 🐷",
-      "fuente": "Primicias",
-      "url": "https://www.primicias.ec/deportes/futbol/recoleta-rival-universidad-catolica-fase1-copa-libertadores-139682/"
+      "texto": "KILI ROJAS, ARQUERO DE NACIONAL, DICE QUE LA OPCIÓN DE UNIVERSIDAD DE CHILE «SE ENFRIÓ UN POCO»; LE QUEDA UN AÑO DE CONTRATO. EL PULPO ATAJA CON OCHO BRAZOS: «¡SEEEEEE!» 🐙",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/santiago-rojas-tranquilo-esperando-definir-su-futuro"
     },
     {
       "tema": "futbol",
-      "texto": "LIBERTAD ESPERA AL GANADOR DE ESA LLAVE EN LA FASE 2 (17 Y 24/2); OLIMPIA Y NACIONAL VAN DIRECTO A GRUPOS. EL OSO PIDE LO MISMO PARA EL AGUINALDO: DIRECTO, SIN FASE PREVIA 💰",
-      "fuente": "TUDN",
-      "url": "https://www.tudn.com/futbol/copa-libertadores/sorteo-copa-libertadores-2027-asi-se-jugara-la-fase-preliminar"
+      "texto": "ROBERT PIRIS DA MOTTA, SEPARADO DE CERRO Y CON UN AÑO DE CONTRATO, BUSCA SALIDA AL EXTERIOR, SEGÚN SU REPRESENTANTE. EL LORO YA LE ENSEÑA «HENDAPAITÉMA» EN TRES IDIOMAS ⚽",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/robert-piris-da-motta-busca-una-salida-al-exterior"
     }
   ]
 }
