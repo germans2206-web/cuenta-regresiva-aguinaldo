@@ -1,78 +1,78 @@
 {
-  "fecha": "2026-12-18",
-  "generado": "2026-12-18T05:59:11-03:00",
+  "fecha": "2026-12-19",
+  "generado": "2026-12-19T06:00:48-03:00",
   "noticias": [
     {
       "tema": "clima",
-      "texto": "HOY VIERNES, 34 °C EN ASUNCIÓN, 30 EN CDE Y ENCARNACIÓN Y HASTA 37 EN EL CHACO; LAS LLUVIAS SEGUIRÍAN AL MENOS HASTA EL DOMINGO. EL PINSCHER NO SUELTA EL VENTILADOR 🐕",
+      "texto": "AVISO DMH (23:15): LLUVIAS INTENSAS ESTA NOCHE Y MADRUGADA EN ASUNCIÓN, CENTRAL, PARAGUARÍ, ITAPÚA, ALTO PARANÁ Y 9 ZONAS MÁS. EL PINSCHER SE MUDÓ AL CAJÓN DE HERRAMIENTAS 🐕",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/18/clima-en-paraguay-fin-de-semana-traeria-lluvias-y-tormentas-intensas/"
+      "url": "https://www.abc.com.py/clima/2026/12/18/alerta-por-lluvias-intensas-se-extiende-a-14-zonas-de-paraguay-durante-la-madrugada/"
     },
     {
       "tema": "clima",
-      "texto": "LAS TORMENTAS ARRANCAN ESTA NOCHE EN ÑEEMBUCÚ, MISIONES, ITAPÚA, CAAZAPÁ Y PARAGUARÍ Y EN LA MADRUGADA DEL SÁBADO LLEGAN A ASUNCIÓN Y CENTRAL. EL PATO ATÓ EL PARAGUAS AL BANCO ☔",
+      "texto": "NUEVO AVISO DMH (00:33): RÁFAGAS FUERTES A MUY FUERTES Y MUCHA LLUVIA EN POCO TIEMPO EN ASUNCIÓN Y 11 DEPARTAMENTOS. EL LORO REPITE: ¡CAUCE CRECIDO NO SE CRUZA! 🦜",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/lluvias-intensas-con-tormentas-afectan-a-12-zonas-del-paraguay"
+    },
+    {
+      "tema": "clima",
+      "texto": "EL BOLETÍN ESPECIAL SIGUE HASTA LA TARDE DEL SÁBADO EN 17 DEPARTAMENTOS: DE 40 A 150 MM Y RÁFAGAS DE UNOS 100 KM/H. EL OSO AVISA: CABLE CAÍDO NO SE TOCA, SE LLAMA A LA ANDE 🐻",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/nacionales/2026/12/17/activan-alerta-por-tormentas-con-vientos-de-hasta-100-kmh-desde-manana/"
+      "url": "https://www.abc.com.py/clima/2026/12/18/alerta-por-lluvias-intensas-se-extiende-a-14-zonas-de-paraguay-durante-la-madrugada/"
     },
     {
       "tema": "clima",
-      "texto": "SE ESPERAN DE 80 A 150 MM EN EL CENTRO, SUR Y ESTE DE LA REGIÓN ORIENTAL Y EL SUR DEL CHACO, Y DE 40 A 70 EN EL NORTE. EL CONEJO RECUERDA: CALLE CON RAUDAL NO SE CRUZA 🐰",
+      "texto": "DMH: TRAS LAS TORMENTAS DE VIERNES Y SÁBADO VENDRÍA UNA PAUSA DE UNOS SIETE DÍAS CON BAJA PROBABILIDAD DE LLUVIA. EL CHANCHO YA PIDIÓ HIELO PARA UNA SEMANA DE TERERÉ 🧊",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/crecida-del-rio-paraguay-llega-a-niveles-de-desastre-en-asuncion-concepcion-y-otras-localidades"
+    },
+    {
+      "tema": "clima",
+      "texto": "RÍO PARAGUAY: 7,70 M EN ASUNCIÓN (+20 CM); EN NIVEL DE DESASTRE TAMBIÉN VALLEMÍ, VILLETA (7,67), ROSARIO (8,40) Y CONCEPCIÓN (8,47). EL RATÓN SUBIÓ SU BOTÍN AL ENTREPISO 🐭",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/nacionales/2026/12/17/activan-alerta-por-tormentas-con-vientos-de-hasta-100-kmh-desde-manana/"
+      "url": "https://abc.com.py/clima/2026/12/18/crecida-del-rio-paraguay-estas-son-las-zonas-que-se-encuentran-en-nivel-de-desastre"
     },
     {
       "tema": "clima",
-      "texto": "BOLETÍN ESPECIAL DMH: RÁFAGAS EN TORNO A 100 KM/H, MUCHAS DESCARGAS ELÉCTRICAS Y GRANIZO PUNTUAL ENTRE HOY Y EL SÁBADO. EL LORO GRITA EL AVISO: ¡NO TOCAR CABLES CAÍDOS! 🦜",
-      "fuente": "DMH",
-      "url": "https://www.meteorologia.gov.py/boletin-especial/"
-    },
-    {
-      "tema": "clima",
-      "texto": "DMH: EL RÍO PARAGUAY LLEGARÍA A 8,75 M EN ASUNCIÓN PARA NOCHEBUENA, A 26 CM DEL RÉCORD DE 1983 (9,01 M). EL OSO LO ANOTÓ EN LA PIZARRA: SEGUIR LOS AVISOS OFICIALES 🐻",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/pais/2026/12/17/meteorologia-anuncio-que-el-rio-paraguay-llegaria-a-875-metros-en-asuncion-para-navidad/"
-    },
-    {
-      "tema": "clima",
-      "texto": "EL RÍO SUBIÓ 67 CM EL JUEVES Y LLEGÓ A 7,50 M EN ASUNCIÓN; EL 3 DE DICIEMBRE MARCABA 4,53 M. EL RATÓN DEVOLVIÓ LOS REPUESTOS DEL ESTANTE DE ABAJO, POR LAS DUDAS 🐭",
-      "fuente": "Hoy",
-      "url": "https://www.hoy.com.py/nacionales/2026/12/17/rio-paraguay-alcanza-nivel-de-desastre-en-asuncion-y-otras-cinco-ciudades"
-    },
-    {
-      "tema": "clima",
-      "texto": "CONCEPCIÓN: HARÁN DIQUES Y EL COE PIDE SUBIR MUEBLES, ELECTRODOMÉSTICOS Y DOCUMENTOS A UNOS 1 M DE ALTURA. EL MONO YA SUBIÓ LAS OT AL ESTANTE MÁS ALTO 🐒",
+      "texto": "EL RÍO PODRÍA LLEGAR A 8,5 M EN ASUNCIÓN A INICIOS DE SEMANA Y NO SE DESCARTA EL RÉCORD DE 9,01 M DE 1983 ANTES DE FIN DE MES. EL PÁJARO SABIO: SOLO CANALES OFICIALES 🦉",
       "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/17/concepcion-construiran-diques-y-advierten-que-las-lluvias-podrian-causar-inundaciones-subitas/"
+      "url": "https://abc.com.py/clima/2026/12/18/crecida-del-rio-paraguay-estas-son-las-zonas-que-se-encuentran-en-nivel-de-desastre"
+    },
+    {
+      "tema": "clima",
+      "texto": "ANDE DA POR ATENDIDOS TODOS LOS RECLAMOS DEL TEMPORAL DEL 8, PERO AVISA QUE «PUEDEN REPETIRSE CORTES» POR POSTES Y CABLES DAÑADOS. EL CONEJO DEJA LA BICI-GENERADOR A MANO 🐰",
+      "fuente": "Última Hora",
+      "url": "https://www.ultimahora.com/ande-da-por-atendidos-todos-los-reclamos-pero-advierte-que-seguiran-cortes"
     },
     {
       "tema": "politica",
-      "texto": "LA PERMANENTE CONVOCÓ A DIPUTADOS A UNA EXTRAORDINARIA EL LUNES 21 A LAS 14:00: ASISTENCIA ALIMENTARIA Y PRÉSTAMO BID DE USD 154 MILLONES PARA EL YPACARAÍ. EL PATO ANOTÓ LA HORA 🦆",
+      "texto": "DIPUTADOS, EN EXTRA EL LUNES 21: PASAR SALDOS NO EJECUTADOS DE 2026 A LOS BOMBEROS VOLUNTARIOS Y SOBRANTES DEL FONAE A GOBERNACIONES. EL PATO PIDE UN EXTINTOR, POR LAS DUDAS 🦆",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/politica/2026/12/17/permanente-convoca-a-diputados-este-lunes-21-de-diciembre-para-tratar-proyectos-urgentes/"
+      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/convocan-a-sesion-extra-a-diputados-para-tratar-proyectos-de-ley-urgentes/"
     },
     {
       "tema": "politica",
-      "texto": "EL RECESO PARLAMENTARIO VA DEL 21 DE DICIEMBRE AL 1 DE MARZO; LA PERMANENTE TIENE 18 TITULARES: 12 DIPUTADOS Y 6 SENADORES. EN EL TALLER, EL PREVENTIVO NO TOMA RECESO 🔧",
-      "fuente": "El Nacional",
-      "url": "https://elnacional.com.py/politica/hoy-arranca-largo-receso-parlamentario-goce-sueldo-n116884"
+      "texto": "EN LA MISMA EXTRA: CAMBIOS A LA LEY 6007 DE INVESTIGACIÓN DE CANNABIS MEDICINAL E INFRAESTRUCTURA CRÍTICA, TODO CON MEDIA SANCIÓN DEL SENADO. EL MONO YA TIENE SU OT LISTA 🐒",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.py/politica_edicion_impresa/2026/12/19/convocan-a-sesion-extra-a-diputados-para-tratar-proyectos-de-ley-urgentes/"
     },
     {
       "tema": "futbol",
-      "texto": "GUARANÍ: JUAN CARLOS ACOSTA (JCA) LANZÓ SU CANDIDATURA A LA PRESIDENCIA DEL CLUB. EL PULPO YA ARMÓ SU COMITÉ DE CAMPAÑA DEL AGUINALDO: «¡SEEEEEE!» 🐙",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/guarani/2026/12/17/guarani-jca-lanza-su-candidatura-a-la-presidencia/"
+      "texto": "CERRO Y GASPAR SERVIO, EN «NEGOCIACIONES AVANZADAS»: COSTAS YA LO DIRIGIÓ EN GUARANÍ Y PELEARÍA EL ARCO CON ÁNGEL MARTÍNEZ. EL PULPO SE OFRECE DE SPARRING: «¡SEEEEEE!» 🐙",
+      "fuente": "D10",
+      "url": "https://d10.ultimahora.com/gaspar-servio-llegara-para-aduenarse-del-arco"
     },
     {
       "tema": "futbol",
-      "texto": "SPORTIVO LUQUEÑO PRESENTÓ SU PRIMERA INCORPORACIÓN PARA 2027: EL ARGENTINO RAÚL CHAMORRO. EL CHANCHO LO RECIBE CON UNA CANASTA DE CHIPA 🐷",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/sportivo-luqueno/2026/12/17/sportivo-luqueno-presenta-su-primer-fichaje/"
+      "texto": "LIBERTADORES 2027: RECOLETA DEBUTA EN LA FASE 1 ANTE UNIVERSIDAD CATÓLICA DE ECUADOR, IDA Y VUELTA ENTRE EL 3 Y EL 10 DE FEBRERO. EL CHANCHO YA LES PREPARA CHIPA PARA EL VIAJE 🐷",
+      "fuente": "Primicias",
+      "url": "https://www.primicias.ec/deportes/futbol/recoleta-rival-universidad-catolica-fase1-copa-libertadores-139682/"
     },
     {
       "tema": "futbol",
-      "texto": "TRINIDENSE: UN CLUB DE EMIRATOS ÁRABES PRETENDE A NELSON GAUTO. EL CONEJO SE OFRECE A LLEVARLO EN BICI AL AEROPUERTO, «HENDAPAITÉMA» ⚽",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/deportes/futbol/sportivo-trinidense/2026/12/17/trinidense-club-emirati-pretende-a-nelson-gauto/"
+      "texto": "LIBERTAD ESPERA AL GANADOR DE ESA LLAVE EN LA FASE 2 (17 Y 24/2); OLIMPIA Y NACIONAL VAN DIRECTO A GRUPOS. EL OSO PIDE LO MISMO PARA EL AGUINALDO: DIRECTO, SIN FASE PREVIA 💰",
+      "fuente": "TUDN",
+      "url": "https://www.tudn.com/futbol/copa-libertadores/sorteo-copa-libertadores-2027-asi-se-jugara-la-fase-preliminar"
     }
   ]
 }
