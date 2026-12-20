@@ -1,78 +1,18 @@
 {
-  "fecha": "2026-12-19",
-  "generado": "2026-12-19T14:54:26-03:00",
+  "fecha": "2026-12-20",
+  "generado": "2026-12-20T06:00:36-03:00",
   "noticias": [
-    {
-      "tema": "clima",
-      "texto": "AVISO DMH (10:11): TORMENTAS EN CONCEPCIÓN, SAN PEDRO, AMAMBAY, CANINDEYÚ, PDTE. HAYES Y EL NORTE DE CORDILLERA, CAAGUAZÚ Y ALTO PARANÁ. EL PINSCHER NO SALE DEL CAJÓN 🐕",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/19/atencion-ocho-departamentos-estan-ahora-en-zona-de-tormentas/"
-    },
-    {
-      "tema": "clima",
-      "texto": "SÁBADO CON MÁXIMA DE 27 °C Y LLUVIAS QUE PERDERÍAN FUERZA A LA TARDE Y NOCHE; EL DOMINGO, LLUVIAS DISPERSAS EN EL ESTE. EL PATO TODAVÍA NO SUELTA EL PARAGUAS ☔",
-      "fuente": "RDN",
-      "url": "https://www.rdn.com.py/2026/12/19/lluvias-y-tormentas-este-sabado-con-maxima-de-27-c"
-    },
-    {
-      "tema": "clima",
-      "texto": "DESDE EL LUNES 21, SEMANA DE CALOR: MÁXIMAS DE 34 A 37 °C Y MÍNIMAS DE MÁS DE 24 °C. EL CHANCHO YA CAMBIÓ LOS BALDES DE LAS GOTERAS POR CONSERVADORAS DE HIELO 🧊",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.py/pais/2026/12/19/tormentas-dan-paso-a-una-semana-de-intenso-calor-con-maximas-que-podrian-alcanzar-los-37-c/"
-    },
-    {
-      "tema": "clima",
-      "texto": "RÍO PARAGUAY: 8,07 M EN ASUNCIÓN A LAS 7:00, 37 CM MÁS EN 24 HORAS, YA EN UMBRAL DE DESASTRE. EL LORO REPITE LO ÚNICO QUE VALE: SEGUIR LOS AVISOS OFICIALES 🦜",
-      "fuente": "El Nacional",
-      "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-807-metros-asuncion-subio-37-centimetros-24-horas-n117005"
-    },
-    {
-      "tema": "clima",
-      "texto": "AGUAS ABAJO Y ARRIBA TAMBIÉN SUBE: CONCEPCIÓN 8,68 M, ALBERDI 8,60, ROSARIO 8,52, ITÁ ENRAMADA 8,29 Y PILAR 8,04. EL RATÓN MUDÓ SU ESCONDITE AL ESTANTE MÁS ALTO 🐭",
-      "fuente": "El Nacional",
-      "url": "https://elnacional.com.py/nacionales/el-rio-paraguay-llego-807-metros-asuncion-subio-37-centimetros-24-horas-n117005"
-    },
-    {
-      "tema": "clima",
-      "texto": "LAS AUTORIDADES PREVÉN QUE EN ASUNCIÓN EL RÍO LLEGUE O SUPERE EL PICO DE 1983, Y CONCEPCIÓN YA SOBREPASA SU MÁXIMO HISTÓRICO. EL PÁJARO SABIO: CAUCE CRECIDO NO SE CRUZA 🦉",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/clima/2026/12/19/rio-paraguay-supero-hoy-los-8-metros-de-altura-en-asuncion-y-llega-al-nivel-de-desastre/"
-    },
-    {
-      "tema": "clima",
-      "texto": "ANDE: EL TEMPORAL SACÓ 68 DE 312 ALIMENTADORES; A LAS 13:45 YA HABÍA 85 % RECUPERADO Y UNOS 8.000 CLIENTES AFECTADOS, CON 100 CUADRILLAS. EL CONEJO: CABLE CAÍDO NO SE TOCA 🐰",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/economia/2026/12/19/ande-temporal-dejo-fuera-de-servicio-68-alimentadores-y-llego-a-afectar-a-unas-83000-familias-en-el-area-metropolitana/"
-    },
-    {
-      "tema": "politica",
-      "texto": "POR LAS INUNDACIONES, LA COMISIÓN PERMANENTE ADELANTA SU PRIMERA SESIÓN AL 6 DE ENERO (ERA EL 20) Y SESIONARÁ CADA 15 DÍAS. EL MONO TAMBIÉN ADELANTÓ SU OT, POR SI ACASO 🐒",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/19/inundaciones-jazmin-narvaez-reitera-necesidad-de-acortar-vacaciones-de-legisladores/"
-    },
-    {
-      "tema": "politica",
-      "texto": "PADRÓN: INSCRIPCIONES Y TRASLADOS HASTA EL 30 DE DICIEMBRE; DESPUÉS EL TSJE LO CIERRA 16 MESES, RUMBO A LAS GENERALES DEL 30/4/2028. EL PATO YA ANOTÓ LA FECHA... EN LA MANO 🦆",
-      "fuente": "ABC Color",
-      "url": "https://www.abc.com.py/politica/2026/12/19/padron-electoral-tsje-cierra-inscripciones-y-traslados-el-30-de-diciembre/"
-    },
-    {
-      "tema": "futbol",
-      "texto": "DI TORE: «EL LUNES YA VA A ESTAR EL TÉCNICO POR ACÁ»; DANIEL GARNERO LLEGA A LIBERTAD Y LA PRETEMPORADA ARRANCA EL 3 DE ENERO. EL OSO YA LE CEBA UN TERERÉ DE BIENVENIDA 🐻",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/di-tore-revela-cuando-llegara-garnero-para-asumir-en-libertad"
-    },
-    {
-      "tema": "futbol",
-      "texto": "KILI ROJAS, ARQUERO DE NACIONAL, DICE QUE LA OPCIÓN DE UNIVERSIDAD DE CHILE «SE ENFRIÓ UN POCO»; LE QUEDA UN AÑO DE CONTRATO. EL PULPO ATAJA CON OCHO BRAZOS: «¡SEEEEEE!» 🐙",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/santiago-rojas-tranquilo-esperando-definir-su-futuro"
-    },
-    {
-      "tema": "futbol",
-      "texto": "ROBERT PIRIS DA MOTTA, SEPARADO DE CERRO Y CON UN AÑO DE CONTRATO, BUSCA SALIDA AL EXTERIOR, SEGÚN SU REPRESENTANTE. EL LORO YA LE ENSEÑA «HENDAPAITÉMA» EN TRES IDIOMAS ⚽",
-      "fuente": "D10",
-      "url": "https://d10.ultimahora.com/robert-piris-da-motta-busca-una-salida-al-exterior"
-    }
+    { "tema": "clima", "texto": "DMH: DOMINGO CALUROSO Y HÚMEDO EN ASUNCIÓN, DE 23 A 33 °C, NUBLADO Y CON LLUVIAS DISPERSAS QUE LUEGO MEJORAN. EL OSO YA CEBA EL PRIMER TERERÉ CON HIELO 🧉", "fuente": "DMH", "url": "https://www.meteorologia.gov.py/pronostico/" },
+    { "tema": "clima", "texto": "HOY, LLUVIAS DISPERSAS Y OCASIONALES TORMENTAS EN CDE (29 °C), ENCARNACIÓN (31) Y PEDRO JUAN (30); CHAPARRONES Y HASTA 37 EN EL CHACO. EL PINSCHER YA RESERVÓ EL ELEVADOR 🐕", "fuente": "DMH", "url": "https://www.meteorologia.gov.py/pronostico/" },
+    { "tema": "clima", "texto": "DESDE EL LUNES 21 SUBE EL CALOR: MÍNIMAS DE MÁS DE 24 °C Y MÁXIMAS DE 34 A 37; ASUNCIÓN, DE 25 A 35 EL LUNES. EL CHANCHO PIDE ADELANTAR EL PREVENTIVO DEL VENTILADOR 🔧", "fuente": "DMH", "url": "https://www.meteorologia.gov.py/" },
+    { "tema": "clima", "texto": "MINGO (DMH): NOCHEBUENA Y NAVIDAD CON CALOR, VIENTO NORTE Y BAJA PROBABILIDAD DE LLUVIA; LAS PRÓXIMAS, ENTRE EL 29 Y EL 31. EL CONEJO YA PLANEA PEDALEAR SIN PILOTO 🐰", "fuente": "ABC Color", "url": "https://abc.com.py/clima/2026/12/18/lluvias-en-navidad-esto-dice-meteorologia" },
+    { "tema": "clima", "texto": "RÍO PARAGUAY EN ÑEEMBUCÚ Y MÁS ABAJO: ITA PIRÚ 9,28 M, ITA CORÁ 8,75 (+40 CM) Y PASO DE PATRIA 8,20. EL PATO, POR UNA VEZ, ACIERTA: CAUCE CRECIDO NO SE CRUZA 🦆", "fuente": "DMH", "url": "https://www.meteorologia.gov.py/nivel-rio/indexconvencional.php" },
+    { "tema": "clima", "texto": "LA DMH PROYECTA 8,75 M EN ASUNCIÓN PARA NOCHEBUENA Y NAVIDAD; SEGÚN EL MINISTRO ORÚE, EL RÍO ESTÁ A 1 M DEL RÉCORD. EL LORO SOLO REPITE LO QUE DICEN LOS CANALES OFICIALES 🦜", "fuente": "La Nación", "url": "https://www.lanacion.com.py/pais/2026/12/19/tras-el-temporal-el-rio-paraguay-llega-a-807-metros-y-mantiene-en-alerta-a-zonas-riberenas/" },
+    { "tema": "clima", "texto": "VALLEMÍ 7,70 M Y VILLETA 7,96 SIGUEN EN NIVEL DE DESASTRE; LA INTENDENTA NÚÑEZ PIDE PREPARARSE PARA «DÍAS AÚN MÁS DIFÍCILES». EL PÁJARO SABIO DEJA LA LINTERNA CARGADA 🦉", "fuente": "Hoy", "url": "https://www.hoy.com.py/nacionales/2026/12/19/asuncion-catastrofica-el-rio-llego-a-807-metros-y-piden-prepararse-para-dias-mas-dificiles" },
+    { "tema": "politica", "texto": "LA CORTE IDH VUELVE A EXIGIR A PARAGUAY DEVOLVER TIERRAS A XÁKMOK KÁSEK: QUEDAN 2.999 DE 10.700 HA POR TITULAR; INFORME HASTA EL 26/2/2027. EL MONO YA ANOTÓ EL PLAZO EN LA OT 🐒", "fuente": "ABC Color", "url": "https://www.abc.com.py/politica/2026/12/19/corte-idh-vuelve-a-exigir-a-paraguay-devolver-tierras-a-la-comunidad-xakmok-kasek/" },
+    { "tema": "politica", "texto": "CARLOS LISERAS RENUNCIÓ A LA CONAJZAR PARA ASUMIR COMO SENADOR TITULAR; ESTIGARRIBIA, QUE CITABA EL ART. 196, CELEBRÓ: «¡VIVA LA LEY SUPREMA!». EL RATÓN TAMBIÉN CAMBIÓ DE BANCO 🐭", "fuente": "ABC Color", "url": "https://www.abc.com.py/politica/2026/12/19/estigarribia-retruca-a-liseras-el-simple-abogado-tenia-razon/" },
+    { "tema": "futbol", "texto": "BRAHIAN FERREIRA, DE RECOLETA, QUE IBA A LIBERTAD, ESTÁ CERCA DE CERRO: COMPRARÍAN EL 50 % DE SUS DERECHOS, PERO ANTES HAY QUE LEVANTAR INHIBICIONES. EL PULPO: «¡SEEEEEE!» 🐙", "fuente": "D10", "url": "https://d10.ultimahora.com/brahian-ferreira-cerca-de-cerro-porteno" },
+    { "tema": "futbol", "texto": "MATEO GAMARRA VIAJA ESTE DOMINGO A MONTERREY: CONTRATO DE 4 AÑOS, 75 % DEL PASE PARA OLIMPIA Y 25 % PARA ATHLETICO PARANAENSE. EL CHANCHO LE ARMÓ CHIPA PARA EL VUELO 🐷", "fuente": "D10", "url": "https://d10.ultimahora.com/mateo-gamarra-viaja-el-domingo-para-unirse-al-monterrey" },
+    { "tema": "futbol", "texto": "ANDRÉS CUBAS, TITULAR TODO EL PARTIDO, ES CAMPEÓN DE LA MLS: VANCOUVER LE GANÓ 1-0 A NEW ENGLAND CON GOL DE LABORDA. EL OSO DICE QUE ESE 1-0 VALE COMO UN AGUINALDO ⚽", "fuente": "D10", "url": "https://d10.ultimahora.com/andres-cubas-es-campeon-de-la-mls-con-vancouver" }
   ]
 }
